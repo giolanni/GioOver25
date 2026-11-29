@@ -1,0 +1,57 @@
+name: Genera ranking manualmente
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: Data (YYYY-MM-DD)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gioover-daily-data
+  cancel-in-progress: false
+
+jobs:
+  generate-ranking:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: v2-dev
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Valida data
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: python -c "from datetime import date; import os; date.fromisoformat(os.environ['TARGET_DATE'])"
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+      - name: Scarica partite e avvia Rank Matches
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        shell: bash
+        run: |
+          python getmatches.py --date "$TARGET_DATE"
+          python -c "import csv,os; d=os.environ['TARGET_DATE']; rows=list(csv.DictReader(open('data/input_partite/partite.csv',encoding='utf-8-sig'),delimiter=';')); assert rows and all(r.get('MatchDate')==d for r in rows), f'Input partite assente o non riferito a {d}'"
+          python -m gioover25.rank_matches_v2 data/input_partite/partite.csv --engine all
+      - name: Pubblica aggiornamenti
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          paths=(data/input_partite data/output_ranking data/output_gs1_over data/output_report data/storico/ranking data/storico/gs1_over data/storico/report_selections)
+          for path in "${paths[@]}"; do [[ -e "$path" ]] && git add -- "$path"; done
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da pubblicare."
+            exit 0
+          fi
+          git commit -m "Ranking manuale ${{ inputs.target_date }}"
+          git push origin HEAD:v2-dev

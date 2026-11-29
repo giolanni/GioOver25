@@ -1,0 +1,60 @@
+name: Genera risultati manualmente
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: Data (YYYY-MM-DD)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gioover-daily-data
+  cancel-in-progress: false
+
+jobs:
+  generate-results:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: v2-dev
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Valida data
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: python -c "from datetime import date; import os; date.fromisoformat(os.environ['TARGET_DATE'])"
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+      - name: Scarica risultati e avvia Append Results
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        shell: bash
+        run: |
+          python getresults.py --date "$TARGET_DATE"
+          if [[ $(wc -l < data/input_risultati/risultati.csv) -gt 1 ]]; then
+            python -m gioover25.append_results data/input_risultati/risultati.csv
+          else
+            echo "Nessun risultato importabile per $TARGET_DATE: Append Results non necessario."
+          fi
+      - name: Pubblica aggiornamenti
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          paths=(data/input_risultati data/storico/risultati data/storico/ranking data/classifiche data/output_report)
+          for path in "${paths[@]}"; do [[ -e "$path" ]] && git add -- "$path"; done
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da pubblicare."
+            exit 0
+          fi
+          git commit -m "Risultati manuali ${{ inputs.target_date }}"
+          git push origin HEAD:v2-dev

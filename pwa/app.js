@@ -9,6 +9,37 @@ const $ = (id) => document.getElementById(id);
 const escapeHtml = (value = '') => String(value).replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
 const unique = (items) => [...new Set(items.filter(Boolean))].sort();
 const formatDate = (value) => value ? new Intl.DateTimeFormat('it-IT',{weekday:'short',day:'2-digit',month:'short'}).format(new Date(`${value}T12:00:00`)) : 'Oggi';
+const WORKFLOWS = {
+  results: 'https://github.com/giolanni/GioOver25/actions/workflows/manual-results.yml',
+  ranking: 'https://github.com/giolanni/GioOver25/actions/workflows/manual-ranking.yml'
+};
+
+function localIsoDate() {
+  const now = new Date();
+  const offset = now.getTimezoneOffset() * 60000;
+  return new Date(now.getTime() - offset).toISOString().slice(0, 10);
+}
+
+async function openOperation(type) {
+  const selectedDate = $('operationDate').value;
+  if (!selectedDate) {
+    $('operationStatus').textContent = 'Seleziona prima una data.';
+    $('operationDate').focus();
+    return;
+  }
+  let copied = false;
+  try {
+    await navigator.clipboard.writeText(selectedDate);
+    copied = true;
+  } catch (_) {
+    // Il browser può bloccare gli appunti: la data resta visibile nel messaggio.
+  }
+  const label = type === 'results' ? 'risultati' : 'ranking';
+  $('operationStatus').textContent = copied
+    ? `Data ${selectedDate} copiata. Su GitHub incollala nel campo Data e premi Run workflow.`
+    : `Su GitHub inserisci ${selectedDate} nel campo Data e premi Run workflow per generare ${label}.`;
+  window.open(WORKFLOWS[type], '_blank', 'noopener,noreferrer');
+}
 
 async function loadData() {
   $('statusMessage').hidden = true;
@@ -175,3 +206,6 @@ if ('serviceWorker' in navigator) {
 }
 loadData();
 setInterval(() => { if (activeView === 'live') loadData(); }, 60000);
+$('operationDate').value = localIsoDate();
+$('generateResults').addEventListener('click', () => openOperation('results'));
+$('generateRanking').addEventListener('click', () => openOperation('ranking'));

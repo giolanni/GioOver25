@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/gioover-ov25-192.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/gioover-ov25-apple-180.png">
-  <link rel="stylesheet" href="styles.css?v=11">
+  <link rel="stylesheet" href="styles.css?v=12">
   <title>GioOver 2.5</title>
 </head>
 <body>
@@ -40,6 +40,27 @@
       <article><span>KO</span><strong id="koKpi" class="ko">—</strong></article>
     </section>
 
+    <section class="operations panel" aria-labelledby="operationsTitle">
+      <div class="operations-heading">
+        <div>
+          <p class="eyebrow">OPERAZIONI MANUALI</p>
+          <h2 id="operationsTitle">Aggiorna i dati</h2>
+        </div>
+        <label>Data<input id="operationDate" type="date" required></label>
+      </div>
+      <div class="operation-grid">
+        <article>
+          <div><strong>Genera risultati</strong><span>Scarica i risultati della data e avvia Append Results.</span></div>
+          <button id="generateResults" class="operation-button" type="button">Genera risultati</button>
+        </article>
+        <article>
+          <div><strong>Genera ranking</strong><span>Scarica tutte le partite della data e avvia Rank Matches.</span></div>
+          <button id="generateRanking" class="operation-button secondary" type="button">Genera ranking</button>
+        </article>
+      </div>
+      <p id="operationStatus" class="operation-status" aria-live="polite">L'esecuzione viene confermata nella pagina GitHub che si apre.</p>
+    </section>
+
     <section id="filterSection" class="panel filters" aria-label="Filtri">
       <label>Giornata<select id="dateFilter"></select></label>
       <label>Engine<select id="engineFilter"><option value="">Tutti</option></select></label>
@@ -62,6 +83,6 @@
   </main>
 
   <footer>GioOver 2.5 · dati aggiornati automaticamente</footer>
-  <script src="app.js?v=11" defer></script>
+  <script src="app.js?v=12" defer></script>
 </body>
 </html>
