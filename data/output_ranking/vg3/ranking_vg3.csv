@@ -1,619 +1,574 @@
 ﻿MatchDate;LeagueId;Home;Away;Score;Band;ExpectedGoals;Round;PredictionDate;HomeSourceLeagueId;AwaySourceLeagueId;CompetitionGroup;Reason;RankingGapScore;HomeAttackScore;AwayAttackScore;HomeDefenseWeaknessScore;AwayDefenseWeaknessScore;HomeLast10OverScore;AwayLast10OverScore;HomeVenueOverScore;AwayVenueOverScore;BTTSProfileScore;AlgorithmVersion
-2026-11-28;Germany_Regionalliga_West;Wiedenbruck;Colonia 2;72.66706292164882;ALTA;;;2026-11-28;Germany_Regionalliga_West;Germany_Regionalliga_West;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Hamburg;Altona;Suderelbe;71.8287764174835;ALTA;;;2026-11-28;Germany_Oberliga_Hamburg;Germany_Oberliga_Hamburg;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_SchleswigHolstein;Phonix Lubeck B;Kaltenkirchen;71.45990936816123;ALTA;;;2026-11-28;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_SchleswigHolstein;PSV Neumunster;Rotenhof;70.52732638406235;ALTA;;;2026-11-28;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_West;Rodinghausen;Monchengladbach 2;70.30552652743185;ALTA;;;2026-11-28;Germany_Regionalliga_West;Germany_Regionalliga_West;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Chemik Bydgoszcz;Lech 2;69.97231225410577;ALTA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_SchleswigHolstein;Heider SV;VfR Neumunster;69.55874802875479;ALTA;;;2026-11-28;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Wales_CymruSouth;Trethomas Bluebirds;Ynyshir Albions;68.82765349835806;ALTA;;;2026-11-28;Wales_CymruSouth;Wales_CymruSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Netherlands_Eredivisie;Cambuur;Sparta Rotterdam;68.76336980740115;ALTA;;;2026-11-28;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_SchleswigHolstein;Kilia Kiel;Flensburg;68.73329793336515;ALTA;;;2026-11-28;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_SchleswigHolstein;Lubeck 2;Rapid Lubeck;68.63940983008683;ALTA;;;2026-11-28;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_Championship_West;Sumsel United;Persiraja Aceh;68.55940338257936;ALTA;;;2026-11-28;Indonesia_Championship_West;Indonesia_Championship_West;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Redditch;Bury Town;68.20520027830221;ALTA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_PrimeraPremier;Deportiva Venados;Chapulineros;68.05475105947153;ALTA;;;2026-11-28;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Bromsgrove;Hitchin;67.94418089480395;ALTA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Cipro_CyprusLeague;APOEL;Krasava;67.81293341247829;ALTA;;;2026-11-28;Cipro_CyprusLeague;Cipro_CyprusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_West;Wattenscheid;Bergisch Gladbach;67.81241471682635;ALTA;;;2026-11-28;Germany_Regionalliga_West;Germany_Regionalliga_West;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Switzerland_SuperLeague;Vaduz;Zurigo;67.71627153158927;ALTA;;;2026-11-28;Switzerland_SuperLeague;Switzerland_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bolivia_DivisionProfesional;Guabira;Universitario de Vinto;67.62358595663319;ALTA;;;2026-11-28;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Ekstraklasa;Wisla;Motor Lublin;67.40920906687775;ALTA;;;2026-11-28;Poland_Ekstraklasa;Poland_Ekstraklasa;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Netherlands_Eredivisie;PSV;G.A. Eagles;67.3749533883596;ALTA;;;2026-11-28;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Maldon & Tiptree;St. Albans;67.29966736309196;ALTA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Sud;Freital;Halle;67.23666953796153;ALTA;;;2026-11-28;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group1;Mazovia Minsk Mazowiecki;Troszyn;67.16359833263338;ALTA;;;2026-11-28;Poland_IIILiga_Group1;Poland_IIILiga_Group1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Myanmar_MLeague;Ayeyawady;Yangon City;67.16084971369123;ALTA;;;2026-11-28;Myanmar_MLeague;Myanmar_MLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group1;Lidzbark Warminski;Elblag;66.82571468114726;ALTA;;;2026-11-28;Poland_IIILiga_Group1;Poland_IIILiga_Group1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;USA_MLS;Charlotte;Chicago Fire;66.75989642455424;ALTA;;;2026-11-28;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Norway_Eliteserien;Rosenborg;Molde;66.71466618809217;ALTA;;;2026-11-28;Norway_Eliteserien;Norway_Eliteserien;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Netherlands_TweedeDivisie;HFC;RKAV Volendam;66.71404851263601;ALTA;;;2026-11-28;Netherlands_TweedeDivisie;Netherlands_TweedeDivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Three Bridges;Wingate & Finchley;66.71162931970484;ALTA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Leek;FC United;66.67424879043476;ALTA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Gedania Gdansk;Elana Torun;66.6610273756013;ALTA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Koszalin;Luzino;66.5987126512693;ALTA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_BadenWurttemberg;Nottingen;Reutlingen;66.18913492342058;ALTA;;;2026-11-28;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Sud;Auerbach;Sandersdorf;66.10152089705697;ALTA;;;2026-11-28;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Nord;Ammerthal;Weiden;65.97053445967917;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Nord;Germany_Oberliga_Bayern_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Malvern Town;Chertsey;65.84572139721764;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Basingstoke;Gloucester;65.7748128435583;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_3Liga;Grossaspach;Duisburg;65.74430728476983;BASSA;;;2026-11-28;Germany_3Liga;Germany_3Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_Championship_West;PSPS Riau;Persikad Depok;65.55213856895492;BASSA;;;2026-11-28;Indonesia_Championship_West;Indonesia_Championship_West;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_West;Bocholt;Hilden;65.47456856558831;BASSA;;;2026-11-28;Germany_Regionalliga_West;Germany_Regionalliga_West;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Racing Club Warwick;Kettering;65.4555886565063;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Crewe;Grimsby;65.4520436375374;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group3;Sleza Wroclaw;Brzeg;65.44267582301143;BASSA;;;2026-11-28;Poland_IIILiga_Group3;Poland_IIILiga_Group3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Switzerland_SuperLeague;Grasshoppers;Basilea;65.40441993124293;BASSA;;;2026-11-28;Switzerland_SuperLeague;Switzerland_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Netherlands_EersteDivisie;FC Emmen;Helmond;65.32750433396377;BASSA;;;2026-11-28;Netherlands_EersteDivisie;Netherlands_EersteDivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group1;Warta Sieradz;LKS Lodz 2;65.32563637609718;BASSA;;;2026-11-28;Poland_IIILiga_Group1;Poland_IIILiga_Group1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Netherlands_TweedeDivisie;Kozakken Boys;AFC;65.31405009341242;BASSA;;;2026-11-28;Netherlands_TweedeDivisie;Netherlands_TweedeDivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Dartford;Cray Wanderers;65.26970311896952;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Anstey Nomads;Stratford;65.08087026021789;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Pirmasens;Worms;65.07724102787962;BASSA;;;2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Germany_Oberliga_RheinlandPfalzSaar;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;USA_MLS;Philadelphia Union;New England Revolution;65.05307637198412;BASSA;;;2026-11-28;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_BadenWurttemberg;Essingen;Young Boys Reutlingen;64.99112369887565;BASSA;;;2026-11-28;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nord;Eimsbutteler;Norderstedt;64.9910524855777;BASSA;;;2026-11-28;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Sud;Einheit Wernigerode;Weissenfels;64.97982103765538;BASSA;;;2026-11-28;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Israele_LigaAlefNorth;Maccabi Neve Shaanan Eldad;H. Migdal HaEmek;64.86724275863914;BASSA;;;2026-11-28;Israele_LigaAlefNorth;Israele_LigaAlefNorth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Al Loa;Al Entesar;64.85994497107144;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Wales_CymruSouth;Aberystwyth;Pontypridd;64.82704645754403;BASSA;;;2026-11-28;Wales_CymruSouth;Wales_CymruSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nord;VfB Oldenburg;Todesfelde;64.82256822855655;BASSA;;;2026-11-28;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Real Bedford;Needham Market;64.81274378365423;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nord;Schoningen;Brema 2;64.74900180716897;BASSA;;;2026-11-28;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieD_GironeG;Gelbison;Monastir;64.73360932379666;BASSA;;;2026-11-28;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_BadenWurttemberg;Pforzheim;FC Holzhausen;64.63403858461749;BASSA;;;2026-11-28;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Luton;Oxford Utd;64.62093176618303;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria3;FC Pucioasa;Vointa Crevedia;64.616671307585;BASSA;;;2026-11-28;Romania_Liga3Seria3;Romania_Liga3Seria3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_BadenWurttemberg;Teningen;Normannia Gmund;64.61441945011973;BASSA;;;2026-11-28;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_2Liga;Amstetten;St. Polten;64.59074526087575;BASSA;;;2026-11-28;Austria_2Liga;Austria_2Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_DruhaLiga;Podillya Khmelnytskyi;Nyva Ternopil 2;64.4491756595925;BASSA;;;2026-11-28;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;USA_MLS;Columbus Crew;Inter Miami;64.40452806823495;BASSA;;;2026-11-28;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Botswana_PremierLeague;Tafic FC;Township Rollers;64.3098027125974;BASSA;;;2026-11-28;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Chichester;Uxbridge;64.30318288978674;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_2LigRedGroup;Karacabey Bld.;Sakaryaspor;64.22464293590697;BASSA;;;2026-11-28;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria1;Adjud;V. Onesti;64.11457895157938;BASSA;;;2026-11-28;Romania_Liga3Seria1;Romania_Liga3Seria1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_Championship;West Ham;Stoke;64.08249402121352;BASSA;;;2026-11-28;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_LigaPremierSerieA;Acambaro;Real Refineros;64.0795886274181;BASSA;;;2026-11-28;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteTwo;Mintack;Tonnerre;63.978450287416166;BASSA;;;2026-11-28;Camerun_EliteTwo;Camerun_EliteTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Worcester;Leiston;63.96139737205373;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteTwo;Elecsport;Kumba;63.955743679863055;BASSA;;;2026-11-28;Camerun_EliteTwo;Camerun_EliteTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Norway_Eliteserien;Bodo/Glimt;KFUM Oslo;63.890086820955204;BASSA;;;2026-11-28;Norway_Eliteserien;Norway_Eliteserien;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group1;Zambrow;Swit;63.885224673719165;BASSA;;;2026-11-28;Poland_IIILiga_Group1;Poland_IIILiga_Group1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Sudwest;Steinbach Haiger;Sandhausen;63.85780337330086;BASSA;;;2026-11-28;Germany_Regionalliga_Sudwest;Germany_Regionalliga_Sudwest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Jubbah;Al Qous;63.7543106080118;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Stourbridge;Rushall;63.661820553229695;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_1Lig;Sivasspor;Bodrumspor;63.6330529997898;BASSA;;;2026-11-28;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_SchleswigHolstein;Oldenburger;Nordmark Satrup;63.62667977513987;BASSA;;;2026-11-28;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Nord;Ingolstadt 2;Aschaffenburg;63.60469276172438;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Nord;Germany_Oberliga_Bayern_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Netherlands_Eredivisie;Excelsior;Telstar;63.58018650978057;BASSA;;;2026-11-28;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_SuperLeague;Persija Jakarta;Garudayaksa;63.330515100154905;BASSA;;;2026-11-28;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Lipno Steszew;Wda Swiecie;63.30634453092474;BASSA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Leamington;Alvechurch;63.25492533651765;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Berkhamsted;Evesham;63.195529474718334;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;CzechRepublic_3CFL_GroupA;Slavia Praga U20;Sparta Praga B;63.083641771977184;BASSA;;;2026-11-28;CzechRepublic_3CFL_GroupA;CzechRepublic_3CFL_GroupA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Lussemburgo_BGLLigue;Wiltz;Hostert;63.00797689835188;BASSA;;;2026-11-28;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group4;Wisla 2;Korona 2;62.981889079766454;BASSA;;;2026-11-28;Poland_IIILiga_Group4;Poland_IIILiga_Group4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Brentwood;Whitehawk;62.96365101474054;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Sud;Heimstetten;Schwabmunchen;62.95086218604704;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Sud;Germany_Oberliga_Bayern_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Salford;Gillingham FC;62.93046690141368;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Yate Town;Hanworth;62.91757510913427;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SouthKorea_KLeague1;Seoul;Daejeon;62.87867321354324;BASSA;;;2026-11-28;SouthKorea_KLeague1;SouthKorea_KLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Burgess Hill;Eastbourne Boro;62.85942991992452;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;USA_MLS;Houston Dynamo;San Jose Earthquakes;62.79976523622148;BASSA;;;2026-11-28;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nord;Delmenhorst;Jeddeloh;62.754630358400675;BASSA;;;2026-11-28;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bolivia_DivisionProfesional;Nacional Potosi;Oriente Petrolero;62.69935324401917;BASSA;;;2026-11-28;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Slovakia_NikeLiga;Slovan Bratislava;Kosice;62.68147509128031;BASSA;;;2026-11-28;Slovakia_NikeLiga;Slovakia_NikeLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteOne;Unisport Bafang;Gazelle;62.61772599082064;BASSA;;;2026-11-28;Camerun_EliteOne;Camerun_EliteOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_ChallengerProLeague;Patro Eisden;Gent U23;62.61512446185281;BASSA;;;2026-11-28;Belgium_ChallengerProLeague;Belgium_ChallengerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Bishop's Stortford;Peterborough Sports;62.53870960932465;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_ChallengerProLeague;Sporting Lokeren;Beerschot VA;62.4970338449447;BASSA;;;2026-11-28;Belgium_ChallengerProLeague;Belgium_ChallengerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Hungary_NBI;Kisvarda;Nyiregyhaza;62.49096796007908;BASSA;;;2026-11-28;Hungary_NBI;Hungary_NBI;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Ahrweiler;RW Wittlich;62.483931735822814;BASSA;;;2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Germany_Oberliga_RheinlandPfalzSaar;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_Championship;Millwall;Burnley;62.48224732599169;BASSA;;;2026-11-28;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Israele_LigathaAl;B. Jerusalem;Hapoel Jerusalem;62.44055999046464;BASSA;;;2026-11-28;Israele_LigathaAl;Israele_LigathaAl;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Denmark_1stDivision;Hillerod;Vendsyssel;62.37091581898282;BASSA;;;2026-11-28;Denmark_1stDivision;Denmark_1stDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nord;SC Weiche-08;Hannoverscher SC;62.34687643324583;BASSA;;;2026-11-28;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria4;Progresul Fundulea;Unirea Branistea;62.345406877070374;BASSA;;;2026-11-28;Romania_Liga3Seria4;Romania_Liga3Seria4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Sud;1.FC Frankfurt;Bautzen;62.338925217963414;BASSA;;;2026-11-28;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group1;Weszlo;LKS Lomza;62.26144191562612;BASSA;;;2026-11-28;Poland_IIILiga_Group1;Poland_IIILiga_Group1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_Championship;West Brom;Bristol City;62.24978671332002;BASSA;;;2026-11-28;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Vietnam_VLeague1;Hanoi FC;Hong Linh Ha Tinh;62.24054677180628;BASSA;;;2026-11-28;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bermuda_PremierLeague;PHC Zebras;North Village Rams;62.22854272017546;BASSA;;;2026-11-28;Bermuda_PremierLeague;Bermuda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Swindon;Chesterfield;62.178439153192336;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;RW Koblenz;Mechtersheim;62.1628971643389;BASSA;;;2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Germany_Oberliga_RheinlandPfalzSaar;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Uzbekistan_SuperLeague;Neftchi Fargona;Din. Samarkand;62.09077204267639;BASSA;;;2026-11-28;Uzbekistan_SuperLeague;Uzbekistan_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Myanmar_MLeague;Shan Utd;Sagaing Utd;62.08584679768193;BASSA;;;2026-11-28;Myanmar_MLeague;Myanmar_MLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria1;CSM Vaslui;CSM Pascani;62.070856894630246;BASSA;;;2026-11-28;Romania_Liga3Seria1;Romania_Liga3Seria1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;France_Ligue1;Le Mans;Lilla;62.013317160305505;BASSA;;;2026-11-28;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Nord;Neumarkt;Bayern Hof;62.01202407024885;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Nord;Germany_Oberliga_Bayern_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Kotwica Kornik;Swinoujscie;62.01153688350474;BASSA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Hessen;Friedberg;Hummetroth;62.0111047457266;BASSA;;;2026-11-28;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_Championship;QPR;Sheffield Utd;61.987825513357386;BASSA;;;2026-11-28;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Qatar_QSL;Al Ahli Doha;Al Duhail;61.97839067916359;BASSA;;;2026-11-28;Qatar_QSL;Qatar_QSL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Cosmos Koblenz;Diefflen;61.97620713262282;BASSA;;;2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Germany_Oberliga_RheinlandPfalzSaar;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_2LigRedGroup;Inegolspor;24 Erzincanspor;61.933879848179494;BASSA;;;2026-11-28;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_SuperLeague;Bali United;FC Bhayangkara;61.887366899775486;BASSA;;;2026-11-28;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_Wien;1980 Wien;Floridsdorfer AC (Am);61.85891514236403;BASSA;;;2026-11-28;Austria_Wien;Austria_Wien;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_ProfessionalLeague;Al Hazem;Al Nassr FC;61.85763018265933;BASSA;;;2026-11-28;SaudiArabia_ProfessionalLeague;SaudiArabia_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Japan_J1League;Kyoto;C-Osaka;61.85705720564057;BASSA;;;2026-11-28;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Sud;Eilenburg;Halberstadt;61.790711711344805;BASSA;;;2026-11-28;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Hungary_NBI;MTK Budapest;Ujpest;61.72814928452417;BASSA;;;2026-11-28;Hungary_NBI;Hungary_NBI;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Malta_ChallengeLeague;Fgura;Tarxien;61.713084265603435;BASSA;;;2026-11-28;Malta_ChallengeLeague;Malta_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal2;Farense;Leiria;61.69135102859108;BASSA;;;2026-11-28;Portugal_LigaPortugal2;Portugal_LigaPortugal2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteOne;Aigle Moungo;Bamenda;61.685034328314124;BASSA;;;2026-11-28;Camerun_EliteOne;Camerun_EliteOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Rochdale;Barnet;61.67095102916912;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieB;Palermo;Benevento;61.65875795120526;BASSA;;;2026-11-28;Italy_SerieB;Italy_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;France_Ligue1;Le Havre;Strasburgo;61.625349106376106;BASSA;;;2026-11-28;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Scotland_Premiership;Dundee Utd;St. Johnstone;61.59857349931441;BASSA;;;2026-11-28;Scotland_Premiership;Scotland_Premiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Botswana_PremierLeague;Morupule;Enesia;61.57879335078144;BASSA;;;2026-11-28;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_LigaPremierSerieA;Delfines Coatzacoalcos;Ciervos;61.554527442364645;BASSA;;;2026-11-28;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_2Liga;Voitsberg;Austria (Am);61.48882929647451;BASSA;;;2026-11-28;Austria_2Liga;Austria_2Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_LigaPremierSerieA;ACF Zapotlanejo;Vaqueros Reynosa;61.47352035692205;BASSA;;;2026-11-28;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Israele_LigathaAl;H. Haifa;Ironi Tiberias;61.41078309801098;BASSA;;;2026-11-28;Israele_LigathaAl;Israele_LigathaAl;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Plymouth Parkway;Sholing;61.3924719451547;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Engers;Eisbachtal;61.365135480742296;BASSA;;;2026-11-28;Germany_Oberliga_RheinlandPfalzSaar;Germany_Oberliga_RheinlandPfalzSaar;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Bundesliga;Amburgo;Bayern;61.23810063928824;BASSA;;;2026-11-28;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Division1;Termalica B-B.;S. Rzeszow;61.20750532997948;BASSA;;;2026-11-28;Poland_Division1;Poland_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Slovakia_NikeLiga;Komarno;Zilina;61.184281576895806;BASSA;;;2026-11-28;Slovakia_NikeLiga;Slovakia_NikeLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group4;Czarni Polaniec;Siarka Tarnobrzeg;61.1571116851769;BASSA;;;2026-11-28;Poland_IIILiga_Group4;Poland_IIILiga_Group4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_SuperLeague;PSIM Yogyakarta;Persijap Jepara;61.15270022250364;BASSA;;;2026-11-28;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nordost;Hallescher;Greifswald;61.14562992270146;BASSA;;;2026-11-28;Germany_Regionalliga_Nordost;Germany_Regionalliga_Nordost;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_LaLiga2;Eibar;Burgos CF;61.140177052327985;BASSA;;;2026-11-28;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Cheshunt;Ramsgate;61.13243850315667;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SouthKorea_KLeague2;Gimhae;Seongnam;61.097080708713214;BASSA;;;2026-11-28;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bolivia_DivisionProfesional;Academia del Balompie;Tomayapo;61.06004019263024;BASSA;;;2026-11-28;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieA;Torino;Lazio;61.04405634613256;BASSA;;;2026-11-28;Italy_SerieA;Italy_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Hungary_NBII;Kazincbarcika;Tiszakecske;61.04398311977616;BASSA;;;2026-11-28;Hungary_NBII;Hungary_NBII;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Banbury;Halesowen;61.02503007226774;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Ekstraklasa;Slask;Katowice;60.98669651865334;BASSA;;;2026-11-28;Poland_Ekstraklasa;Poland_Ekstraklasa;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Chippenham;Bath;60.92869767750565;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Redcar Athletic;Workington;60.926896294134444;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Fleetwood;Accrington;60.88065032992807;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;CS Din. Bucuresti;CSC Dumbravita;60.83970407275794;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Hanwell Town;Frome;60.81676986928104;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_SuperLeague;PSM Makassar;Dewa United;60.79032244255147;BASSA;;;2026-11-28;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_Championship;Wrexham;Portsmouth;60.77550627602955;BASSA;;;2026-11-28;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;USA_MLS;Real Salt Lake;Vancouver Whitecaps;60.76898976243628;BASSA;;;2026-11-28;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_DruhaLiga;Dnister Zalishchyky;Nyva Vinnytsya;60.722780118812544;BASSA;;;2026-11-28;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Rotherham;Oldham;60.70825451104351;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Nord;Reinickendorfer Fuchse;Siedenbollentin;60.70654976798636;BASSA;;;2026-11-28;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Serbia_PrvaLiga;Javor;Sp. Subotica;60.62671015147425;BASSA;;;2026-11-28;Serbia_PrvaLiga;Serbia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieB;L.R. Vicenza;Cesena;60.62426664002886;BASSA;;;2026-11-28;Italy_SerieB;Italy_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Hessen;Unter-Flockenbach;RW Walldorf;60.60652517979989;BASSA;;;2026-11-28;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Grom Nowy Staw;Notec Czarnkow;60.59545007645164;BASSA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_1Lig;Bandirmaspor;Batman Petrolspor;60.567566451103986;BASSA;;;2026-11-28;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Chatham;Carshalton;60.54394166740713;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Shrewsbury;Cheltenham;60.51096367061216;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Nord;Nordlingen;Wurzburger FV;60.506247746037;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Nord;Germany_Oberliga_Bayern_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Niedersachsen;Braunschweig U23;Heeslinger;60.48413777520113;BASSA;;;2026-11-28;Germany_Oberliga_Niedersachsen;Germany_Oberliga_Niedersachsen;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Scotland_Premiership;Aberdeen;Dundee FC;60.44874388275188;BASSA;;;2026-11-28;Scotland_Premiership;Scotland_Premiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Japan_J1League;Kashima;Okayama;60.4470652226568;BASSA;;;2026-11-28;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Bromley;Burton;60.44577747967268;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bolivia_DivisionProfesional;GV San Jose;Real Potosi;60.440709601362585;BASSA;;;2026-11-28;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Division2;Slask 2;Podhale Nowy Targ;60.40436229201921;BASSA;;;2026-11-28;Poland_Division2;Poland_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal2;Lusitania FC;Vizela;60.390273917871276;BASSA;;;2026-11-28;Portugal_LigaPortugal2;Portugal_LigaPortugal2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Sud;Pipinsried;Schalding;60.387102528365546;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Sud;Germany_Oberliga_Bayern_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1ACFF;RWDM Brussels;Onhaye;60.38250267771903;BASSA;;;2026-11-28;Belgium_NationalDivision1ACFF;Belgium_NationalDivision1ACFF;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nordost;Altglienicke;Aue;60.37992096204611;BASSA;;;2026-11-28;Germany_Regionalliga_Nordost;Germany_Regionalliga_Nordost;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_LaLiga;Real Madrid;Alaves;60.36264351272887;BASSA;;;2026-11-28;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Sud;Kirchanschoring;Gundelfingen;60.33189457010195;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Sud;Germany_Oberliga_Bayern_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Slovakia_NikeLiga;Podbrezova;Dun. Streda;60.32592686652723;BASSA;;;2026-11-28;Slovakia_NikeLiga;Slovakia_NikeLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_BadenWurttemberg;Villingen;Balingen;60.30954366588431;BASSA;;;2026-11-28;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_SuperLeague;Madura United;Java United;60.30079965390637;BASSA;;;2026-11-28;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group4;Busko-Zdroj;Wieczysta Krakow 2;60.298058774306284;BASSA;;;2026-11-28;Poland_IIILiga_Group4;Poland_IIILiga_Group4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_PershaLiga;Metalist Kharkiv;Zhytomyr 2;60.284219442944156;BASSA;;;2026-11-28;Ukraine_PershaLiga;Ukraine_PershaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Bayern;Vilzing;Eltersdorf;60.272295644242504;BASSA;;;2026-11-28;Germany_Regionalliga_Bayern;Germany_Regionalliga_Bayern;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Bundesliga;Magonza;Union Berlino;60.25751462129766;BASSA;;;2026-11-28;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Scotland_Premiership;Rangers;Falkirk;60.2367328431853;BASSA;;;2026-11-28;Scotland_Premiership;Scotland_Premiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Leatherhead;Lewes;60.235082568751174;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Jerash;Al Jubail;60.18081182530965;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_Championship_East;Persela;RANS Nusantara;60.162693312187955;BASSA;;;2026-11-28;Indonesia_Championship_East;Indonesia_Championship_East;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Sud;Erlbach;TSV 1880 Wasserburg;60.09177432947909;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Sud;Germany_Oberliga_Bayern_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Ashton Utd;Stockton;60.06589760373243;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Nord;Bamberg;Gebenbach;60.049102507594974;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Nord;Germany_Oberliga_Bayern_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieC_GironeA;Lumezzane;Desenzano;60.01533261235996;BASSA;;;2026-11-28;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Bundesliga;Colonia;Elversberg;59.97198088979958;BASSA;;;2026-11-28;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Walsall;Northampton;59.971044150665406;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_LigaPremierSerieA;Guerreros de Autlan;Saltillo;59.90127710011836;BASSA;;;2026-11-28;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueNorthEast;Fratria 2;Aksakovo;59.89485660357895;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Hungary_NBII;Mezokovesd;Szentlorinc;59.89450289004201;BASSA;;;2026-11-28;Hungary_NBII;Hungary_NBII;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Whyteleafe;Aveley;59.884346921411115;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_PrimeraPremier;Cordobes FC;Tritones Vallarta;59.81083911510865;BASSA;;;2026-11-28;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Nordost;RSV Eintracht;BFC Preussen;59.74778919229513;BASSA;;;2026-11-28;Germany_Regionalliga_Nordost;Germany_Regionalliga_Nordost;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group4;Ostrowiec;Star Starachowice;59.73305981144933;BASSA;;;2026-11-28;Poland_IIILiga_Group4;Poland_IIILiga_Group4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria2;Tricolorul Breaza;Valenii de Munte;59.68202224657936;BASSA;;;2026-11-28;Romania_Liga3Seria2;Romania_Liga3Seria2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Vietnam_VLeague2;Quy Nhon United;Khanh Hoa;59.6739903042789;BASSA;;;2026-11-28;Vietnam_VLeague2;Vietnam_VLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Division1;Podbeskidzie;Grodzisk M.;59.65091676956863;BASSA;;;2026-11-28;Poland_Division1;Poland_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria4;Agigea;Portul Constanta;59.64153268615606;BASSA;;;2026-11-28;Romania_Liga3Seria4;Romania_Liga3Seria4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Croatia_HNL;Osijek;Rijeka;59.62712475313151;BASSA;;;2026-11-28;Croatia_HNL;Croatia_HNL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Botswana_PremierLeague;Extension Gunners;Tonota;59.575852880476;BASSA;;;2026-11-28;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_PrimeraPremier;La Piedad;Lobos ULMX;59.575548072460336;BASSA;;;2026-11-28;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Division2;Leczna;Swit Szczecin;59.55815480659844;BASSA;;;2026-11-28;Poland_Division2;Poland_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_PremierLeague;Ipswich;Aston Villa;59.50450120266465;BASSA;;;2026-11-28;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthEast;Sekirovo Rakovski;Dimitrovgrad;59.4649412783072;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria4;Agricola Borcea;Axiopolis Cernavoda;59.40610640810409;BASSA;;;2026-11-28;Romania_Liga3Seria4;Romania_Liga3Seria4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_LaLiga2;Albacete;Tenerife;59.40538192435015;BASSA;;;2026-11-28;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_2Bundesliga;Osnabruck;Hannover;59.37913277522557;BASSA;;;2026-11-28;Germany_2Bundesliga;Germany_2Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;EmiratiArabi_UAELeague;Al Wasl;Al Dhafra;59.35704058788125;BASSA;;;2026-11-28;EmiratiArabi_UAELeague;EmiratiArabi_UAELeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Wales_CymruPremier;Holywell;Llandudno;59.29927243217895;BASSA;;;2026-11-28;Wales_CymruPremier;Wales_CymruPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Georgia_Liga3;Khobi;Iberia 1999 2;59.28677201795941;BASSA;;;2026-11-28;Georgia_Liga3;Georgia_Liga3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_Championship_East;Persis Solo;Sidoarjo;59.28545174705992;BASSA;;;2026-11-28;Indonesia_Championship_East;Indonesia_Championship_East;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;USA_MLS;Cincinnati;Nashville SC;59.274384555488105;BASSA;;;2026-11-28;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_2Liga;SK Rapid 2;Kapfenberg;59.269755513707466;BASSA;;;2026-11-28;Austria_2Liga;Austria_2Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1VV;Lyra-Lierse;Tienen;59.25110882829537;BASSA;;;2026-11-28;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;France_Ligue1;Angers;Lens;59.21770846007931;BASSA;;;2026-11-28;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_West;FC Gutersloh;Lotte;59.21014544667334;BASSA;;;2026-11-28;Germany_Regionalliga_West;Germany_Regionalliga_West;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Sud;Ismaning;Deisenhofen;59.20686967343267;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Sud;Germany_Oberliga_Bayern_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria3;Berca;Viitorul Corbeanca;59.130953355154844;BASSA;;;2026-11-28;Romania_Liga3Seria3;Romania_Liga3Seria3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Sud;Rosenheim;Landshut;59.13048743608835;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Sud;Germany_Oberliga_Bayern_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Cleethorpes;Quorn;59.108618298454395;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Russia_PremierLeague;Kazan;Akron Togliatti;59.09366411812063;BASSA;;;2026-11-28;Russia_PremierLeague;Russia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Japan_J1League;Kobe;Chiba;59.08960911475989;BASSA;;;2026-11-28;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Dulwich Hamlet;Stanway;59.07357814818126;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_2Bundesliga;Dresda;St. Pauli;59.0538307447098;BASSA;;;2026-11-28;Germany_2Bundesliga;Germany_2Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Cambogia_CPL;Boeung Ket;Tiffy Army;59.02239728661234;BASSA;;;2026-11-28;Cambogia_CPL;Cambogia_CPL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bansko;Natsional Sofia;58.894450761844986;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthernIreland_NIFLPremiership;Limavady;Portadown;58.878139395440684;BASSA;;;2026-11-28;NorthernIreland_NIFLPremiership;NorthernIreland_NIFLPremiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup1;R. Union;Arenas Getxo;58.81237602137638;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieC_GironeA;Pergolettese;Giana Erminio;58.74119576132893;BASSA;;;2026-11-28;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Japan_J2League;Omiya Ardija;Imabari;58.713446610527406;BASSA;;;2026-11-28;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bangladesh_BFL;Chattogram;Brothers U.;58.665669982939164;BASSA;;;2026-11-28;Bangladesh_BFL;Bangladesh_BFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria1;VSK Gyergyo;Targu Secuiesc;58.647188149896124;BASSA;;;2026-11-28;Romania_Liga3Seria1;Romania_Liga3Seria1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal2;Sporting B;Amarante;58.645894518292316;BASSA;;;2026-11-28;Portugal_LigaPortugal2;Portugal_LigaPortugal2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Colchester;York;58.622743204860896;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Poole;Havant & W;58.61950806708415;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieA;Inter;Genoa;58.552754600993;BASSA;;;2026-11-28;Italy_SerieA;Italy_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;CzechRepublic_1Liga;Hradec Kralove;Bohemians;58.531070886543915;BASSA;;;2026-11-28;CzechRepublic_1Liga;CzechRepublic_1Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group3;Polkowice;Kluczbork;58.53049162932591;BASSA;;;2026-11-28;Poland_IIILiga_Group3;Poland_IIILiga_Group3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_Championship;Birmingham;Bolton;58.52619801642229;BASSA;;;2026-11-28;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_2Liga;BW Linz;Sturm Graz 2;58.51944073308505;BASSA;;;2026-11-28;Austria_2Liga;Austria_2Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_Wien;Kagran;WAF Brigittenau;58.51481853294519;BASSA;;;2026-11-28;Austria_Wien;Austria_Wien;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Nord;Schwerin;Rathenow;58.43849086892148;BASSA;;;2026-11-28;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthernIreland_NIFLPremiership;Bangor FC;C. Rangers;58.41382470902836;BASSA;;;2026-11-28;NorthernIreland_NIFLPremiership;NorthernIreland_NIFLPremiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Azerbaijan_PremierLeague;Sabah FC;Araz;58.33525718439557;BASSA;;;2026-11-28;Azerbaijan_PremierLeague;Azerbaijan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Scotland_Premiership;St. Mirren;Kilmarnock;58.32463803149837;BASSA;;;2026-11-28;Scotland_Premiership;Scotland_Premiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup2;CE Europa;Villarreal B;58.29549378696448;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_2Liga;Admira;Liefering;58.2667074982423;BASSA;;;2026-11-28;Austria_2Liga;Austria_2Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Wrzesnia;Sroda;58.2620829440145;BASSA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria3;Paulesti;Moreni;58.250783072595254;BASSA;;;2026-11-28;Romania_Liga3Seria3;Romania_Liga3Seria3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria7;Viitorul Arad;Blaj;58.24164864118817;BASSA;;;2026-11-28;Romania_Liga3Seria7;Romania_Liga3Seria7;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Leicester;Mansfield;58.23346333762305;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup2;UD Ibiza;Atl. Madrid B;58.204867475449575;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Scotland_Premiership;Motherwell;Hibernian;58.19925747516146;BASSA;;;2026-11-28;Scotland_Premiership;Scotland_Premiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_ChallengerProLeague;Club Brugge U23;K. Lierse S.K.;58.192456604997304;BASSA;;;2026-11-28;Belgium_ChallengerProLeague;Belgium_ChallengerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_PrimeraPremier;Racing de Veracruz;Pioneros;58.176081843299684;BASSA;;;2026-11-28;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SouthKorea_KLeague2;Yongin;Paju Frontier;58.11073286890879;BASSA;;;2026-11-28;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Wimbledon;Barnsley;58.101704272037544;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_DruhaLiga;SK Metalurh;Atlet Kyiv;58.0483343368852;BASSA;;;2026-11-28;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_PrimeraPremier;Purepechas;Irapuato;58.034881251430704;BASSA;;;2026-11-28;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_LaLiga2;Valladolid;Real Sociedad B;58.025400030867424;BASSA;;;2026-11-28;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_PershaLiga;Prykarpattya;Kulikiv;58.01895306710962;BASSA;;;2026-11-28;Ukraine_PershaLiga;Ukraine_PershaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Cipro_CyprusLeague;Anorthosis;Karmiotissa;58.00432201654496;BASSA;;;2026-11-28;Cipro_CyprusLeague;Cipro_CyprusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group3;Stilon Gorzow;BKS Sparta Katowice;57.99230743595047;BASSA;;;2026-11-28;Poland_IIILiga_Group3;Poland_IIILiga_Group3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Al Najoom;Al Washm;57.9723783149791;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_2LigWhiteGroup;Corluspor;Sebat Spor Kulubu;57.94120584755726;BASSA;;;2026-11-28;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group4;Moravia Morawica;Lubaczow;57.919191442764074;BASSA;;;2026-11-28;Poland_IIILiga_Group4;Poland_IIILiga_Group4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_PershaLiga;Viktoria;Lokomotyv Kyiv;57.85846997260853;BASSA;;;2026-11-28;Ukraine_PershaLiga;Ukraine_PershaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthernIreland_NIFLChampionship;Queens Univ.;Rathfriland;57.85735756384363;BASSA;;;2026-11-28;NorthernIreland_NIFLChampionship;NorthernIreland_NIFLChampionship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup1;CD Coria;Ponferradina;57.85689019845388;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Al Hada;Al Shoalah;57.84210882318445;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Nord;Grossbardorf;Kornburg;57.830054136424614;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Nord;Germany_Oberliga_Bayern_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_NOFV_Nord;Mahlsdorf;Wismar;57.815212943303386;BASSA;;;2026-11-28;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mauritania_Ligue1;Nouakchott King's;Chemal;57.81121086680038;BASSA;;;2026-11-28;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Burundi_PrimusLeague;Inter Star;Young Star;57.79328779318439;BASSA;;;2026-11-28;Burundi_PrimusLeague;Burundi_PrimusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_2Bundesliga;Hertha;Karlsruher;57.779709939772886;BASSA;;;2026-11-28;Germany_2Bundesliga;Germany_2Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Hyde;Warrington;57.77656689601925;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup2;Jaen;Aguilas FC;57.73331987892845;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Eswatini_SwaziMTNPremierLeague;Royal Leopards;Mbabane Swallows;57.71192185574857;BASSA;;;2026-11-28;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria1;Bradul Putna;Aerostar;57.69561160635141;BASSA;;;2026-11-28;Romania_Liga3Seria1;Romania_Liga3Seria1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierCentral;Stamford;Leighton Town;57.579605550931575;BASSA;;;2026-11-28;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Serbia_PrvaLiga;Vrsac;Jedinstvo U.;57.528250064118424;BASSA;;;2026-11-28;Serbia_PrvaLiga;Serbia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_1MFL;Tikves;Shkendija;57.47965667318391;BASSA;;;2026-11-28;NorthMacedonia_1MFL;NorthMacedonia_1MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_2Liga;Bregenz;A. Salzburg;57.47568155765279;BASSA;;;2026-11-28;Austria_2Liga;Austria_2Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Bundesliga;Stoccarda;Francoforte;57.46517321090412;BASSA;;;2026-11-28;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Hungary_NBII;Gyirmot;Videoton;57.45783013622766;BASSA;;;2026-11-28;Hungary_NBII;Hungary_NBII;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1ACFF;Union Rochefortoise;Royal Union SG 2;57.44885768093919;BASSA;;;2026-11-28;Belgium_NationalDivision1ACFF;Belgium_NationalDivision1ACFF;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;HongKong_PremierLeague;North District;Southern District;57.43522456665781;BASSA;;;2026-11-28;HongKong_PremierLeague;HongKong_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_ProfessionalLeague;Al Ahli SC;Al-Taawon;57.414780627174956;BASSA;;;2026-11-28;SaudiArabia_ProfessionalLeague;SaudiArabia_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria6;Pausesti-Otasau;Farcasesti;57.41471894761676;BASSA;;;2026-11-28;Romania_Liga3Seria6;Romania_Liga3Seria6;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_IsthmianLeaguePremierDivision;Welling;Enfield Town;57.38326119599885;BASSA;;;2026-11-28;England_IsthmianLeaguePremierDivision;England_IsthmianLeaguePremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Switzerland_SuperLeague;Servette;Lausanne;57.34689503027355;BASSA;;;2026-11-28;Switzerland_SuperLeague;Switzerland_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthEast;Zagorets;Rozova Dolina;57.31439255488184;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Avro;Bamber Bridge;57.30468528656999;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueTwo;Port Vale;Newport;57.2910093814759;BASSA;;;2026-11-28;England_LeagueTwo;England_LeagueTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthernIreland_NIFLChampionship;Loughgall;Strabane Athletic;57.271940505145636;BASSA;;;2026-11-28;NorthernIreland_NIFLChampionship;NorthernIreland_NIFLChampionship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1VV;Heist;SK Roeselare;57.25705230362465;BASSA;;;2026-11-28;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup1;Unionistas;Dep. Fabril;57.256483847799466;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_2LigWhiteGroup;Sanliurfaspor;Soma Spor;57.23831189502297;BASSA;;;2026-11-28;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_LigaPremierSerieA;Canoneros;Halcones Negros;57.19662940340471;BASSA;;;2026-11-28;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Al Sharq;Al Kawkab;57.17443090894366;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Israele_LigathaAl;M. Tel Aviv;H. Petah Tikva;57.16891332467861;BASSA;;;2026-11-28;Israele_LigathaAl;Israele_LigathaAl;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Etiopia_PremierLeague;Fasil Kenema;Ethiopian Insurance;57.12239290825877;BASSA;;;2026-11-28;Etiopia_PremierLeague;Etiopia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_PremierLeague;Manchester Utd;Brentford;57.071079172128435;BASSA;;;2026-11-28;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group3;Bytom Odrzanski;Rakow 2;57.06168838471763;BASSA;;;2026-11-28;Poland_IIILiga_Group3;Poland_IIILiga_Group3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_LaLiga;Malaga;Ath. Bilbao;57.003797150252424;BASSA;;;2026-11-28;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Tanzania_LigiKuuBara;Singida Black Stars;JKT Tanzania;57.00013667612802;BASSA;;;2026-11-28;Tanzania_LigiKuuBara;Tanzania_LigiKuuBara;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_SuperLeague;Isenmulang Kalteng;PSS Sleman;56.94793833368957;BASSA;;;2026-11-28;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_DruhaLiga;Rebel Kyiv;Trostyanets;56.93422010014556;BASSA;;;2026-11-28;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Lesotho_PremierLeague;Machokha;Bantu;56.925190727030795;BASSA;;;2026-11-28;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal;Academico Viseu;Alverca;56.915509502639104;BASSA;;;2026-11-28;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group4;Hetman Zamosc;Biala Podlaska;56.89546660806551;BASSA;;;2026-11-28;Poland_IIILiga_Group4;Poland_IIILiga_Group4;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Andorra_PrimeraDivisio;Esperanca;FC Rangers;56.89323625453425;BASSA;;;2026-11-28;Andorra_PrimeraDivisio;Andorra_PrimeraDivisio;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_IIILiga_Group2;Unia Swarzedz;KKS Kalisz;56.872269467509184;BASSA;;;2026-11-28;Poland_IIILiga_Group2;Poland_IIILiga_Group2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_PrimeraPremier;Zacatepec;Los Cabos;56.79959890246812;BASSA;;;2026-11-28;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Bayern;Eichstatt;Buchbach;56.75382481763975;BASSA;;;2026-11-28;Germany_Regionalliga_Bayern;Germany_Regionalliga_Bayern;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Sud;Kottern-St. Mang;Hankofen-Hailing;56.74671561717024;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Sud;Germany_Oberliga_Bayern_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria5;Omega Sport;Progresul Spartac;56.70537099771439;BASSA;;;2026-11-28;Romania_Liga3Seria5;Romania_Liga3Seria5;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup2;Algeciras;Huesca;56.69628727677931;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieC_GironeA;Ospitaletto;Brescia;56.685807978809024;BASSA;;;2026-11-28;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Septemvri Simitli;Balkan Botevgrad;56.664327562487884;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Al Rawdah;Qilwah;56.664015304446345;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Eswatini_SwaziMTNPremierLeague;Madlenya;Manzini Sea Birds;56.60332541464519;BASSA;;;2026-11-28;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;France_Ligue1;Nizza;Troyes;56.59203229926;BASSA;;;2026-11-28;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Gainsborough;Alfreton;56.52293403622226;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria2;CSM Sacele;Olimpic Zarnesti;56.517731763635695;BASSA;;;2026-11-28;Romania_Liga3Seria2;Romania_Liga3Seria2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Hessen;Baunatal;Hadamar;56.49952973763218;BASSA;;;2026-11-28;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria8;SCM Zalau;Transilvania Sport Academy;56.48967378040339;BASSA;;;2026-11-28;Romania_Liga3Seria8;Romania_Liga3Seria8;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria3;CSO Plopeni;Progresul Draganesti;56.48257282322253;BASSA;;;2026-11-28;Romania_Liga3Seria3;Romania_Liga3Seria3;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_SouthernLeaguePremierSouth;Bracknell;Wimborne;56.480754244946986;BASSA;;;2026-11-28;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Burundi_PrimusLeague;Rukinzo;Never Give Up Academy;56.434159894672455;BASSA;;;2026-11-28;Burundi_PrimusLeague;Burundi_PrimusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bosnia_WWINLigaBiH;Velez Mostar;Zeljeznicar;56.35039614094827;BASSA;;;2026-11-28;Bosnia_WWINLigaBiH;Bosnia_WWINLigaBiH;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Switzerland_ChallengeLeague;Xamax;Nyonnais;56.31513987111782;BASSA;;;2026-11-28;Switzerland_ChallengeLeague;Switzerland_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_DruhaLiga;Penuel Kryvyi Rih;Lozova;56.30918497480862;BASSA;;;2026-11-28;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueNorthEast;Ludogorets III;Chernolomets;56.28607655056971;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1ACFF;Meux;Renaissance Mons;56.26966449735497;BASSA;;;2026-11-28;Belgium_NationalDivision1ACFF;Belgium_NationalDivision1ACFF;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup1;UD Logrones;Barakaldo;56.24968025338381;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup1;Zamora;Pontevedra;56.24199996828556;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1VV;Thes Sport;Merelbeke;56.19484188496786;BASSA;;;2026-11-28;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Uzbekistan_SuperLeague;Qizilqum;Pakhtakor;56.16088253251038;BASSA;;;2026-11-28;Uzbekistan_SuperLeague;Uzbekistan_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthernIreland_NIFLPremiership;Ballymena;Cliftonville;56.105378448989015;BASSA;;;2026-11-28;NorthernIreland_NIFLPremiership;NorthernIreland_NIFLPremiership;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Curzon Ashton;Bury;56.0903851823917;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bahrain_PremierLeague;Aali Club;Al Riffa;56.02271483754093;BASSA;;;2026-11-28;Bahrain_PremierLeague;Bahrain_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Division1;Arka;Ruch;55.99623351992108;BASSA;;;2026-11-28;Poland_Division1;Poland_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_Liga3_SerieA;Ferreira;AD Marco 09;55.99184056441954;BASSA;;;2026-11-28;Portugal_Liga3_SerieA;Portugal_Liga3_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bangladesh_BFL;City Club;PWD Sports Club;55.9433592771467;BASSA;;;2026-11-28;Bangladesh_BFL;Bangladesh_BFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Switzerland_ChallengeLeague;Wil;Yverdon;55.93741858746868;BASSA;;;2026-11-28;Switzerland_ChallengeLeague;Switzerland_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Serbia_PrvaLiga;Teleoptik;Smederevo;55.93148898821069;BASSA;;;2026-11-28;Serbia_PrvaLiga;Serbia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Tanzania_LigiKuuBara;Simba;Polisi Tanzania;55.88228819500192;BASSA;;;2026-11-28;Tanzania_LigiKuuBara;Tanzania_LigiKuuBara;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_JupilerProLeague;Westerlo;RAAL La Louviere;55.84616367320607;BASSA;;;2026-11-28;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Russia_PremierLeague;Baltika;Akhmat Grozny;55.77754018656218;BASSA;;;2026-11-28;Russia_PremierLeague;Russia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_2LigWhiteGroup;Isparta 32 Spor;Inegol Kafkas;55.754396013862376;BASSA;;;2026-11-28;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Strumska Slava;CSKA Sofia III;55.74546081506817;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthernIreland_NIFLChampionship;Newington;Glenavon;55.745296477027125;BASSA;;;2026-11-28;NorthernIreland_NIFLChampionship;NorthernIreland_NIFLChampionship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueNorthEast;Dorostol;Olympic Varna;55.73407135022973;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Vietnam_VLeague1;Ho Chi Minh;Gia Lai;55.693191579148916;BASSA;;;2026-11-28;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Venezuela_LigaFUTVE2;Lara;Barquisimeto;55.63049664297861;BASSA;;;2026-11-28;Venezuela_LigaFUTVE2;Venezuela_LigaFUTVE2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;FC ASA Tg. Mures;CSM Satu Mare;55.62649211038134;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_Championship;Derby;Watford;55.62408763515199;BASSA;;;2026-11-28;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Armenia_PremierLeague;Noah;BKMA;55.55749973521047;BASSA;;;2026-11-28;Armenia_PremierLeague;Armenia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Japan_J1League;Shimizu;Urawa;55.51694665050944;BASSA;;;2026-11-28;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Hessen;Alzenau;VfB Marburg;55.50367317758821;BASSA;;;2026-11-28;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup2;Torremolinos;Cartagena;55.50045364219982;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Wycombe;Bradford City;55.36381141441489;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;France_Ligue1;PSG;Lorient;55.32389415572454;BASSA;;;2026-11-28;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NPFL;Plateau;Ikorodu City;55.28650910306687;BASSA;;;2026-11-28;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal;Moreirense;Santa Clara;55.28617454407959;BASSA;;;2026-11-28;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthEast;Yambol 1915;OFC Haskovo;55.19182827488701;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_Bundesliga;A. Lustenau;SK Rapid;55.18287612736002;BASSA;;;2026-11-28;Austria_Bundesliga;Austria_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Eswatini_SwaziMTNPremierLeague;Young Buffaloes;Tabankulu;55.15545103947448;BASSA;;;2026-11-28;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Stockport;Leyton Orient;55.132089819875176;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_NPLPremierDivision;Ilkeston;Emley;55.09598804046283;BASSA;;;2026-11-28;England_NPLPremierDivision;England_NPLPremierDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Botev Ihtiman;Slivnishki Geroy;55.06308565079191;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Croatia_PrvaNL;Segesta;Dubrava;55.05437982971164;BASSA;;;2026-11-28;Croatia_PrvaNL;Croatia_PrvaNL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Bayern_Nord;Cham;Stadeln;55.04130787922681;BASSA;;;2026-11-28;Germany_Oberliga_Bayern_Nord;Germany_Oberliga_Bayern_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_PremierLeague;Leeds;Coventry;55.033547977908114;BASSA;;;2026-11-28;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieC_GironeC;Sorrento;Cosenza;55.03265305092738;BASSA;;;2026-11-28;Italy_SerieC_GironeC;Italy_SerieC_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_JupilerProLeague;Charleroi;Beveren;55.017469891926865;BASSA;;;2026-11-28;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_BadenWurttemberg;Ravensburg;Bahlinger;55.0051990721889;BASSA;;;2026-11-28;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belarus_VysshayaLiga;Belshina;ML Vitebsk;54.99128459385623;BASSA;;;2026-11-28;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Moldova_SuperLiga;Milsami;Real Sireti;54.984270102944855;BASSA;;;2026-11-28;Moldova_SuperLiga;Moldova_SuperLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_DruhaLiga;SC Poltava 2;Karbon Cherkasy;54.9224806941162;BASSA;;;2026-11-28;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_1Lig;Muglaspor;Mardin 1969;54.920331522755774;BASSA;;;2026-11-28;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal;Guimaraes;Estrela;54.85878461217415;BASSA;;;2026-11-28;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal2;AFS;Leixoes;54.83054801154667;BASSA;;;2026-11-28;Portugal_LigaPortugal2;Portugal_LigaPortugal2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Italy_SerieC_GironeC;Salernitana;Monopoli;54.78353433703186;BASSA;;;2026-11-28;Italy_SerieC_GironeC;Italy_SerieC_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_2LigWhiteGroup;Hatayspor;Ankaraspor;54.71145343374273;BASSA;;;2026-11-28;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NPFL;Doma United;Rangers Int'l;54.6530775468132;BASSA;;;2026-11-28;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Slovenia_PrvaLiga;Mura;Maribor;54.62703787333078;BASSA;;;2026-11-28;Slovenia_PrvaLiga;Slovenia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;Unirea Slobozia;Popesti Leordeni;54.62267534364285;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Albania_AbissnetSuperiore;Vllaznia;Laci;54.581858766975145;BASSA;;;2026-11-28;Albania_AbissnetSuperiore;Albania_AbissnetSuperiore;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria5;Dunarea Giurgiu;Alexandria;54.529412385063495;BASSA;;;2026-11-28;Romania_Liga3Seria5;Romania_Liga3Seria5;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bosnia_WWINLigaBiH;Siroki Brijeg;Zrinjski;54.50029132370125;BASSA;;;2026-11-28;Bosnia_WWINLigaBiH;Bosnia_WWINLigaBiH;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ParvaLiga;Cherno More;Botev Plovdiv;54.49976464235476;BASSA;;;2026-11-28;Bulgaria_ParvaLiga;Bulgaria_ParvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Wigan;Plymouth;54.47655341910257;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Tanzania_LigiKuuBara;Fountain Gate;Azam;54.43437308977832;BASSA;;;2026-11-28;Tanzania_LigiKuuBara;Tanzania_LigiKuuBara;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Japan_J1League;Kashiwa;Hiroshima;54.42410460307098;BASSA;;;2026-11-28;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Montenegro_PrvaCrnogorskaLiga;Otrant;Mornar;54.36919894056742;BASSA;;;2026-11-28;Montenegro_PrvaCrnogorskaLiga;Montenegro_PrvaCrnogorskaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;CostaDAvorio_Ligue1;Stade d'Abidjan;SO Armee;54.36670676633535;BASSA;;;2026-11-28;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Stevenage;Blackpool;54.36229995537655;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Uzbekistan_ProLiga;Metallurg Bekabad;FarDU;54.315819493422715;BASSA;;;2026-11-28;Uzbekistan_ProLiga;Uzbekistan_ProLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria7;Nera Bogodinti;Ghiroda & Giarmata Vii;54.30327703990652;BASSA;;;2026-11-28;Romania_Liga3Seria7;Romania_Liga3Seria7;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;Afumati;CSM Resita;54.29473319036961;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Bundesliga;Paderborn;Schalke;54.294009176794056;BASSA;;;2026-11-28;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_SuperLig;Gaziantep;Amedspor;54.27817209153049;BASSA;;;2026-11-28;Turkey_SuperLig;Turkey_SuperLig;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Poland_Division1;Odra Opole;Polonia W.;54.22747871589485;BASSA;;;2026-11-28;Poland_Division1;Poland_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_LaLiga2;Eldense;Girona;54.18782935672157;BASSA;;;2026-11-28;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthEast;Sozopol;Maritsa Plovdiv;54.173316749408926;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Superliga;Corvinul;Farul Constanta;54.15729027855758;BASSA;;;2026-11-28;Romania_Superliga;Romania_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;Selimbar;Steaua Bucuresti;54.088525971625614;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_JupilerProLeague;Cercle Brugge;KV Mechelen;54.08683124431637;BASSA;;;2026-11-28;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Burundi_PrimusLeague;Aigle Noir;Panthere Noir;54.0752898279666;BASSA;;;2026-11-28;Burundi_PrimusLeague;Burundi_PrimusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1ACFF;St. Liege U23;OC Charleroi;54.011537599646516;BASSA;;;2026-11-28;Belgium_NationalDivision1ACFF;Belgium_NationalDivision1ACFF;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueNorthEast;Septemvri Tervel;Svetkavitsa 2014;53.95200991617665;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteTwo;Atlantic;Sable;53.925946890831014;BASSA;;;2026-11-28;Camerun_EliteTwo;Camerun_EliteTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup1;CD Extremadura;Cacereno;53.86434980756235;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Slovakia_NikeLiga;Banska Bystrica;Ruzomberok;53.82890604716856;BASSA;;;2026-11-28;Slovakia_NikeLiga;Slovakia_NikeLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Tunisia_Ligue2;AS Gabes;EM Mahdia;53.66590323048983;BASSA;;;2026-11-28;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Slavia Sofia 2;Septemvri Sofia 2;53.64416607757219;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Hessen;Hunfelder;Hanauer SC;53.61601902376132;BASSA;;;2026-11-28;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;Metalul Buzau;FC Bacau;53.56254536906504;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_Division2;Najran;Al Arabi;53.540159246140625;BASSA;;;2026-11-28;SaudiArabia_Division2;SaudiArabia_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Israele_LigathaAl;Hap. Ramat Gan;Kiryat Shmona;53.534857800403145;BASSA;;;2026-11-28;Israele_LigathaAl;Israele_LigathaAl;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;CongoDr_Ligue1;Butras;Blessing;53.52572503715003;BASSA;;;2026-11-28;CongoDr_Ligue1;CongoDr_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mauritania_Ligue1;Kedia;Douane;53.514610006845444;BASSA;;;2026-11-28;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Argentina_PrimeraNacional;Deportivo Madryn;Gimnasia Jujuy;53.500596745171734;BASSA;;;2026-11-28;Argentina_PrimeraNacional;Argentina_PrimeraNacional;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup1;Lugo;UD Ourense;53.48462226198198;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;CostaDAvorio_Ligue1;ASEC Mimosas;Adiake;53.47622139824213;BASSA;;;2026-11-28;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Austria_Bundesliga;Austria Vienna;Wolfsberger;53.427217971498834;BASSA;;;2026-11-28;Austria_Bundesliga;Austria_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Cambogia_CPL;Dangkor;Moi Kompong Dewa;53.34658192021925;BASSA;;;2026-11-28;Cambogia_CPL;Cambogia_CPL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Turkey_2LigRedGroup;Serik Spor;52 Orduspor;53.336696361687274;BASSA;;;2026-11-28;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Angola_GirabolaLeague;Libolo;Caala;53.21119034139507;BASSA;;;2026-11-28;Angola_GirabolaLeague;Angola_GirabolaLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Filippine_PFL;Maharlika;Kaya;53.18959594718638;BASSA;;;2026-11-28;Filippine_PFL;Filippine_PFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Singapore_PremierLeague;Balestier Khalsa;Hougang;52.96947525498226;BASSA;;;2026-11-28;Singapore_PremierLeague;Singapore_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belarus_VysshayaLiga;FC Minsk;Dnepr Mogilev;52.8724465986114;BASSA;;;2026-11-28;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;BurkinaFaso_PremierLeague;ASFA Yennega;Maya;52.869963217943074;BASSA;;;2026-11-28;BurkinaFaso_PremierLeague;BurkinaFaso_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Suriname_SML;Broki;Notch;52.86526772865766;BASSA;;;2026-11-28;Suriname_SML;Suriname_SML;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Cipro_Division2;Anagennisi;M.E.A.P. Nisou;52.86162926019477;BASSA;;;2026-11-28;Cipro_Division2;Cipro_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Lesotho_PremierLeague;Linare;LCS;52.75431826579943;BASSA;;;2026-11-28;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;England_LeagueOne;Sheffield Wed;Reading;52.74637390228355;BASSA;;;2026-11-28;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Eswatini_SwaziMTNPremierLeague;Nsingizini Hotspurs;PPK Professionals;52.66640705583079;BASSA;;;2026-11-28;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SaudiArabia_ProfessionalLeague;Al Ettifaq;Al Hilal;52.65551704826148;BASSA;;;2026-11-28;SaudiArabia_ProfessionalLeague;SaudiArabia_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_PrimeraRFEFGroup2;Alcorcon;Saragozza;52.580478120998805;BASSA;;;2026-11-28;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthernIreland_NIFLChampionship;Dundela;Armagh;52.54343798117309;BASSA;;;2026-11-28;NorthernIreland_NIFLChampionship;NorthernIreland_NIFLChampionship;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Niger_SuperLigue;Wombeye;Liberte;52.53966560062041;BASSA;;;2026-11-28;Niger_SuperLigue;Niger_SuperLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Spain_LaLiga;Elche;Atl. Madrid;52.51997320052128;BASSA;;;2026-11-28;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Indonesia_Championship_East;Barito Putera;De Red;52.41041902964984;BASSA;;;2026-11-28;Indonesia_Championship_East;Indonesia_Championship_East;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Botswana_PremierLeague;Nico United;Matebele;52.39788896799736;BASSA;;;2026-11-28;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;CostaDAvorio_Ligue1;Yamoussoukro;ISCA;52.3969289270013;BASSA;;;2026-11-28;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_PremierLeague;Obolon;Zorya;52.362985008974825;BASSA;;;2026-11-28;Ukraine_PremierLeague;Ukraine_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthEast;Krumovgrad;Rodopa Smolyan;52.22511149451314;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_NationalDivision1ACFF;Flenu;Habay La Neuve;52.19164482696491;BASSA;;;2026-11-28;Belgium_NationalDivision1ACFF;Belgium_NationalDivision1ACFF;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_LigaPremierSerieA;Guerreros del Pacifico;Artesanos Metepec;52.161260164917714;BASSA;;;2026-11-28;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Laos_LaoLeague;Ezra;Namtha United;52.143774142312274;BASSA;;;2026-11-28;Laos_LaoLeague;Laos_LaoLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_2MFL;Belasica;Kamjani;52.0984188214597;BASSA;;;2026-11-28;NorthMacedonia_2MFL;NorthMacedonia_2MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Gibilterra_NationalLeague;Glacis United;Mons Calpe;51.9986035639907;BASSA;;;2026-11-28;Gibilterra_NationalLeague;Gibilterra_NationalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;Concordia;Stefanesti;51.950491978180835;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Superliga;FCSB;Csikszereda M. Ciuc;51.9239587517595;BASSA;;;2026-11-28;Romania_Superliga;Romania_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria8;Bihorul Beius;Unirea Tasnad;51.91106185272096;BASSA;;;2026-11-28;Romania_Liga3Seria8;Romania_Liga3Seria8;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Gibilterra_NationalLeague;College 1975 FC;Lynx;51.87416744279169;BASSA;;;2026-11-28;Gibilterra_NationalLeague;Gibilterra_NationalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Benin_Ligue1;Djeffa;Damissa;51.86641576233279;BASSA;;;2026-11-28;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Niger_SuperLigue;Niima;Urana;51.810405047271004;BASSA;;;2026-11-28;Niger_SuperLigue;Niger_SuperLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_1MFL;Arsimi;Vardar;51.7152010676008;BASSA;;;2026-11-28;NorthMacedonia_1MFL;NorthMacedonia_1MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Minyor Pernik;Razlog;51.670924301736406;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga2;Politehnica Timisoara;Bihor;51.665894785485065;BASSA;;;2026-11-28;Romania_Liga2;Romania_Liga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Oberliga_Hessen;Stadtallendorf;Fernwald;51.663623392554584;BASSA;;;2026-11-28;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belarus_VysshayaLiga;BATE;Isloch;51.561050982579935;BASSA;;;2026-11-28;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Kyustendil;Kostinbrod;51.53778051775667;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_Liga3_SerieA;Varzim;Trofense;51.508034224971986;BASSA;;;2026-11-28;Portugal_Liga3_SerieA;Portugal_Liga3_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;BurkinaFaso_PremierLeague;Majestic;Rahimo;51.37154875336668;BASSA;;;2026-11-28;BurkinaFaso_PremierLeague;BurkinaFaso_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bahrain_PremierLeague;Sitra;Al Ahli Manama;51.36000131779117;BASSA;;;2026-11-28;Bahrain_PremierLeague;Bahrain_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Hungary_NBII;Kozarmisleny;BVSC-Zuglo;51.31934864594435;BASSA;;;2026-11-28;Hungary_NBII;Hungary_NBII;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Serbia_SuperLiga;Cukaricki;Mladost;51.127492614096056;BASSA;;;2026-11-28;Serbia_SuperLiga;Serbia_SuperLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Benin_Ligue1;Espoir;Hodio;51.07400549532641;BASSA;;;2026-11-28;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Benin_Ligue1;ASPAC;AS Sobemap;51.013979707747815;BASSA;;;2026-11-28;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Serbia_SuperLiga;Partizan;Radnicki Nis;50.98694588798831;BASSA;;;2026-11-28;Serbia_SuperLiga;Serbia_SuperLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mexico_LigaPremierSerieA;Apodaca;Heroes de Zaci;50.960837423381435;BASSA;;;2026-11-28;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ParvaLiga;Lok. Plovdiv;Spartak Varna;50.82165549157622;BASSA;;;2026-11-28;Bulgaria_ParvaLiga;Bulgaria_ParvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Ukraine_PremierLeague;Dyn. Kyiv;Ch. Odesa;50.78103056469801;BASSA;;;2026-11-28;Ukraine_PremierLeague;Ukraine_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Lesotho_PremierLeague;Matlama;Manonyane;50.68314998638781;BASSA;;;2026-11-28;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belarus_VysshayaLiga;Naftan;Din. Minsk;50.654590052780215;BASSA;;;2026-11-28;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_Regionalliga_Bayern;Ansbach;Memmingen;50.34992702178225;BASSA;;;2026-11-28;Germany_Regionalliga_Bayern;Germany_Regionalliga_Bayern;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthWest;Oborishte;Chavdar Etropole;50.30100416810199;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthWest;Bulgaria_ThirdLeagueSouthWest;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria7;Unirea Alba-Iulia;Metalurgistul Cugir;50.22831479828446;BASSA;;;2026-11-28;Romania_Liga3Seria7;Romania_Liga3Seria7;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Niger_SuperLigue;Espoir;Tahoua;50.11231444891232;BASSA;;;2026-11-28;Niger_SuperLigue;Niger_SuperLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Vietnam_VLeague2;Thep Can Tho;Ho Chi Minh City;49.94050535927578;BASSA;;;2026-11-28;Vietnam_VLeague2;Vietnam_VLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belgium_JupilerProLeague;Lommel SK;Waregem;49.847933064163755;BASSA;;;2026-11-28;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Japan_J3League;Kochi United;Nara Club;49.8385384267638;BASSA;;;2026-11-28;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_1MFL;Sileks;Struga;49.77469801108477;BASSA;;;2026-11-28;NorthMacedonia_1MFL;NorthMacedonia_1MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Albania_KategoriaePare;Kastrioti;Burreli;49.75952327237792;BASSA;;;2026-11-28;Albania_KategoriaePare;Albania_KategoriaePare;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;CongoDr_Ligue1;St Eloi Lupopo;Tanganyika;49.60347196094411;BASSA;;;2026-11-28;CongoDr_Ligue1;CongoDr_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria6;Minerul Lupeni;Jiul Petrosani;49.469433343697595;BASSA;;;2026-11-28;Romania_Liga3Seria6;Romania_Liga3Seria6;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Tunisia_LigueProfessionnelle1;PS Sakiet Eddaier;Stade Tunisien;49.460409347349845;BASSA;;;2026-11-28;Tunisia_LigueProfessionnelle1;Tunisia_LigueProfessionnelle1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Benin_Ligue1;Dynamo Abomey;Dragons;49.42692079322605;BASSA;;;2026-11-28;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Angola_GirabolaLeague;Sagrada;Desportivo Huila;49.38637845186382;BASSA;;;2026-11-28;Angola_GirabolaLeague;Angola_GirabolaLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;Olympique Akbou;Setif;49.282845000720684;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;Pikine;Mbour;49.21325141538436;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Angola_GirabolaLeague;Academica;Sao Salvador;49.14909365047364;BASSA;;;2026-11-28;Angola_GirabolaLeague;Angola_GirabolaLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Malta_ChallengeLeague;Zurrieq;Melita;49.13430809603783;BASSA;;;2026-11-28;Malta_ChallengeLeague;Malta_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Laos_LaoLeague;Luang Prabang United;GB FC;49.130592959395045;BASSA;;;2026-11-28;Laos_LaoLeague;Laos_LaoLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Portugal_LigaPortugal;Arouca;Rio Ave;49.02301800236046;BASSA;;;2026-11-28;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;Ben Aknoun;MC Alger;49.01116470952897;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueSouthEast;Maritsa Milevo;Levski Karlovo;48.95635431976311;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueNorthEast;Septemvri Dragoevo;Chernomorets Balchik;48.935989379657315;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Tanzania_LigiKuuBara;Mbeya City;Young Africans;48.818517169676184;BASSA;;;2026-11-28;Tanzania_LigiKuuBara;Tanzania_LigiKuuBara;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_2MFL;Kozuf Gevgelija;Makedonija GP;48.67740773088057;BASSA;;;2026-11-28;NorthMacedonia_2MFL;NorthMacedonia_2MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Filippine_PFL;Davao Aguilas;Manila Digger;48.62975088097579;BASSA;;;2026-11-28;Filippine_PFL;Filippine_PFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Niger_SuperLigue;US Gendarmerie;AS ZAM;48.54839812047898;BASSA;;;2026-11-28;Niger_SuperLigue;Niger_SuperLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SriLanka_SuperLeague;UP Country Lions;Red Star;48.535578387690634;BASSA;;;2026-11-28;SriLanka_SuperLeague;SriLanka_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Germany_2Bundesliga;Kiel;Kaiserslautern;48.52763559221897;BASSA;;;2026-11-28;Germany_2Bundesliga;Germany_2Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Cipro_Division2;Paralimni;Kitiou;48.403444136180156;BASSA;;;2026-11-28;Cipro_Division2;Cipro_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;El Biar;Biskra;48.29075667302168;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;ASC HLM;Wally Daan;48.28495467980328;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Lesotho_PremierLeague;Lioli;Villa;48.25409081625976;BASSA;;;2026-11-28;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Bulgaria_ThirdLeagueNorthEast;Devnya 2005;Botev Novi Pazar;48.24261762713851;BASSA;;;2026-11-28;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Vietnam_VLeague1;Bac Ninh;Da Nang;48.06371629926524;BASSA;;;2026-11-28;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;Dakar SC;Casa;47.873001744933305;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Botswana_PremierLeague;Police XI;Sua Flamingoes;47.786021566832815;BASSA;;;2026-11-28;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Romania_Liga3Seria2;Carpati Covasna;Brasov;47.728226083916496;BASSA;;;2026-11-28;Romania_Liga3Seria2;Romania_Liga3Seria2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_2MFL;Teteks;Brera Strumica;47.69932672797804;BASSA;;;2026-11-28;NorthMacedonia_2MFL;NorthMacedonia_2MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Suriname_SML;SV Transvaal;Inter Moengotapoe;47.69714765849178;BASSA;;;2026-11-28;Suriname_SML;Suriname_SML;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;BurkinaFaso_PremierLeague;US Comoe;Sporting Cascades;47.59100711098459;BASSA;;;2026-11-28;BurkinaFaso_PremierLeague;BurkinaFaso_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SierraLeone_PremierLeague;Bhantal;Kallon;47.56427032324332;BASSA;;;2026-11-28;SierraLeone_PremierLeague;SierraLeone_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;BurkinaFaso_PremierLeague;ASF Dioulasso;AS Douanes;47.42948141357732;BASSA;;;2026-11-28;BurkinaFaso_PremierLeague;BurkinaFaso_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Suriname_SML;PVV;Inter Wanica;47.32291272301957;BASSA;;;2026-11-28;Suriname_SML;Suriname_SML;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Mauritania_Ligue1;Armee;Police;47.02553604565892;BASSA;;;2026-11-28;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;Diambars;Jaraaf;46.818853726016116;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Giordania_PremierLeague;Al Ramtha;Al Hussein;46.78709257429025;BASSA;;;2026-11-28;Giordania_PremierLeague;Giordania_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Benin_Ligue1;Buffles du Borgou;ASVO;46.769151677765336;BASSA;;;2026-11-28;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Siria_PremierLeague;Al Wahda;Al Taliya;46.570306886647984;BASSA;;;2026-11-28;Siria_PremierLeague;Siria_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Laos_LaoLeague;Savannakhet;Oudomxay Entremets;46.433675444834;BASSA;;;2026-11-28;Laos_LaoLeague;Laos_LaoLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Iraq_StarsLeague;Newroz;Al Kahraba;46.403853088142725;BASSA;;;2026-11-28;Iraq_StarsLeague;Iraq_StarsLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;USM Alger;Chlef;46.33975614316645;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;Saoura;Temouchent;46.1102599994958;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Belarus_VysshayaLiga;Vitebsk;Arsenal Dzerzhinsk;45.956373365088226;BASSA;;;2026-11-28;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;Khenchela;Rouisset;45.908182280745336;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;Generation F.;Guediawaye;45.8317395183846;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_2MFL;Gorno Lisice;Pelister;45.80941355252279;BASSA;;;2026-11-28;NorthMacedonia_2MFL;NorthMacedonia_2MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_2MFL;Detonit Plackovica;Rabotnicki;45.15991785974065;BASSA;;;2026-11-28;NorthMacedonia_2MFL;NorthMacedonia_2MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;Belouizdad;JS Kabylie;45.05160396423986;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_2MFL;Osogovo;Ohrid;44.61046807800743;BASSA;;;2026-11-28;NorthMacedonia_2MFL;NorthMacedonia_2MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Argentina_PrimeraNacional;Deportivo Moron;Colon;44.464301642444184;BASSA;;;2026-11-28;Argentina_PrimeraNacional;Argentina_PrimeraNacional;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;NorthMacedonia_2MFL;Novaci;Shkupi;44.25526527590169;BASSA;;;2026-11-28;NorthMacedonia_2MFL;NorthMacedonia_2MFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;US Goree;Teungueth;44.02771102474871;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Niger_SuperLigue;Tagour Provincial Club;Nigelec;43.69803374523964;BASSA;;;2026-11-28;Niger_SuperLigue;Niger_SuperLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Iran_ProLeagueGolfoPersico;Tractor;Zob Ahan;43.03815655356395;BASSA;;;2026-11-28;Iran_ProLeagueGolfoPersico;Iran_ProLeagueGolfoPersico;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Argentina_PrimeraNacional;Tristan Suarez;Gimnasia y Tiro;42.77326058514841;BASSA;;;2026-11-28;Argentina_PrimeraNacional;Argentina_PrimeraNacional;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;AJEL;Ouakam;42.42192351352451;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SierraLeone_PremierLeague;Bai Bureh Warriors;Kamboi Eagles;41.84550777175021;BASSA;;;2026-11-28;SierraLeone_PremierLeague;SierraLeone_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Algeria_Ligue1;Constantine;Oran;41.433161985628495;BASSA;;;2026-11-28;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;Senegal_Ligue1;Essamaye;Linguere;40.14092369264948;BASSA;;;2026-11-28;Senegal_Ligue1;Senegal_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;SierraLeone_PremierLeague;Bullom Stars;Diamond Stars;40.06303158594664;BASSA;;;2026-11-28;SierraLeone_PremierLeague;SierraLeone_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-11-28;AntiguaBarbuda_ABFAPremierLeague;Freemansville;Greenbay Hoppers;;NESSUN-SEGNALE;;;2026-11-28;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;AntiguaBarbuda_ABFAPremierLeague;Old Road;Grenades;;NESSUN-SEGNALE;;;2026-11-28;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Aruba_DivisiondiHonor;Deportivo Nacional;Sporting;;NESSUN-SEGNALE;;;2026-11-28;Aruba_DivisiondiHonor;Aruba_DivisiondiHonor;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Aruba_DivisiondiHonor;Racing Club Aruba;Caiquetio;;NESSUN-SEGNALE;;;2026-11-28;Aruba_DivisiondiHonor;Aruba_DivisiondiHonor;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Australia_ALeague;Central Coast Mariners;Auckland FC;;NESSUN-SEGNALE;;;2026-11-28;Australia_ALeague;Australia_ALeague;;Lega australiana esclusa;;;;;;;;;;;3.0.0
-2026-11-28;Australia_AustralianChampionship;Bayswater City;Sydney Utd;;NESSUN-SEGNALE;;;2026-11-28;Australia_AustralianChampionship;Australia_AustralianChampionship;;Lega australiana esclusa;;;;;;;;;;;3.0.0
-2026-11-28;Australia_AustralianChampionship;Preston Lions;Wests APIA;;NESSUN-SEGNALE;;;2026-11-28;Australia_AustralianChampionship;Australia_AustralianChampionship;;Lega australiana esclusa;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteTwo;Avion Academy;Fortuna Mfou;;NESSUN-SEGNALE;;;2026-11-28;Camerun_EliteTwo;Camerun_EliteTwo;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteTwo;Bamboutos FC;AS Fap;;NESSUN-SEGNALE;;;2026-11-28;Camerun_EliteTwo;Camerun_EliteTwo;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Camerun_EliteTwo;Les Astres;Fauve Azur Elite;;NESSUN-SEGNALE;;;2026-11-28;Camerun_EliteTwo;Camerun_EliteTwo;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Estonia_Esiliiga;FC Tallinn;Tulevik;;NESSUN-SEGNALE;;;2026-11-28;Estonia_Esiliiga;Estonia_Esiliiga;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Estonia_Meistriliiga;Kuressaare;Viimsi JK;;NESSUN-SEGNALE;;;2026-11-28;Estonia_Meistriliiga;Estonia_Meistriliiga;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Israele_LigaAlefNorth;Tzeirey Um El Fahem;Hapoel Karmiel;;NESSUN-SEGNALE;;;2026-11-28;Israele_LigaAlefNorth;Israele_LigaAlefNorth;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Libano_PremierLeague;Al Ghazieh;Al Akhaa Al Ahli;;NESSUN-SEGNALE;;;2026-11-28;Libano_PremierLeague;Libano_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Libia_PremierLeague;Al Jadida;Al Taawun;;NESSUN-SEGNALE;;;2026-11-28;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Libia_PremierLeague;Al Khmes;Al Ittihad Misurata;;NESSUN-SEGNALE;;;2026-11-28;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Libia_PremierLeague;Al Sharara;Military Union;;NESSUN-SEGNALE;;;2026-11-28;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Libia_PremierLeague;Asswehly;Al Majd;;NESSUN-SEGNALE;;;2026-11-28;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Libia_PremierLeague;Olympic Azzaweya;Al Ittihad;;NESSUN-SEGNALE;;;2026-11-28;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Mali_PremiereDivision;AS Kayes;Onze Createurs;;NESSUN-SEGNALE;;;2026-11-28;Mali_PremiereDivision;Mali_PremiereDivision;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Mali_PremiereDivision;Bougouba;Derby Academie;;NESSUN-SEGNALE;;;2026-11-28;Mali_PremiereDivision;Mali_PremiereDivision;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Mali_PremiereDivision;CS Bamako;Stade Malien;;NESSUN-SEGNALE;;;2026-11-28;Mali_PremiereDivision;Mali_PremiereDivision;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Mauritania_Ligue1;Kaedi;Nouadhibou;;NESSUN-SEGNALE;;;2026-11-28;Mauritania_Ligue1;Mauritania_Ligue1;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Abakaliki;Bayelsa United;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Beyond Limits FC;Smart City;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Crown;Stormers;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Daurama;Adamawa Utd;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Eko United;Remo Stars;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Jigawa Golden Stars;Kebbi;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Kada Warriors;Sokoto;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Sunshine Stars;Godswill Akpabio;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Wikki Tourist;Lobi Stars;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Nigeria_NNL;Yobe Stars;ABS;;NESSUN-SEGNALE;;;2026-11-28;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Norway_OBOSLigaen;Bjarg;Sogndal;;NESSUN-SEGNALE;;;2026-11-28;Norway_OBOSLigaen;Norway_OBOSLigaen;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Seychelles_PremierLeague;Anse Reunion;Saint Louis;;NESSUN-SEGNALE;;;2026-11-28;Seychelles_PremierLeague;Seychelles_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Seychelles_PremierLeague;Bel Air;La Passe;;NESSUN-SEGNALE;;;2026-11-28;Seychelles_PremierLeague;Seychelles_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Sweden_Allsvenskan;Varberg;Östersund;;NESSUN-SEGNALE;;;2026-11-28;Sweden_Allsvenskan;Sweden_Allsvenskan;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Sweden_Superettan;Örebro;Enkoping SK;;NESSUN-SEGNALE;;;2026-11-28;Sweden_Superettan;Sweden_Superettan;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-11-28;Vietnam_VLeague2;Aurora Saigon United;Becamex HCMC;;NESSUN-SEGNALE;;;2026-11-28;Vietnam_VLeague2;Vietnam_VLeague2;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Hamburg;Tesla Hamburg;Vorwarts-Wacker;74.03051114693015;ALTA;;;2026-11-29;Germany_Oberliga_Hamburg;Germany_Oberliga_Hamburg;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Hamburg;Paloma;HT 16;70.21080057510144;ALTA;;;2026-11-29;Germany_Oberliga_Hamburg;Germany_Oberliga_Hamburg;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Hamburg;TSV Buchholz 08;Sasel;70.19365274908178;ALTA;;;2026-11-29;Germany_Oberliga_Hamburg;Germany_Oberliga_Hamburg;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Netherlands_Eredivisie;Den Haag;Utrecht;69.99906104447867;ALTA;;;2026-11-29;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Hamburg;Niendorfer TSV;HEBC Hamburg;69.77480173626564;ALTA;;;2026-11-29;Germany_Oberliga_Hamburg;Germany_Oberliga_Hamburg;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_SchleswigHolstein;Eichede;Hohenwestedt;69.56115818972646;ALTA;;;2026-11-29;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;VfL Vichttal;Eintracht Hohkeppel;69.41464954619127;ALTA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bermuda_PremierLeague;Devonshire Colts;St. Georges Colts;69.3127277648511;ALTA;;;2026-11-29;Bermuda_PremierLeague;Bermuda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Hungary_NBIIISouthwest;MTK 2;Majosi;69.1973377634848;ALTA;;;2026-11-29;Hungary_NBIIISouthwest;Hungary_NBIIISouthwest;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;Hurth;Bornheim;69.14648157847343;ALTA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague1;Ulsan HD;Jeonbuk;68.89135184168988;ALTA;;;2026-11-29;SouthKorea_KLeague1;SouthKorea_KLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_West;Paderborn 2;Schalke 2;68.8289797237448;ALTA;;;2026-11-29;Germany_Regionalliga_West;Germany_Regionalliga_West;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_PrimeraPremier;Deportiva Venados;Chapulineros;68.61664852937656;ALTA;;;2026-11-29;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;Chlodwig Zulpich;Porz;68.07968490225156;ALTA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bermuda_PremierLeague;Paget;YMSC;67.80035398593888;ALTA;;;2026-11-29;Bermuda_PremierLeague;Bermuda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Norway_Eliteserien;Fredrikstad;Aalesund;67.71494457695833;ALTA;;;2026-11-29;Norway_Eliteserien;Norway_Eliteserien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bermuda_PremierLeague;X-Roads Warriors;Devonshire Cougars;67.6624734458003;ALTA;;;2026-11-29;Bermuda_PremierLeague;Bermuda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_SchleswigHolstein;Kiel 2;Eckernforder SV;67.46899654435023;ALTA;;;2026-11-29;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Netherlands_Eredivisie;Nijmegen;Twente;67.36733598881743;ALTA;;;2026-11-29;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Bielefeld 2;ASC 09 Dortmund;67.36286357905858;ALTA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Netherlands_EersteDivisie;Roda;De Graafschap;67.32953934683641;ALTA;;;2026-11-29;Netherlands_EersteDivisie;Netherlands_EersteDivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niederrhein;FC Monheim;SSVg Velbert;66.99131901610744;ALTA;;;2026-11-29;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_BadenWurttemberg;Karlsruher 2;Oberachern;66.86628939346618;ALTA;;;2026-11-29;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Bundesliga;Hoffenheim;Augusta;66.82048253934684;ALTA;;;2026-11-29;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Norway_Eliteserien;Brann;Kristiansund;66.78295455727805;ALTA;;;2026-11-29;Norway_Eliteserien;Norway_Eliteserien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;Frechen;Hennef;66.72329486794101;ALTA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Nordost;Tasmania Berlin;Magdeburg 2;66.70969631828834;ALTA;;;2026-11-29;Germany_Regionalliga_Nordost;Germany_Regionalliga_Nordost;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Clarholz;Vreden;66.50105743934384;ALTA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CzechRepublic_ChNL;Ostrava B;Kladno;66.40284571737925;ALTA;;;2026-11-29;CzechRepublic_ChNL;CzechRepublic_ChNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Switzerland_SuperLeague;Luzern;Lugano;66.25575492496938;ALTA;;;2026-11-29;Switzerland_SuperLeague;Switzerland_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Netherlands_Eredivisie;Feyenoord;Ajax;66.08529308635971;ALTA;;;2026-11-29;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_IIILiga_Group4;Jaroslaw;Wisloka Debica;66.05429123357254;ALTA;;;2026-11-29;Poland_IIILiga_Group4;Poland_IIILiga_Group4;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Nord;Phonix Lubeck;Emden;65.92003572981014;BASSA;;;2026-11-29;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Maaslingen;TuS Hordel;65.82715507972031;BASSA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;USA_MLS;Los Angeles FC;St. Louis City;65.82443880333987;BASSA;;;2026-11-29;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;Siegburger;Konigsdorf;65.82189468248475;BASSA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_IIILiga_Group1;T. Mazowiecki;Plock 2;65.77474997300887;BASSA;;;2026-11-29;Poland_IIILiga_Group1;Poland_IIILiga_Group1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niederrhein;Schonnebeck;Uerdingen;65.70416432198317;BASSA;;;2026-11-29;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_NationalDivision1VV;Cercle Brugge 2;Belisia Bilzen;65.58682243930663;BASSA;;;2026-11-29;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;HongKong_PremierLeague;Kowloon City;Eastern District;65.58563860556454;BASSA;;;2026-11-29;HongKong_PremierLeague;HongKong_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Austria_Bundesliga;Ried;Hartberg;65.20686420000777;BASSA;;;2026-11-29;Austria_Bundesliga;Austria_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Norway_OBOSLigaen;Stabaek;Odd;65.07085500703127;BASSA;;;2026-11-29;Norway_OBOSLigaen;Norway_OBOSLigaen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_RheinlandPfalzSaar;Elversberg 2;Hertha Wiesbach;65.01948642053243;BASSA;;;2026-11-29;Germany_Oberliga_RheinlandPfalzSaar;Germany_Oberliga_RheinlandPfalzSaar;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga;A Coruna;Barcellona;64.93124521005647;BASSA;;;2026-11-29;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_Ekstraklasa;Legia;Wieczysta Krakow;64.8502475002992;BASSA;;;2026-11-29;Poland_Ekstraklasa;Poland_Ekstraklasa;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeB;Vis Pesaro;Sambenedettese;64.81014235113855;BASSA;;;2026-11-29;Italy_SerieC_GironeB;Italy_SerieC_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Erkenschwick;Eintracht Rheine;64.7133839090551;BASSA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Netherlands_EersteDivisie;FC Volendam;Eindhoven;64.66592278229804;BASSA;;;2026-11-29;Netherlands_EersteDivisie;Netherlands_EersteDivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niederrhein;Holzheim;Scherpenberg;64.4861618848992;BASSA;;;2026-11-29;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieB;Louletano;Oliveirense;64.38857875256691;BASSA;;;2026-11-29;Portugal_Liga3_SerieB;Portugal_Liga3_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeG;Budoni;Unipomezia;64.33166591905916;BASSA;;;2026-11-29;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;Neunkirchen-Seelscheid;Duren;64.17222015030164;BASSA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeG;Trastevere Calcio;Latte Dolce;64.17154017845617;BASSA;;;2026-11-29;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Munster 2;SpVgg Herne Horsthausen;64.10549249208019;BASSA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Gladiator;Ischia;63.99624033281055;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uzbekistan_SuperLeague;Sogdiana;Navbahor Namangan;63.934514752014536;BASSA;;;2026-11-29;Uzbekistan_SuperLeague;Uzbekistan_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague2;Jeonnam;Suwon Bluewings;63.83585987768884;BASSA;;;2026-11-29;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_NationalDivision1VV;Zelzate;Dessel;63.805921298356175;BASSA;;;2026-11-29;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Hessen;Pohlheim;Eddersheim;63.799337593880146;BASSA;;;2026-11-29;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Sudwest;Mainz 2;Homburg;63.7833290816117;BASSA;;;2026-11-29;Germany_Regionalliga_Sudwest;Germany_Regionalliga_Sudwest;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Nord;Berliner AK 07;Hansa Rostock 2;63.77424596242338;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_LigaExpansionMX_Apertura;Atletico La Paz;Atl. Morelia;63.728090319135575;BASSA;;;2026-11-29;Mexico_LigaExpansionMX_Apertura;Mexico_LigaExpansionMX_Apertura;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;USA_MLS;Portland Timbers;FC Dallas;63.64919573826822;BASSA;;;2026-11-29;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Norway_Eliteserien;Viking;Vålerenga;63.64494295343091;BASSA;;;2026-11-29;Norway_Eliteserien;Norway_Eliteserien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lussemburgo_BGLLigue;Rumelange;Kaerjeng;63.60029057420652;BASSA;;;2026-11-29;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ThirdLeagueNorthEast;Ustrem Donchevo;Cherno More 2;63.56088353298491;BASSA;;;2026-11-29;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Virtus Francavilla;A.C Nardò;63.39906313460054;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Switzerland_SuperLeague;Thun;St. Gallen;63.39735968068185;BASSA;;;2026-11-29;Switzerland_SuperLeague;Switzerland_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Indonesia_SuperLeague;Borneo;Persik Kediri;63.29193788227092;BASSA;;;2026-11-29;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigRedGroup;Ankaragucu;Beyoglu Yeni Carsi;63.286752136558555;BASSA;;;2026-11-29;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Switzerland_SuperLeague;Sion;Young Boys;63.21544560927935;BASSA;;;2026-11-29;Switzerland_SuperLeague;Switzerland_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J1League;Kawasaki;G-Osaka;63.19513263762696;BASSA;;;2026-11-29;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_PrimeraPremier;Chiapas;Tapachula;63.171519330549344;BASSA;;;2026-11-29;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Denmark_Superliga;Lyngby;Viborg;63.117656645963116;BASSA;;;2026-11-29;Denmark_Superliga;Denmark_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Netherlands_Eredivisie;Sittard;Heerenveen;63.072175539328235;BASSA;;;2026-11-29;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;Merten;Fortuna Colonia 2;62.98528170282336;BASSA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ParvaLiga;Arda;CSKA 1948 Sofia;62.877908959410476;BASSA;;;2026-11-29;Bulgaria_ParvaLiga;Bulgaria_ParvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Mittelrhein;Lindenthal-Hohenlind;Wegberg-Beeck;62.87374009100978;BASSA;;;2026-11-29;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_3Liga;Ingolstadt;Regensburg;62.735079747586944;BASSA;;;2026-11-29;Germany_3Liga;Germany_3Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_LigaMX_Apertura;Atlas;Toluca;62.57988356472198;BASSA;;;2026-11-29;Mexico_LigaMX_Apertura;Mexico_LigaMX_Apertura;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bolivia_DivisionProfesional;Nacional Potosi;Oriente Petrolero;62.56192322728672;BASSA;;;2026-11-29;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ukraine_DruhaLiga;Rukh Lviv;FC Vilkhivtsi;62.46086866646128;BASSA;;;2026-11-29;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_NationalDivision1VV;Knokke;Hoogstraten;62.438177146618436;BASSA;;;2026-11-29;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague2;Cheonan City;Daegu;62.40838568070236;BASSA;;;2026-11-29;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Denmark_Superliga;Silkeborg;Aarhus;62.3974477451175;BASSA;;;2026-11-29;Denmark_Superliga;Denmark_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague1;Incheon;Gangwon;62.374653691060146;BASSA;;;2026-11-29;SouthKorea_KLeague1;SouthKorea_KLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga;Real Sociedad;Siviglia;62.35808036987787;BASSA;;;2026-11-29;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niedersachsen;Hemmingen;Verden;62.28677405215528;BASSA;;;2026-11-29;Germany_Oberliga_Niedersachsen;Germany_Oberliga_Niedersachsen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Denmark_Superliga;FC Copenhagen;Midtjylland;62.267124340022875;BASSA;;;2026-11-29;Denmark_Superliga;Denmark_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_BadenWurttemberg;1. FC Muhlhausen;Backnang;62.10458108919447;BASSA;;;2026-11-29;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_3Liga;Viktoria Koln;Fortuna Colonia;62.06651347464911;BASSA;;;2026-11-29;Germany_3Liga;Germany_3Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_FNL;S. Kostroma;Chelyabinsk;62.04102518240858;BASSA;;;2026-11-29;Russia_FNL;Russia_FNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Norway_Eliteserien;Sandefjord;Tromsø;62.00989052274323;BASSA;;;2026-11-29;Norway_Eliteserien;Norway_Eliteserien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Milan U23;Real Calepina;61.93337027624876;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieA;Roma;Monza;61.89138635732048;BASSA;;;2026-11-29;Italy_SerieA;Italy_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeG;Paganese;Aranova;61.88976372804855;BASSA;;;2026-11-29;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_PrimeraPremier;Celaya;Inter Playa Del Carmen;61.811811821965875;BASSA;;;2026-11-29;Mexico_PrimeraPremier;Mexico_PrimeraPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Ennepetal;Lippstadt;61.77248148363108;BASSA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieA;Udinese;Fiorentina;61.75816939833913;BASSA;;;2026-11-29;Italy_SerieA;Italy_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;France_Ligue1;Auxerre;Marsiglia;61.627145380526095;BASSA;;;2026-11-29;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Nord;Sparta Lichtenberg;Lichtenberg;61.620515316590065;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_Division2;Hutnik Krakow;Sandecja;61.49075715685646;BASSA;;;2026-11-29;Poland_Division2;Poland_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NPFL;Katsina Utd;Ranchers Bees;61.478461663758445;BASSA;;;2026-11-29;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Denmark_Superliga;Randers;Horsens;61.30996558876453;BASSA;;;2026-11-29;Denmark_Superliga;Denmark_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Cambogia_CPL;Life FC;Visakha;61.27518210410678;BASSA;;;2026-11-29;Cambogia_CPL;Cambogia_CPL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malta_ChallengeLeague;Naxxar;Swieqi;61.17323608460359;BASSA;;;2026-11-29;Malta_ChallengeLeague;Malta_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Igea Virtus;Digiesse PraiaTortora;61.12357034388196;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Sud;Dresden 2;Plauen;61.06150568442628;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Nordost;Zwickau;Jena;60.99532667060603;BASSA;;;2026-11-29;Germany_Regionalliga_Nordost;Germany_Regionalliga_Nordost;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_FNL;R. Volgograd;Kamaz;60.937499911465444;BASSA;;;2026-11-29;Russia_FNL;Russia_FNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigRedGroup;Adana;Kutahyaspor;60.932290804694574;BASSA;;;2026-11-29;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Club Milano;Piacenza;60.92472618462881;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lussemburgo_BGLLigue;Mondorf;Ettelbruck;60.903698622470124;BASSA;;;2026-11-29;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Vietnam_VLeague1;Hai Phong;Viettel;60.892196470876804;BASSA;;;2026-11-29;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_Ekstraklasa;Lech;Pogon Szczecin;60.87257192836565;BASSA;;;2026-11-29;Poland_Ekstraklasa;Poland_Ekstraklasa;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieB;Modena;Padova;60.85597635887778;BASSA;;;2026-11-29;Italy_SerieB;Italy_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeG;Citta di Anagni;Atl. Lodigiani;60.84534366498499;BASSA;;;2026-11-29;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ukraine_DruhaLiga;Skala 1911;Bratslav Vinnytsia;60.789670723175284;BASSA;;;2026-11-29;Ukraine_DruhaLiga;Ukraine_DruhaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J1League;Nagoya;Avispa Fukuoka;60.7322476621315;BASSA;;;2026-11-29;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;France_Ligue1;Tolosa;Rennes;60.72888795055653;BASSA;;;2026-11-29;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Montenegro_DrugaLiga;Kom Podgorica;Mogren;60.72563201341391;BASSA;;;2026-11-29;Montenegro_DrugaLiga;Montenegro_DrugaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Real Forio 2014;Ebolitana;60.634997848800154;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CzechRepublic_1Liga;Brno;Plzen;60.588367794820506;BASSA;;;2026-11-29;CzechRepublic_1Liga;CzechRepublic_1Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Westfalia Kinderhaus;Sprockhovel;60.58245483275858;BASSA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Netherlands_Eredivisie;Zwolle;Alkmaar;60.57752550944014;BASSA;;;2026-11-29;Netherlands_Eredivisie;Netherlands_Eredivisie;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;EmiratiArabi_Division1;Dibba Al Fujairah;Forte Virtus;60.57134865615972;BASSA;;;2026-11-29;EmiratiArabi_Division1;EmiratiArabi_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Albania_AbissnetSuperiore;Egnatia;AF Elbasani;60.56994297179874;BASSA;;;2026-11-29;Albania_AbissnetSuperiore;Albania_AbissnetSuperiore;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Nord;St. Pauli 2;Hannover 2;60.54601023025982;BASSA;;;2026-11-29;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Giamaica_PremierLeague;Tivoli;Portmore;60.53251778978384;BASSA;;;2026-11-29;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_LigaPortugal2;Felgueiras;FC Porto B;60.47343775792328;BASSA;;;2026-11-29;Portugal_LigaPortugal2;Portugal_LigaPortugal2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;France_Ligue1;Lione;Monaco;60.41872704932897;BASSA;;;2026-11-29;France_Ligue1;France_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_Division1;LKS Lodz;Lechia;60.39592529711386;BASSA;;;2026-11-29;Poland_Division1;Poland_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_LigaMX_Apertura;Club America;Monterrey;60.37920725549748;BASSA;;;2026-11-29;Mexico_LigaMX_Apertura;Mexico_LigaMX_Apertura;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bolivia_DivisionProfesional;Aurora;The Strongest;60.22884480797762;BASSA;;;2026-11-29;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_BadenWurttemberg;Neckarsulm;Singen;60.20905229841876;BASSA;;;2026-11-29;Germany_Oberliga_BadenWurttemberg;Germany_Oberliga_BadenWurttemberg;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieA;Sassuolo;Napoli;60.19555217568793;BASSA;;;2026-11-29;Italy_SerieA;Italy_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niedersachsen;Meppen 2;Luneburger Hansa;60.19455595170263;BASSA;;;2026-11-29;Germany_Oberliga_Niedersachsen;Germany_Oberliga_Niedersachsen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Austria_Bundesliga;Salzburg;LASK;60.187924554007886;BASSA;;;2026-11-29;Austria_Bundesliga;Austria_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lussemburgo_BGLLigue;Walferdange;Racing Luxembourg;60.18215093283261;BASSA;;;2026-11-29;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Austria_Bundesliga;Sturm Graz;Tirol;60.043252413433294;BASSA;;;2026-11-29;Austria_Bundesliga;Austria_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeB;Atalanta U23;Forlì;60.03406187484638;BASSA;;;2026-11-29;Italy_SerieC_GironeB;Italy_SerieC_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigWhiteGroup;Guzide Gebzespor;Adana Demirspor;60.01946723510274;BASSA;;;2026-11-29;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Qatar_QSL;Qatar SC;Al Shahaniya;59.99895321641948;BASSA;;;2026-11-29;Qatar_QSL;Qatar_QSL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Gievenbeck;Schermbeck 2020;59.96492772918322;BASSA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Follonica Gavorrano;SCD Progresso;59.962290093567816;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Sudwest;VfR Mannheim;FSV Francoforte;59.950161810900596;BASSA;;;2026-11-29;Germany_Regionalliga_Sudwest;Germany_Regionalliga_Sudwest;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malta_ChallengeLeague;Sirens;Victoria Hotspurs;59.933134549836055;BASSA;;;2026-11-29;Malta_ChallengeLeague;Malta_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Sud;Einheit Rudolstadt;Meuselwitz;59.93168589565444;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Bayern;Bayern 2;Burghausen;59.92150945264386;BASSA;;;2026-11-29;Germany_Regionalliga_Bayern;Germany_Regionalliga_Bayern;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigWhiteGroup;Elazigspor;Aksaray Bld.;59.914808246097685;BASSA;;;2026-11-29;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Romania_Superliga;Rapid Bucarest;Botosani;59.91369712115087;BASSA;;;2026-11-29;Romania_Superliga;Romania_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Croatia_HNL;Gorica;Din. Zagabria;59.89567158178196;BASSA;;;2026-11-29;Croatia_HNL;Croatia_HNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_2Bundesliga;Furth;Bielefeld;59.852474336714145;BASSA;;;2026-11-29;Germany_2Bundesliga;Germany_2Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeC;Potenza;Audace Cerignola;59.81004433492084;BASSA;;;2026-11-29;Italy_SerieC_GironeC;Italy_SerieC_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague2;Gimpo FC;Hwaseong;59.76897512624344;BASSA;;;2026-11-29;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_VtoraLiga;Ludogorets 2;Rilski Sportist;59.76894220859219;BASSA;;;2026-11-29;Bulgaria_VtoraLiga;Bulgaria_VtoraLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Slovakia_NikeLiga;Trnava;Trencin;59.76387700348798;BASSA;;;2026-11-29;Slovakia_NikeLiga;Slovakia_NikeLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigRedGroup;Trabzon FK;Kirklarelispor;59.68456902635153;BASSA;;;2026-11-29;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Scotland_Premiership;Hearts;Celtic;59.65794229866699;BASSA;;;2026-11-29;Scotland_Premiership;Scotland_Premiership;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Qatar_QSL;Shamal;Al-Rayyan;59.65776292217944;BASSA;;;2026-11-29;Qatar_QSL;Qatar_QSL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_IIILiga_Group1;Widzew Lodz 2;Zabki;59.63302318205655;BASSA;;;2026-11-29;Poland_IIILiga_Group1;Poland_IIILiga_Group1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Maceratese;Vigor Senigallia;59.58301567744052;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Botswana_PremierLeague;Jwaneng Galaxy;BDF XI;59.582874910659875;BASSA;;;2026-11-29;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bolivia_DivisionProfesional;Bolivar;Always Ready;59.57700972514952;BASSA;;;2026-11-29;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague2;Asan;Busan;59.574123390458524;BASSA;;;2026-11-29;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Hungary_NBII;Csakvari;DVTK;59.54255615031185;BASSA;;;2026-11-29;Hungary_NBII;Hungary_NBII;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lussemburgo_BGLLigue;Bissen;Differdange;59.51140679643863;BASSA;;;2026-11-29;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_1Lig;Pendikspor;Igdir FK;59.482842413278604;BASSA;;;2026-11-29;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Burundi_PrimusLeague;Kayanza;Musongati;59.478936734677;BASSA;;;2026-11-29;Burundi_PrimusLeague;Burundi_PrimusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Nord;Klosterfelde;Makkabi Berlin;59.418684983964;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kuwait_PremierLeague;Al Naser;Al Jahra;59.38809520564433;BASSA;;;2026-11-29;Kuwait_PremierLeague;Kuwait_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Bra;Valenzana;59.33753646116647;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CzechRepublic_1Liga;Jablonec;Pardubice;59.33570428855185;BASSA;;;2026-11-29;CzechRepublic_1Liga;CzechRepublic_1Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeA;AlbinoLeffe;Treviso;59.26214150966989;BASSA;;;2026-11-29;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Chisola;Imperia;59.20280417935855;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Westfalen;Verl 2;Hiltrup;59.16391081746867;BASSA;;;2026-11-29;Germany_Oberliga_Westfalen;Germany_Oberliga_Westfalen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Montenegro_DrugaLiga;Grbalj;Zeta;59.15589223071754;BASSA;;;2026-11-29;Montenegro_DrugaLiga;Montenegro_DrugaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;USA_MLS;Cincinnati;Nashville SC;59.15467179582817;BASSA;;;2026-11-29;USA_MLS;USA_MLS;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Austria_Wien;Sportunion Mauer;Post Wien;59.14573489723715;BASSA;;;2026-11-29;Austria_Wien;Austria_Wien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_VtoraLiga;Etar;Nesebar;59.11797663613255;BASSA;;;2026-11-29;Bulgaria_VtoraLiga;Bulgaria_VtoraLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Hessen;Kassel 2;Giessen;59.104254520092006;BASSA;;;2026-11-29;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Derthona FbC;Borgosesia;59.09059961113352;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Calvi Noale;Campodarsego;59.08690358473291;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Ligorna;Alessandria;59.06328621784365;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Terranuova Traiana;Rondinella;59.0515266362592;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Etiopia_PremierLeague;St. George;Welayta Dicha;59.04869101974819;BASSA;;;2026-11-29;Etiopia_PremierLeague;Etiopia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_FNL;Veles Moscow;Ufa;59.041960839826736;BASSA;;;2026-11-29;Russia_FNL;Russia_FNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Virtus Verona;Pro Palazzolo;59.03840113203185;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;EmiratiArabi_Division1;Al Urooba;Al Bataeh;59.031637128604956;BASSA;;;2026-11-29;EmiratiArabi_Division1;EmiratiArabi_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niedersachsen;Vorsfelde;Drochtersen/Assel 2;59.01673570366675;BASSA;;;2026-11-29;Germany_Oberliga_Niedersachsen;Germany_Oberliga_Niedersachsen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Cipro_CyprusLeague;Pafos;Aris;59.01125375711322;BASSA;;;2026-11-29;Cipro_CyprusLeague;Cipro_CyprusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Austria_Wien;First Vienna (Am);TWL Elektra;58.99366258303439;BASSA;;;2026-11-29;Austria_Wien;Austria_Wien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Azerbaijan_PremierLeague;Shamakhi;Gabala;58.914167974291864;BASSA;;;2026-11-29;Azerbaijan_PremierLeague;Azerbaijan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NPFL;Inter Lagos;Bendel;58.91372011384276;BASSA;;;2026-11-29;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Oita;Tokushima;58.91310810781509;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Taiwan_PremierLeague;AC Taipei;Taipower;58.87524507748522;BASSA;;;2026-11-29;Taiwan_PremierLeague;Taiwan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Nord;Bremer;VfB Lubeck;58.82383670913466;BASSA;;;2026-11-29;Germany_Regionalliga_Nord;Germany_Regionalliga_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Hessen;Darmstadt U21;CSC 03 Kassel;58.790232938996986;BASSA;;;2026-11-29;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Moldova_SuperLiga;Petrocub;Politehnica UTM;58.779303083856306;BASSA;;;2026-11-29;Moldova_SuperLiga;Moldova_SuperLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Santegidiese;Lanciano FC;58.75821906232017;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Denmark_1stDivision;Hobro;Fredericia;58.73664860734;BASSA;;;2026-11-29;Denmark_1stDivision;Denmark_1stDivision;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niederrhein;Buderich;Meerbusch;58.69812252218025;BASSA;;;2026-11-29;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigRedGroup;Fethiyespor;Iskenderunspor;58.69255956298994;BASSA;;;2026-11-29;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_NationalDivision1VV;Leuven B;Mandel United;58.66725899036367;BASSA;;;2026-11-29;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieB;Vitoria Sernache;Mafra;58.61671837056564;BASSA;;;2026-11-29;Portugal_Liga3_SerieB;Portugal_Liga3_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niederrhein;Dingden;Sonsbeck;58.6020966853271;BASSA;;;2026-11-29;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Mezzolara;Lucchese;58.59665848695346;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kenya_PremierLeague;Posta Rangers;Nairobi United;58.581529954318675;BASSA;;;2026-11-29;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Indonesia_Championship_East;Persipura;PSBS Biak Numfor;58.56957201894828;BASSA;;;2026-11-29;Indonesia_Championship_East;Indonesia_Championship_East;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Ciserano-Bergamo;Caldiero Terme;58.52701152431163;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_2Bundesliga;Magdeburg;Cottbus;58.49800621812068;BASSA;;;2026-11-29;Germany_2Bundesliga;Germany_2Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niederrhein;SC St.Tonis;SW Essen;58.435593839097045;BASSA;;;2026-11-29;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Taiwan_PremierLeague;Taichung Rock;Kaohsiung;58.38215049368311;BASSA;;;2026-11-29;Taiwan_PremierLeague;Taiwan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;England_PremierLeague;Fulham;Bournemouth;58.360171032726136;BASSA;;;2026-11-29;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;England_Championship;Swansea;Cardiff;58.34069951084822;BASSA;;;2026-11-29;England_Championship;England_Championship;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Castrumfavara;Sambiase;58.30920913173435;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga2;Cadice;Cordoba;58.28075342484409;BASSA;;;2026-11-29;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigWhiteGroup;Arnavutkoy Bl.;Musspor;58.25476884686215;BASSA;;;2026-11-29;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_Ekstraklasa;Jagiellonia;Radomiak Radom;58.24655518429736;BASSA;;;2026-11-29;Poland_Ekstraklasa;Poland_Ekstraklasa;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Bundesliga;Dortmund;Leverkusen;58.24178925597663;BASSA;;;2026-11-29;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Bundesliga;Friburgo;RB Lipsia;58.22398070238902;BASSA;;;2026-11-29;Germany_Bundesliga;Germany_Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Sudwest;Ulm;Kickers Stoccarda;58.217314223098086;BASSA;;;2026-11-29;Germany_Regionalliga_Sudwest;Germany_Regionalliga_Sudwest;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_ChallengerProLeague;Hasselt;RFC Liege;58.21406250022564;BASSA;;;2026-11-29;Belgium_ChallengerProLeague;Belgium_ChallengerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeG;Sarnese;Albalonga;58.186905374312595;BASSA;;;2026-11-29;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_JupilerProLeague;St. Liege;Club Brugge;58.1370708486112;BASSA;;;2026-11-29;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeB;Perugia;Livorno;58.080335935202264;BASSA;;;2026-11-29;Italy_SerieC_GironeB;Italy_SerieC_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Rovato Vertovese;Nibbiano & Valtidone;58.05922747902416;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Leon;Fiorenzuola;58.04747389973719;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Azerbaijan_PremierLeague;Qarabag;Sumqayit;57.9631183316232;BASSA;;;2026-11-29;Azerbaijan_PremierLeague;Azerbaijan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SanMarino_CampionatoSammarinese;Libertas;Domagnano;57.89731324451501;BASSA;;;2026-11-29;SanMarino_CampionatoSammarinese;SanMarino_CampionatoSammarinese;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeA;Arzignano;Trento;57.885056458449526;BASSA;;;2026-11-29;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uzbekistan_SuperLeague;Nasaf Qarshi;OKMK;57.82366076958968;BASSA;;;2026-11-29;Uzbekistan_SuperLeague;Uzbekistan_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeA;Renate;Folgore Caratese;57.7972200760695;BASSA;;;2026-11-29;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieB;Südtirol;Mantova;57.78270029488512;BASSA;;;2026-11-29;Italy_SerieB;Italy_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Sud;Glauchau;Krieschow;57.777160948074645;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Sud;Germany_Oberliga_NOFV_Sud;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Slovakia_NikeLiga;Skalica;Michalovce;57.7770965353639;BASSA;;;2026-11-29;Slovakia_NikeLiga;Slovakia_NikeLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Hungary_NBI;Paks;Puskas Academy;57.75684659875292;BASSA;;;2026-11-29;Hungary_NBI;Hungary_NBI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Fidelis Andria;Bisceglie;57.700249749451814;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigRedGroup;12 Bingol;Ankara Demirspor;57.6946297444944;BASSA;;;2026-11-29;Turkey_2LigRedGroup;Turkey_2LigRedGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieB;Santarem;Covilha;57.683278095312616;BASSA;;;2026-11-29;Portugal_Liga3_SerieB;Portugal_Liga3_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Giamaica_PremierLeague;Treasure Beach;Mount Pleasant;57.54050826749395;BASSA;;;2026-11-29;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niedersachsen;Egestorf-Langreder;BSV Rehden;57.520038862218705;BASSA;;;2026-11-29;Germany_Oberliga_Niedersachsen;Germany_Oberliga_Niedersachsen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeC;Crotone;Picerno;57.50261101670645;BASSA;;;2026-11-29;Italy_SerieC_GironeC;Italy_SerieC_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Regionalliga_Sudwest;Fulda-Lehnerz;Trier;57.48750189887931;BASSA;;;2026-11-29;Germany_Regionalliga_Sudwest;Germany_Regionalliga_Sudwest;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lussemburgo_BGLLigue;Jeunesse Esch;Dudelange;57.48185557644473;BASSA;;;2026-11-29;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Shonan;Toyama;57.45261792932608;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belarus_VysshayaLiga;Slavia Mozyr;Dynamo Brest;57.44640153614845;BASSA;;;2026-11-29;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;AS Biellese;Fezzanese;57.42067840422978;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga2;Granada;Ceuta;57.37419961916241;BASSA;;;2026-11-29;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_Division1;Puszcza;Stal Mielec;57.36965224749979;BASSA;;;2026-11-29;Poland_Division1;Poland_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Poland_Division2;R. Rzeszow;Pruszkow;57.34791144253486;BASSA;;;2026-11-29;Poland_Division2;Poland_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_NationalDivision1ACFF;Charleroi B;Tubize-Braine;57.34027213063465;BASSA;;;2026-11-29;Belgium_NationalDivision1ACFF;Belgium_NationalDivision1ACFF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;USD Casatese;Pontedera;57.30769377100272;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Croatia_PrvaNL;Karlovac;Kustosija;57.295933940126076;BASSA;;;2026-11-29;Croatia_PrvaNL;Croatia_PrvaNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Turris;Nocerina;57.291351997658104;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Norway_Eliteserien;Start;Sarpsborg 08;57.27686713716446;BASSA;;;2026-11-29;Norway_Eliteserien;Norway_Eliteserien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Andorra_PrimeraDivisio;Inter Escaldes;Casa de Portugal;57.26451149961399;BASSA;;;2026-11-29;Andorra_PrimeraDivisio;Andorra_PrimeraDivisio;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_PremierLeague;FK Rostov;Krasnodar;57.23507355452925;BASSA;;;2026-11-29;Russia_PremierLeague;Russia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Serbia_PrvaLiga;Borac 1926;Dubocica;57.210393189000186;BASSA;;;2026-11-29;Serbia_PrvaLiga;Serbia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieB;Sampdoria;Cremonese;57.15380574340102;BASSA;;;2026-11-29;Italy_SerieB;Italy_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Bolzano;Triestina;57.148248271429324;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_PremierLeague;Samara;Din. Mosca;57.10381447112447;BASSA;;;2026-11-29;Russia_PremierLeague;Russia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_FNL;Leningradets;Ulyanovsk;57.07664005877052;BASSA;;;2026-11-29;Russia_FNL;Russia_FNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Montenegro_DrugaLiga;Rudar;Iskra;57.07120625460904;BASSA;;;2026-11-29;Montenegro_DrugaLiga;Montenegro_DrugaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Brindisi;Palmese 1914;57.06717689158227;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeG;Ossese;Sarrabus Ogliastra;57.03276195297562;BASSA;;;2026-11-29;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Tegevajaro Miyazaki;Sagan Tosu;57.03042270224208;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Vegalta Sendai;Yamagata;56.95555573303347;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Zambia_SuperLeague;Power Dynamos;Konkola;56.878704327263776;BASSA;;;2026-11-29;Zambia_SuperLeague;Zambia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague2;Suwon FC;Cheongju Jikji;56.870423161572006;BASSA;;;2026-11-29;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeA;Juventus U23;Dolomiti Bellunesi;56.794475957343835;BASSA;;;2026-11-29;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;England_PremierLeague;Crystal Palace;Hull;56.78925580259493;BASSA;;;2026-11-29;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SouthKorea_KLeague2;Gyeongnam;Seoul E-Land;56.78609583805112;BASSA;;;2026-11-29;SouthKorea_KLeague2;SouthKorea_KLeague2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Suriname_SML;Voorwaarts;Robinhood;56.77629853416023;BASSA;;;2026-11-29;Suriname_SML;Suriname_SML;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Albirex Niigata;Kofu;56.70941212435191;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Nord;Hertha Zehlendorf;Stendal;56.633543709028054;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Hungary_NBII;Karcagi;Nagykanizsa;56.62699547048056;BASSA;;;2026-11-29;Hungary_NBII;Hungary_NBII;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_LigaPremierSerieA;Dragones de Oaxaca;Club Calor;56.6139573930885;BASSA;;;2026-11-29;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga;Celta Vigo;Villarreal;56.5897852781818;BASSA;;;2026-11-29;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CostaDAvorio_Ligue1;Stella Adjame;Korhogo;56.58299393488484;BASSA;;;2026-11-29;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tanzania_LigiKuuBara;Geita Gold;Coastal Union;56.56568540483974;BASSA;;;2026-11-29;Tanzania_LigiKuuBara;Tanzania_LigiKuuBara;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_1Lig;Keciorengucu;Kayserispor;56.544797422006944;BASSA;;;2026-11-29;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_ChallengerProLeague;Virton;Dender;56.494705680412906;BASSA;;;2026-11-29;Belgium_ChallengerProLeague;Belgium_ChallengerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Ryukyu;Renofa Yamaguchi;56.492025816722666;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_2Bundesliga;Braunschweig;Wolfsburg;56.46055688377935;BASSA;;;2026-11-29;Germany_2Bundesliga;Germany_2Bundesliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Romania_Superliga;Otelul;UTA Arad;56.455526465400574;BASSA;;;2026-11-29;Romania_Superliga;Romania_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_3Liga;Wehen;Meppen;56.42555359102579;BASSA;;;2026-11-29;Germany_3Liga;Germany_3Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;Pistoiese;Lentigione;56.420705525952776;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Fukushima Utd;Tottori;56.4162526263844;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Recanatese;Atletico Ascoli;56.402086699503194;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;Correggese;Oltrepo;56.19857035307483;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeC;Bari;Savoia;56.19586998034764;BASSA;;;2026-11-29;Italy_SerieC_GironeC;Italy_SerieC_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Cambogia_CPL;Angkor Tiger;NagaWorld;56.18554979866166;BASSA;;;2026-11-29;Cambogia_CPL;Cambogia_CPL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uzbekistan_SuperLeague;Andijan;Bunyodkor;56.173842069905746;BASSA;;;2026-11-29;Uzbekistan_SuperLeague;Uzbekistan_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Flaminia;Siena;56.16662529502563;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NPFL;Nasarawa;Sporting Lagos;56.09505559158122;BASSA;;;2026-11-29;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kosovo_Superliga;Gjilani;Drita;56.07065790505721;BASSA;;;2026-11-29;Kosovo_Superliga;Kosovo_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Gravina;Melfi;56.01184562344523;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Burundi_PrimusLeague;Bumamuru;Muzinga;55.99752237637604;BASSA;;;2026-11-29;Burundi_PrimusLeague;Burundi_PrimusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Cipro_Division2;Doxa;Digenis Akritas;55.99690483189773;BASSA;;;2026-11-29;Cipro_Division2;Cipro_Division2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Austria_Wien;Dinamo Helfort;Slovan HAC;55.996219435705584;BASSA;;;2026-11-29;Austria_Wien;Austria_Wien;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Calcio Avola;Milazzo;55.94170935395828;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga2;Almeria;Gijon;55.93297602731258;BASSA;;;2026-11-29;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bahrain_PremierLeague;Al Najma;Al Muharraq;55.92854953469648;BASSA;;;2026-11-29;Bahrain_PremierLeague;Bahrain_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uganda_BigLeague;Buwambo;Paidha Black Angels;55.92222172569842;BASSA;;;2026-11-29;Uganda_BigLeague;Uganda_BigLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Burundi_PrimusLeague;Ngozi City;Olympic S.;55.910031872757735;BASSA;;;2026-11-29;Burundi_PrimusLeague;Burundi_PrimusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CostaDAvorio_Ligue1;Agboville;Zoman;55.87161765317907;BASSA;;;2026-11-29;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_LigaPortugal2;Penafiel;Benfica B;55.81779013832174;BASSA;;;2026-11-29;Portugal_LigaPortugal2;Portugal_LigaPortugal2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Angola_GirabolaLeague;Primeiro de Maio;Interclube;55.8149998274025;BASSA;;;2026-11-29;Angola_GirabolaLeague;Angola_GirabolaLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieB;Arezzo;Pisa;55.744674512236614;BASSA;;;2026-11-29;Italy_SerieB;Italy_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Croatia_PrvaNL;Croatia Zmijavci;Jadran LP;55.74219049667112;BASSA;;;2026-11-29;Croatia_PrvaNL;Croatia_PrvaNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belarus_VysshayaLiga;Neman;Gomel;55.72914766242315;BASSA;;;2026-11-29;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_1Lig;Antalyaspor;Karagumruk;55.688129359385044;BASSA;;;2026-11-29;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J1League;Yokohama M.;Tokyo;55.658209212691744;BASSA;;;2026-11-29;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_LigaPortugal;FC Porto;Sporting;55.63884618960538;BASSA;;;2026-11-29;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Hungary_NBI;Ferencvaros;Zalaegerszeg;55.60893908515395;BASSA;;;2026-11-29;Hungary_NBI;Hungary_NBI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CzechRepublic_1Liga;Slavia Praga;Ostrava;55.59965194121121;BASSA;;;2026-11-29;CzechRepublic_1Liga;CzechRepublic_1Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Singapore_PremierLeague;Young Lions;Lion City;55.574940920391455;BASSA;;;2026-11-29;Singapore_PremierLeague;Singapore_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Ghiviborgo;Seravezza Pozzi;55.5464531190935;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;Pavia;Varese FC;55.524818176193726;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Real Normanna;Francavilla;55.514332537102995;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieB;Caldas;Os Belenenses;55.490058517975406;BASSA;;;2026-11-29;Portugal_Liga3_SerieB;Portugal_Liga3_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Etiopia_PremierLeague;Adama City;Hawassa;55.47509123809844;BASSA;;;2026-11-29;Etiopia_PremierLeague;Etiopia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeB;Ravenna;Torres;55.44448664895499;BASSA;;;2026-11-29;Italy_SerieC_GironeB;Italy_SerieC_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_Niedersachsen;Nordhorn;Hildesheim;55.423545538394656;BASSA;;;2026-11-29;Germany_Oberliga_Niedersachsen;Germany_Oberliga_Niedersachsen;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_PremierLeague;Lok. Mosca;Dynamo Makhachkala;55.38968407167085;BASSA;;;2026-11-29;Russia_PremierLeague;Russia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ParvaLiga;Botev Vratsa;Ludogorets;55.35552324865694;BASSA;;;2026-11-29;Bulgaria_ParvaLiga;Bulgaria_ParvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Myanmar_MLeague;Hantharwady Utd;Myawady;55.3282987872248;BASSA;;;2026-11-29;Myanmar_MLeague;Myanmar_MLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Pavonese;Villa Valle;55.26638149555807;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_FNL;Neftekhimik;Pari NN;55.25626496169846;BASSA;;;2026-11-29;Russia_FNL;Russia_FNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Montenegro_DrugaLiga;Jedinstvo;Berane;55.23906347944991;BASSA;;;2026-11-29;Montenegro_DrugaLiga;Montenegro_DrugaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_SuperLig;Corum;Kocaelispor;55.19351169974205;BASSA;;;2026-11-29;Turkey_SuperLig;Turkey_SuperLig;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Vibonese;Licata;55.177245242478435;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Tritium;Scanzorosciate;55.16608912777119;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieB;Atletico;Lusitano GC;55.148206351349614;BASSA;;;2026-11-29;Portugal_Liga3_SerieB;Portugal_Liga3_SerieB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Sanremese;Lascaris;55.11788251387401;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ThirdLeagueNorthEast;Benkovski;Riltzi;55.105660554836945;BASSA;;;2026-11-29;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Sasso Marconi;Grassina;55.07960141963915;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Libano_PremierLeague;Al Ansar;Tripoli;55.04948954211574;BASSA;;;2026-11-29;Libano_PremierLeague;Libano_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Iwata;Tochigi City;55.03848378945222;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Andorra_PrimeraDivisio;Sporting Escaldes;Carroi;55.01355142467222;BASSA;;;2026-11-29;Andorra_PrimeraDivisio;Andorra_PrimeraDivisio;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Iraq_StarsLeague;Al Golan;Erbil;54.96686176700442;BASSA;;;2026-11-29;Iraq_StarsLeague;Iraq_StarsLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Vietnam_VLeague1;Thanh Hoa;Truong Tuoi Dong Nai;54.96107917310628;BASSA;;;2026-11-29;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Scandicci;Tau;54.919614411218;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ukraine_PershaLiga;Nyva Ternopil;UCSA;54.86146551154736;BASSA;;;2026-11-29;Ukraine_PershaLiga;Ukraine_PershaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_PrimeraRFEFGroup1;Real Aviles;Mirandes;54.859251555304944;BASSA;;;2026-11-29;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Blaublitz;Yokohama FC;54.82493602038778;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Zambia_SuperLeague;Kansanshi;Makeni All Stars;54.8187861066038;BASSA;;;2026-11-29;Zambia_SuperLeague;Zambia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Elfsborg;GAIS;54.77880156245537;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_JupilerProLeague;Anversa;Anderlecht;54.741571146388765;BASSA;;;2026-11-29;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieA;Guimaraes B;Paredes;54.72842288604848;BASSA;;;2026-11-29;Portugal_Liga3_SerieA;Portugal_Liga3_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J1League;Mito;V-Varen Nagasaki;54.72690988013446;BASSA;;;2026-11-29;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Eswatini_SwaziMTNPremierLeague;Red Rhinos;Ezulwini;54.72361406626022;BASSA;;;2026-11-29;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_VtoraLiga;Spartak Pleven;Yantra Gabrovo;54.70424336534108;BASSA;;;2026-11-29;Bulgaria_VtoraLiga;Bulgaria_VtoraLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Iraq_StarsLeague;Al Karkh;Al Zawraa;54.662847660454126;BASSA;;;2026-11-29;Iraq_StarsLeague;Iraq_StarsLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeH;Manfredonia;Martina Calcio;54.66263942288661;BASSA;;;2026-11-29;Italy_SerieD_GironeH;Italy_SerieD_GironeH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Filippine_PFL;Mendiola FC 1991;Philippine Army;54.6428854434167;BASSA;;;2026-11-29;Filippine_PFL;Filippine_PFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Moldova_SuperLiga;Balti;S. Tiraspol;54.62646030687287;BASSA;;;2026-11-29;Moldova_SuperLiga;Moldova_SuperLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SanMarino_CampionatoSammarinese;La Fiorita;Tre Penne;54.54274212486933;BASSA;;;2026-11-29;SanMarino_CampionatoSammarinese;SanMarino_CampionatoSammarinese;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SaudiArabia_Division1;Al Saqer;Al Orubah;54.47804379222544;BASSA;;;2026-11-29;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;Prato;Montevarchi;54.42987078220721;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Iwaki;Sapporo;54.420493566742564;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SierraLeone_PremierLeague;Bo Rangers;East End Lions;54.40584409588153;BASSA;;;2026-11-29;SierraLeone_PremierLeague;SierraLeone_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ukraine_PershaLiga;SC Poltava;Fenix Mariupol;54.40301449815526;BASSA;;;2026-11-29;Ukraine_PershaLiga;Ukraine_PershaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Montecchio Gallo;Termoli;54.38919819519028;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Eswatini_SwaziMTNPremierLeague;Ubombo Sugar;Mbabane Highlanders;54.3616591130883;BASSA;;;2026-11-29;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_NationalDivision1VV;KRC Harelbeke;Houtvenne;54.35060745569186;BASSA;;;2026-11-29;Belgium_NationalDivision1VV;Belgium_NationalDivision1VV;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kenya_PremierLeague;Shabana;Ulinzi Stars;54.350250040156354;BASSA;;;2026-11-29;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Germany_Oberliga_NOFV_Nord;Neustrelitz;TB Berlin;54.282963899774714;BASSA;;;2026-11-29;Germany_Oberliga_NOFV_Nord;Germany_Oberliga_NOFV_Nord;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Benin_Ligue1;Ayema;Coton FC;54.268493737107214;BASSA;;;2026-11-29;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_1Lig;Boluspor;Erokspor;54.23770969262581;BASSA;;;2026-11-29;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Giamaica_PremierLeague;Cavalier;Tru-Juice;54.17970124628815;BASSA;;;2026-11-29;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga;Valencia;Osasuna;54.14532049334082;BASSA;;;2026-11-29;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_PrimeraRFEFGroup2;Gimnastic;Teruel;54.09466053599456;BASSA;;;2026-11-29;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieA;SC Vianense;Fafe;54.058852502582525;BASSA;;;2026-11-29;Portugal_Liga3_SerieA;Portugal_Liga3_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Slovenia_PrvaLiga;Grosuplje;O. Ljubljana;54.05841032755089;BASSA;;;2026-11-29;Slovenia_PrvaLiga;Slovenia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Foligno;Teramo;53.9252073818327;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Trapani;Gela;53.83641655790148;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CostaDAvorio_Ligue1;San Pedro;Academie de FAD;53.83372731083098;BASSA;;;2026-11-29;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Göteborg;Sirius;53.83072676982885;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;Varesina;Crema;53.82336506353638;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Kagoshima Utd;Kamatamare;53.800327613000945;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Notaresco Calcio;Fossombrone;53.743217174912935;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Kanazawa;Gifu;53.71318459926469;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeA;Cittadella;Pro Vercelli;53.65445197605452;BASSA;;;2026-11-29;Italy_SerieC_GironeA;Italy_SerieC_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Taiwan_PremierLeague;Taiwan Steel;Hang Yuen;53.60498484013676;BASSA;;;2026-11-29;Taiwan_PremierLeague;Taiwan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeC;Casarano;Catania;53.55978668709929;BASSA;;;2026-11-29;Italy_SerieC_GironeC;Italy_SerieC_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;Castellanzese;Pro Sesto;53.54358044212223;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Argentina_PrimeraNacional;Deportivo Madryn;Gimnasia Jujuy;53.53386411291896;BASSA;;;2026-11-29;Argentina_PrimeraNacional;Argentina_PrimeraNacional;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bahrain_PremierLeague;Al Hidd;Al Khalidiyah;53.53305711674352;BASSA;;;2026-11-29;Bahrain_PremierLeague;Bahrain_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mexico_LigaPremierSerieA;La Tribu de Cd. Juarez;Mineros de Fresnillo;53.52865772288254;BASSA;;;2026-11-29;Mexico_LigaPremierSerieA;Mexico_LigaPremierSerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeC;Barletta;Inter U23;53.49397596866415;BASSA;;;2026-11-29;Italy_SerieC_GironeC;Italy_SerieC_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NPFL;Niger;Kwara;53.48511296988423;BASSA;;;2026-11-29;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CzechRepublic_1Liga;Zlin;Sparta Praga;53.45836623430492;BASSA;;;2026-11-29;CzechRepublic_1Liga;CzechRepublic_1Liga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieC_GironeB;Spezia;Pineto;53.451524596490216;BASSA;;;2026-11-29;Italy_SerieC_GironeB;Italy_SerieC_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J2League;Vanraure;Fujieda MYFC;53.43688239840283;BASSA;;;2026-11-29;Japan_J2League;Japan_J2League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Zambia_SuperLeague;Red Arrows;Mutondo Stars;53.43294287351523;BASSA;;;2026-11-29;Zambia_SuperLeague;Zambia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;England_PremierLeague;Arsenal;Manchester City;53.42231029868909;BASSA;;;2026-11-29;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_LaLiga2;Maiorca;Castellon;53.36492343004375;BASSA;;;2026-11-29;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Botswana_PremierLeague;Gaborone Utd;Centre Chiefs;53.34885850551926;BASSA;;;2026-11-29;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Iraq_StarsLeague;Duhok;Diala;53.32477875977406;BASSA;;;2026-11-29;Iraq_StarsLeague;Iraq_StarsLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Croatia_PrvaNL;Cibalia;Opatija;53.299056458398155;BASSA;;;2026-11-29;Croatia_PrvaNL;Croatia_PrvaNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeB;Chievo;Brusaporto;53.291235979590354;BASSA;;;2026-11-29;Italy_SerieD_GironeB;Italy_SerieD_GironeB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Kumamoto;Osaka;53.2837900723414;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CostaDAvorio_Ligue1;Tchologo;SOL;53.283415218695815;BASSA;;;2026-11-29;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ParvaLiga;Septemvri Sofia;Levski;53.259003941915275;BASSA;;;2026-11-29;Bulgaria_ParvaLiga;Bulgaria_ParvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Botswana_PremierLeague;Orapa United;Prisons XI Gaborone;53.24683937907424;BASSA;;;2026-11-29;Botswana_PremierLeague;Botswana_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;Pro Patria;Tropical Coriano;53.235550392151644;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lesotho_PremierLeague;LU FC;Defence Force;53.17476724300788;BASSA;;;2026-11-29;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malta_ChallengeLeague;Pieta;Gudja;53.12978188401082;BASSA;;;2026-11-29;Malta_ChallengeLeague;Malta_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ThirdLeagueSouthEast;Lok. Plovdiv 2;Spartak Plovdiv;53.11293168048425;BASSA;;;2026-11-29;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Kalmar;AIK Stockholm;53.07658173925164;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;BurkinaFaso_PremierLeague;Kadiogo;Salitas;53.076358997138385;BASSA;;;2026-11-29;BurkinaFaso_PremierLeague;BurkinaFaso_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_Ligue2;CO Medenine;Bouchamma;53.07600282851759;BASSA;;;2026-11-29;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Reggina;Siracusa;53.05027117549348;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_2LigWhiteGroup;Erbaaspor;Menemenspor;53.04296946154532;BASSA;;;2026-11-29;Turkey_2LigWhiteGroup;Turkey_2LigWhiteGroup;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ukraine_PremierLeague;Karpaty Lviv;Polissya Zhytomyr;53.03206823564758;BASSA;;;2026-11-29;Ukraine_PremierLeague;Ukraine_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Singapore_PremierLeague;Tampines;FC Jurong;52.98368762840343;BASSA;;;2026-11-29;Singapore_PremierLeague;Singapore_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_Liga3_SerieA;S. Joao Ver;Leca;52.979330915907795;BASSA;;;2026-11-29;Portugal_Liga3_SerieA;Portugal_Liga3_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Union Clodiense;Conegliano;52.9176509924687;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;L'Aquila;Giulianova;52.888016639001215;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Serbia_SuperLiga;Zeleznicar Pancevo;OFK Belgrado;52.886865967859634;BASSA;;;2026-11-29;Serbia_SuperLiga;Serbia_SuperLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_PrimeraRFEFGroup2;Murcia;Sant Andreu;52.88018301788801;BASSA;;;2026-11-29;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lussemburgo_BGLLigue;Niedercorn;Victoria Rosport;52.83710094107903;BASSA;;;2026-11-29;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeG;Venafro;Anzio Calcio 1924;52.78134049617592;BASSA;;;2026-11-29;Italy_SerieD_GironeG;Italy_SerieD_GironeG;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Andorra_PrimeraDivisio;Ordino;FC Santa Coloma;52.77598656575038;BASSA;;;2026-11-29;Andorra_PrimeraDivisio;Andorra_PrimeraDivisio;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SaudiArabia_Division1;Damac;Al Jeel;52.77180660037364;BASSA;;;2026-11-29;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Este;Legnago Salus;52.7280032339859;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Nagano;Kitakyushu;52.68012438413775;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_JupilerProLeague;St. Truiden;Genk;52.64178378947968;BASSA;;;2026-11-29;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeE;San Donato;Ternana;52.62087582651558;BASSA;;;2026-11-29;Italy_SerieD_GironeE;Italy_SerieD_GironeE;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Schio;Mestre;52.55919592163434;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Burundi_PrimusLeague;Royal Vision;Le Messager Ngozi;52.49952192387974;BASSA;;;2026-11-29;Burundi_PrimusLeague;Burundi_PrimusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NPFL;Kano;Abia Warriors;52.44524529439043;BASSA;;;2026-11-29;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Benin_Ligue1;FC Loto;Krake;52.341044437779125;BASSA;;;2026-11-29;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kuwait_PremierLeague;Al Sahel;Al Shabab;52.260117625763726;BASSA;;;2026-11-29;Kuwait_PremierLeague;Kuwait_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Gibilterra_NationalLeague;Magpies;Europa FC;52.250048898597754;BASSA;;;2026-11-29;Gibilterra_NationalLeague;Gibilterra_NationalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malta_ChallengeLeague;Attard;Mgarr;52.238328360464706;BASSA;;;2026-11-29;Malta_ChallengeLeague;Malta_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Degerfors;Orgryte;52.19443064734707;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Serbia_PrvaLiga;Bor 1919;Loznica;52.15583176225115;BASSA;;;2026-11-29;Serbia_PrvaLiga;Serbia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Iraq_StarsLeague;Naft Missan;Al Shorta;52.09178798416713;BASSA;;;2026-11-29;Iraq_StarsLeague;Iraq_StarsLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Andorra_PrimeraDivisio;Penya;Atletic Escaldes;52.06836814548479;BASSA;;;2026-11-29;Andorra_PrimeraDivisio;Andorra_PrimeraDivisio;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_SuperLig;Fenerbahce;Erzurumspor;52.00967321893381;BASSA;;;2026-11-29;Turkey_SuperLig;Turkey_SuperLig;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Nissa;Athletic Palermo;52.00778569028029;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_PrimeraRFEFGroup2;Rayo Majadahonda;Real Madrid B;51.867235514374876;BASSA;;;2026-11-29;Spain_PrimeraRFEFGroup2;Spain_PrimeraRFEFGroup2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_LigueProfessionnelle1;Hammam-Lif;Olympique Beja;51.84994100148703;BASSA;;;2026-11-29;Tunisia_LigueProfessionnelle1;Tunisia_LigueProfessionnelle1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Benin_Ligue1;Bani Ganse;Pantheres;51.81788010961159;BASSA;;;2026-11-29;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Etiopia_PremierLeague;Bahir Dar Kenema;Mechal;51.71990200726656;BASSA;;;2026-11-29;Etiopia_PremierLeague;Etiopia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Gozzano;Sestri Levante;51.66322457958741;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Angola_GirabolaLeague;FC Luanda;CD Lunda Sul;51.65990620700911;BASSA;;;2026-11-29;Angola_GirabolaLeague;Angola_GirabolaLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Croatia_HNL;Hajduk Split;Rudes;51.639623012896685;BASSA;;;2026-11-29;Croatia_HNL;Croatia_HNL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Portugal_LigaPortugal;Gil Vicente;Estoril;51.61202462033535;BASSA;;;2026-11-29;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Argentina_PrimeraB;Deportivo Camioneros;Talleres (R.E);51.5354050945544;BASSA;;;2026-11-29;Argentina_PrimeraB;Argentina_PrimeraB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkmenistan_YokaryLiga;Altyn Asyr;Nebitci;51.52861621008815;BASSA;;;2026-11-29;Turkmenistan_YokaryLiga;Turkmenistan_YokaryLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malawi_SuperLeague;Kamuzu Barracks;Dedza Dynamos;51.42999644084387;BASSA;;;2026-11-29;Malawi_SuperLeague;Malawi_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lesotho_PremierLeague;Lijabatho;LMPS;51.429888085419485;BASSA;;;2026-11-29;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Russia_PremierLeague;Orenburg;Rodina Moscow;51.3147172885086;BASSA;;;2026-11-29;Russia_PremierLeague;Russia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Spain_PrimeraRFEFGroup1;Racing Club Ferrol;AD Merida;51.22655869192183;BASSA;;;2026-11-29;Spain_PrimeraRFEFGroup1;Spain_PrimeraRFEFGroup1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malta_ChallengeLeague;St. Andrews;Vittoriosa;51.152431371648056;BASSA;;;2026-11-29;Malta_ChallengeLeague;Malta_ChallengeLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Armenia_PremierLeague;Pyunik;Ararat;51.087332681523414;BASSA;;;2026-11-29;Armenia_PremierLeague;Armenia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;USD Ragusa;Enna;51.02534652502698;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Gibilterra_NationalLeague;Europa Point;Lincoln;51.0188808105906;BASSA;;;2026-11-29;Gibilterra_NationalLeague;Gibilterra_NationalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Slovenia_PrvaLiga;Koper;Celje;50.94022220808263;BASSA;;;2026-11-29;Slovenia_PrvaLiga;Slovenia_PrvaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Giamaica_PremierLeague;Humble Lions;Montego Bay;50.909753692900836;BASSA;;;2026-11-29;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bosnia_WWINLigaBiH;Borac Banja Luka;Sarajevo;50.84300765924732;BASSA;;;2026-11-29;Bosnia_WWINLigaBiH;Bosnia_WWINLigaBiH;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Zambia_SuperLeague;Zesco Utd;Kabwe;50.8402591237187;BASSA;;;2026-11-29;Zambia_SuperLeague;Zambia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Zambia_SuperLeague;Green Eagles;Mufulira;50.80756338025877;BASSA;;;2026-11-29;Zambia_SuperLeague;Zambia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Halmstad;Mjallby;50.71562508646915;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Luparense;FC Obermais;50.56547650030376;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieA;Como;Juventus;50.52931723032253;BASSA;;;2026-11-29;Italy_SerieA;Italy_SerieA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;England_PremierLeague;Everton;Liverpool;50.498322929583914;BASSA;;;2026-11-29;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kosovo_Superliga;Feronikeli;Prishtina;50.43947134046696;BASSA;;;2026-11-29;Kosovo_Superliga;Kosovo_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;England_PremierLeague;Brighton;Newcastle;50.425059564984664;BASSA;;;2026-11-29;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mauritania_Ligue1;Tevragh-Zeina;SNIM;50.41326391759199;BASSA;;;2026-11-29;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Pietralunga;Ancona;50.40306800031741;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Kusatsu;Yamaga;50.37912976666714;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Niger_SuperLigue;AS UAM;ASFAN;50.32426446273326;BASSA;;;2026-11-29;Niger_SuperLigue;Niger_SuperLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malawi_SuperLeague;Masters FC;Ekhaya;50.25801638191392;BASSA;;;2026-11-29;Malawi_SuperLeague;Malawi_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Suriname_SML;Flora;Coronie Boys;50.244556680584864;BASSA;;;2026-11-29;Suriname_SML;Suriname_SML;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Altavilla;Bassano;50.24151691312152;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Eswatini_SwaziMTNPremierLeague;Green Mamba;Moneni Pirates;50.22357387515558;BASSA;;;2026-11-29;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J1League;Machida;Verdy;50.2234223857776;BASSA;;;2026-11-29;Japan_J1League;Japan_J1League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeD;Sant'Angelo;Solbiatese;50.172815169289464;BASSA;;;2026-11-29;Italy_SerieD_GironeD;Italy_SerieD_GironeD;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Reilac Shiga;Ehime;50.05208166543652;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Giamaica_PremierLeague;Dunbeholden;Racing United;49.804562250263125;BASSA;;;2026-11-29;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Celle Varazze;Asti;49.68746519065371;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Niger_SuperLigue;ASGNN;Police;49.678943531013175;BASSA;;;2026-11-29;Niger_SuperLigue;Niger_SuperLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_Ligue2;Kasserine;Jendouba Sport;49.58828977603272;BASSA;;;2026-11-29;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belgium_JupilerProLeague;Royale Union SG;Gent;49.56001528190717;BASSA;;;2026-11-29;Belgium_JupilerProLeague;Belgium_JupilerProLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malawi_SuperLeague;Moyale Barracks;Big Bullets;49.47959991430771;BASSA;;;2026-11-29;Malawi_SuperLeague;Malawi_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_Ligue2;Korba;Ariana;49.45496599753553;BASSA;;;2026-11-29;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Libano_PremierLeague;Nejmeh SC;Al Hikma;49.283600465641705;BASSA;;;2026-11-29;Libano_PremierLeague;Libano_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kenya_PremierLeague;KCB;Bandari;49.19041710854252;BASSA;;;2026-11-29;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Malmo FF;Brommapojkarna;49.08741623239657;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NPFL;Warri Wolves;Kun Khalifa;49.04427308895418;BASSA;;;2026-11-29;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Filippine_PFL;Stallion;Cebu FC;49.01790073557606;BASSA;;;2026-11-29;Filippine_PFL;Filippine_PFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lesotho_PremierLeague;Mzamane;Lifofane;48.95544840602726;BASSA;;;2026-11-29;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeA;Saluzzo;Millesimo;48.721093047879855;BASSA;;;2026-11-29;Italy_SerieD_GironeA;Italy_SerieD_GironeA;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_Ligue2;Gafsa;Stade Gabesien;48.69623694620025;BASSA;;;2026-11-29;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_Ligue2;Megrine;BS Bouhajla;48.61571586952594;BASSA;;;2026-11-29;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Serbia_SuperLiga;Novi Pazar;Stella Rossa;48.579294305056116;BASSA;;;2026-11-29;Serbia_SuperLiga;Serbia_SuperLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkmenistan_YokaryLiga;Ahal;FC Asgabat;48.51325907229232;BASSA;;;2026-11-29;Turkmenistan_YokaryLiga;Turkmenistan_YokaryLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_Ligue2;Kairouanaise;Moknine;48.50709272779899;BASSA;;;2026-11-29;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkey_SuperLig;Eyupspor;Basaksehir;48.45103755741487;BASSA;;;2026-11-29;Turkey_SuperLig;Turkey_SuperLig;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Djurgarden;Hacken;48.335024404256046;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Kenya_PremierLeague;Leopards;Tusker;48.31484557007645;BASSA;;;2026-11-29;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malawi_SuperLeague;Mighty Wanderers;Chitipa United;48.2920684736254;BASSA;;;2026-11-29;Malawi_SuperLeague;Malawi_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SierraLeone_PremierLeague;Wilberforce Strikers;Mighty Blackpool;48.25113919888801;BASSA;;;2026-11-29;SierraLeone_PremierLeague;SierraLeone_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Libano_PremierLeague;Al Riyadi Abbasiyah;Al Sahel;48.21714522731532;BASSA;;;2026-11-29;Libano_PremierLeague;Libano_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Benin_Ligue1;AS Cotonou;Cavaliers;48.063652409467345;BASSA;;;2026-11-29;Benin_Ligue1;Benin_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ThirdLeagueSouthEast;Botev 2;Atletik Kuklen;48.04016879566473;BASSA;;;2026-11-29;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeI;Vigor Lamezia;Modica;47.77788663781918;BASSA;;;2026-11-29;Italy_SerieD_GironeI;Italy_SerieD_GironeI;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_LigueProfessionnelle1;JS Omrane;Monastir;47.66657260794697;BASSA;;;2026-11-29;Tunisia_LigueProfessionnelle1;Tunisia_LigueProfessionnelle1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Sweden_Allsvenskan;Västerås SK;Hammarby;47.649593915933366;BASSA;;;2026-11-29;Sweden_Allsvenskan;Sweden_Allsvenskan;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CostaDAvorio_Ligue1;Bouake;Mouna;47.619786956591284;BASSA;;;2026-11-29;CostaDAvorio_Ligue1;CostaDAvorio_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ukraine_PremierLeague;Kryvbas;Veres-Rivne;47.43759515907557;BASSA;;;2026-11-29;Ukraine_PremierLeague;Ukraine_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ruanda_PremierLeague;Marines;Etoile de L'Est;47.24353387755843;BASSA;;;2026-11-29;Ruanda_PremierLeague;Ruanda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Suriname_SML;PVV;Inter Wanica;47.07928304006406;BASSA;;;2026-11-29;Suriname_SML;Suriname_SML;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeF;Angelana;Trestina;47.03824675994221;BASSA;;;2026-11-29;Italy_SerieD_GironeF;Italy_SerieD_GironeF;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SanMarino_CampionatoSammarinese;Virtus;Cailungo;46.99740846928865;BASSA;;;2026-11-29;SanMarino_CampionatoSammarinese;SanMarino_CampionatoSammarinese;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ruanda_PremierLeague;Mukura Victory Sports;Gorilla;46.95176786864413;BASSA;;;2026-11-29;Ruanda_PremierLeague;Ruanda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SanMarino_CampionatoSammarinese;San Marino Academy U22;Tre Fiori;46.80082710893456;BASSA;;;2026-11-29;SanMarino_CampionatoSammarinese;SanMarino_CampionatoSammarinese;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;SierraLeone_PremierLeague;Waterloo;Ports Authority;46.64242754217991;BASSA;;;2026-11-29;SierraLeone_PremierLeague;SierraLeone_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lussemburgo_BGLLigue;UNA Strassen;Hesperange;46.63021876484272;BASSA;;;2026-11-29;Lussemburgo_BGLLigue;Lussemburgo_BGLLigue;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CongoDr_Ligue1;FC Renaissance;MK Etancheite;46.50445380788634;BASSA;;;2026-11-29;CongoDr_Ligue1;CongoDr_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;CongoDr_Ligue1;Novakin;New Jack;46.428193475207955;BASSA;;;2026-11-29;CongoDr_Ligue1;CongoDr_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;England_PremierLeague;Sunderland;Tottenham;46.33515871705459;BASSA;;;2026-11-29;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ukraine_PremierLeague;Epitsentr;LNZ Cherkasy;46.31230530355916;BASSA;;;2026-11-29;Ukraine_PremierLeague;Ukraine_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Argentina_PrimeraB;Deportivo Armenio;Arsenal Sarandi;46.2816671648411;BASSA;;;2026-11-29;Argentina_PrimeraB;Argentina_PrimeraB;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Bulgaria_ThirdLeagueSouthEast;Neftochimic Burgas;Gigant Saedinenie;46.256644862574824;BASSA;;;2026-11-29;Bulgaria_ThirdLeagueSouthEast;Bulgaria_ThirdLeagueSouthEast;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;BurkinaFaso_PremierLeague;Sonabel Ouagadougou;RDF;46.19755287350774;BASSA;;;2026-11-29;BurkinaFaso_PremierLeague;BurkinaFaso_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Italy_SerieD_GironeC;Sandona;Cjarlins Muzane;45.801168848000614;BASSA;;;2026-11-29;Italy_SerieD_GironeC;Italy_SerieD_GironeC;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Japan_J3League;Tochigi;Sagamihara;45.58597166871585;BASSA;;;2026-11-29;Japan_J3League;Japan_J3League;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Libano_PremierLeague;Jwayya;Safa;45.445415782882606;BASSA;;;2026-11-29;Libano_PremierLeague;Libano_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Tunisia_Ligue2;Olympique Kef;Redeyef;45.44461103063914;BASSA;;;2026-11-29;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uganda_BigLeague;Calvary;Onduparaka;45.42202549628439;BASSA;;;2026-11-29;Uganda_BigLeague;Uganda_BigLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NPFL;Enyimba;Barau;45.3475622261584;BASSA;;;2026-11-29;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Turkmenistan_YokaryLiga;Merw;Sagadam;45.02403083920656;BASSA;;;2026-11-29;Turkmenistan_YokaryLiga;Turkmenistan_YokaryLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Belarus_VysshayaLiga;Zhodino;Baranovici;45.00334157645648;BASSA;;;2026-11-29;Belarus_VysshayaLiga;Belarus_VysshayaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Montenegro_PrvaCrnogorskaLiga;Arsenal Tivat;Petrovac;44.3200807347702;BASSA;;;2026-11-29;Montenegro_PrvaCrnogorskaLiga;Montenegro_PrvaCrnogorskaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Malawi_SuperLeague;MAFCO;Silver Strikers;43.97929626322261;BASSA;;;2026-11-29;Malawi_SuperLeague;Malawi_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Lesotho_PremierLeague;Members;Majantja;43.896771339994636;BASSA;;;2026-11-29;Lesotho_PremierLeague;Lesotho_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uganda_BigLeague;Amus College;Pakwach Young Stars;43.059026836358285;BASSA;;;2026-11-29;Uganda_BigLeague;Uganda_BigLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Ruanda_PremierLeague;Kigali FC;Sunrise;42.86179171518582;BASSA;;;2026-11-29;Ruanda_PremierLeague;Ruanda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mozambico_Mocambola;UD Songo;Chingale de Tete;42.7504911774227;BASSA;;;2026-11-29;Mozambico_Mocambola;Mozambico_Mocambola;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mozambico_Mocambola;Costa do Sol;Maxaquene;41.77392984827203;BASSA;;;2026-11-29;Mozambico_Mocambola;Mozambico_Mocambola;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uganda_BigLeague;Iganga United;Kaaro Karungi;41.5137906128172;BASSA;;;2026-11-29;Uganda_BigLeague;Uganda_BigLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mozambico_Mocambola;Ferroviario Nacala;Ferroviario Nampula;41.18249692573246;BASSA;;;2026-11-29;Mozambico_Mocambola;Mozambico_Mocambola;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Uganda_BigLeague;Catda;Kiyinda Boys;40.68857808815889;BASSA;;;2026-11-29;Uganda_BigLeague;Uganda_BigLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mozambico_Mocambola;Ferroviario Lichinga;ENH Vilankulo;40.592479877824964;BASSA;;;2026-11-29;Mozambico_Mocambola;Mozambico_Mocambola;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Montenegro_PrvaCrnogorskaLiga;Decic;Sutjeska;39.877944072077106;BASSA;;;2026-11-29;Montenegro_PrvaCrnogorskaLiga;Montenegro_PrvaCrnogorskaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mozambico_Mocambola;AD Pemba;Baia de Pemba;38.66092190461531;BASSA;;;2026-11-29;Mozambico_Mocambola;Mozambico_Mocambola;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;Mozambico_Mocambola;Sofala;Ferroviario Beira;38.14208149929158;BASSA;;;2026-11-29;Mozambico_Mocambola;Mozambico_Mocambola;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-11-29;AntiguaBarbuda_ABFAPremierLeague;Old Road;Grenades;;NESSUN-SEGNALE;;;2026-11-29;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;AntiguaBarbuda_ABFAPremierLeague;Pigotts Bullets;Potters;;NESSUN-SEGNALE;;;2026-11-29;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Aruba_DivisiondiHonor;Britannia;Estrella;;NESSUN-SEGNALE;;;2026-11-29;Aruba_DivisiondiHonor;Aruba_DivisiondiHonor;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Camerun_EliteOne;Colombe;Canon Yaounde;;NESSUN-SEGNALE;;;2026-11-29;Camerun_EliteOne;Camerun_EliteOne;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Etiopia_PremierLeague;Negele Arsi Ketema;Sidama Bunna;;NESSUN-SEGNALE;;;2026-11-29;Etiopia_PremierLeague;Etiopia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;India_ISL;East Bengal;Mohun Bagan;;NESSUN-SEGNALE;;;2026-11-29;India_ISL;India_ISL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;India_ISL;Goa;Kerala Blasters;;NESSUN-SEGNALE;;;2026-11-29;India_ISL;India_ISL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Libia_PremierLeague;Al Afreeki;Al-Nasr;;NESSUN-SEGNALE;;;2026-11-29;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Libia_PremierLeague;Al Ahly Benghazi;Al Akhdar;;NESSUN-SEGNALE;;;2026-11-29;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Libia_PremierLeague;Al Sadaqa;Khaleej Sirte;;NESSUN-SEGNALE;;;2026-11-29;Libia_PremierLeague;Libia_PremierLeague;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Mali_PremiereDivision;Djoliba;USFAS Bamako;;NESSUN-SEGNALE;;;2026-11-29;Mali_PremiereDivision;Mali_PremiereDivision;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Mali_PremiereDivision;Foot Elite;Real Bamako;;NESSUN-SEGNALE;;;2026-11-29;Mali_PremiereDivision;Mali_PremiereDivision;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NNL;Akubudike;Akwa United;;NESSUN-SEGNALE;;;2026-11-29;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NNL;Ekiti United;Khairu;;NESSUN-SEGNALE;;;2026-11-29;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NNL;El Kanemi;Neurospark;;NESSUN-SEGNALE;;;2026-11-29;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NNL;Gombe;Basira;;NESSUN-SEGNALE;;;2026-11-29;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NNL;Heartland;Edel;;NESSUN-SEGNALE;;;2026-11-29;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Nigeria_NNL;Mighty Jets;Bichi First;;NESSUN-SEGNALE;;;2026-11-29;Nigeria_NNL;Nigeria_NNL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Peru_Liga2_GroupA;ADA Jaen;U. San Martin;;NESSUN-SEGNALE;;;2026-11-29;Peru_Liga2_GroupA;Peru_Liga2_GroupA;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-11-29;Peru_Liga2_GroupA;Union Comercio;Carlos Mannucci;;NESSUN-SEGNALE;;;2026-11-29;Peru_Liga2_GroupA;Peru_Liga2_GroupA;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
