@@ -31,7 +31,7 @@ jobs:
       - name: Valida data
         env:
           TARGET_DATE: ${{ inputs.target_date }}
-        run: python -c "from datetime import date; import os; date.fromisoformat(os.environ['TARGET_DATE'])"
+        run: python -c "from datetime import datetime; import os; datetime.strptime(os.environ['TARGET_DATE'],'%Y-%m-%d')"
       - name: Installa dipendenze
         run: pip install -r requirements.txt
       - name: Scarica partite e avvia Rank Matches

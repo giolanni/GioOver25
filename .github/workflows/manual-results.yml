@@ -31,7 +31,7 @@ jobs:
       - name: Valida data
         env:
           TARGET_DATE: ${{ inputs.target_date }}
-        run: python -c "from datetime import date; import os; date.fromisoformat(os.environ['TARGET_DATE'])"
+        run: python -c "from datetime import datetime; from zoneinfo import ZoneInfo; import os; d=datetime.strptime(os.environ['TARGET_DATE'],'%Y-%m-%d').date(); assert d <= datetime.now(ZoneInfo('Europe/Rome')).date(), 'La data risultati non può essere futura'"
       - name: Installa dipendenze
         run: pip install -r requirements.txt
       - name: Scarica risultati e avvia Append Results
@@ -41,6 +41,7 @@ jobs:
         run: |
           python getresults.py --date "$TARGET_DATE"
           if [[ $(wc -l < data/input_risultati/risultati.csv) -gt 1 ]]; then
+            python -c "import csv,os; d=os.environ['TARGET_DATE']; rows=list(csv.DictReader(open('data/input_risultati/risultati.csv',encoding='utf-8-sig'),delimiter=';')); assert rows and all(r.get('MatchDate')==d for r in rows), f'Risultati non riferiti esclusivamente a {d}'"
             python -m gioover25.append_results data/input_risultati/risultati.csv
           else
             echo "Nessun risultato importabile per $TARGET_DATE: Append Results non necessario."

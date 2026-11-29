@@ -2,7 +2,7 @@ const DATA_URL = './data/current.json';
 let deferredInstallPrompt;
 let waitingServiceWorker;
 let payload = { meta: {}, matches: [], engines: [] };
-const allowedViews = new Set(['predictions','results','engines','live']);
+const allowedViews = new Set(['predictions','results','engines','live','operations']);
 let activeView = allowedViews.has(location.hash.slice(1)) ? location.hash.slice(1) : 'predictions';
 
 const $ = (id) => document.getElementById(id);
@@ -27,6 +27,10 @@ async function openOperation(type) {
     $('operationDate').focus();
     return;
   }
+  const label = type === 'results' ? 'risultati e Append Results' : 'partite e Rank Matches';
+  if (!window.confirm(`Stai per generare ${label} per il ${selectedDate}. Si aprirà GitHub in una nuova scheda per la conferma finale.`)) return;
+  const workflowWindow = window.open(WORKFLOWS[type], '_blank');
+  if (workflowWindow) workflowWindow.opener = null;
   let copied = false;
   try {
     await navigator.clipboard.writeText(selectedDate);
@@ -34,11 +38,10 @@ async function openOperation(type) {
   } catch (_) {
     // Il browser può bloccare gli appunti: la data resta visibile nel messaggio.
   }
-  const label = type === 'results' ? 'risultati' : 'ranking';
   $('operationStatus').textContent = copied
     ? `Data ${selectedDate} copiata. Su GitHub incollala nel campo Data e premi Run workflow.`
-    : `Su GitHub inserisci ${selectedDate} nel campo Data e premi Run workflow per generare ${label}.`;
-  window.open(WORKFLOWS[type], '_blank', 'noopener,noreferrer');
+    : `Su GitHub inserisci ${selectedDate} nel campo Data e premi Run workflow.`;
+  if (!workflowWindow) $('operationStatus').textContent += ' Il browser ha bloccato la nuova scheda: abilita i popup e riprova.';
 }
 
 async function loadData() {
@@ -104,10 +107,11 @@ function liveSummary(rows, onlyHigh = false) {
 function render() {
   const rows = filteredMatches();
   const resultRows = rows.filter(x => ['OK','KO'].includes(x.result));
-  $('pageTitle').textContent = activeView === 'results' ? 'Risultati' : activeView === 'engines' ? 'Rendimento engine · 30 giorni' : activeView === 'live' ? 'Monitor LIVE' : 'Partite di oggi';
-  $('kpiSection').hidden = activeView === 'engines';
-  $('filterSection').hidden = activeView === 'engines';
+  $('pageTitle').textContent = activeView === 'results' ? 'Risultati' : activeView === 'engines' ? 'Rendimento engine · 30 giorni' : activeView === 'live' ? 'Monitor LIVE' : activeView === 'operations' ? 'Operazioni manuali' : 'Partite di oggi';
+  $('kpiSection').hidden = activeView === 'engines' || activeView === 'operations';
+  $('filterSection').hidden = activeView === 'engines' || activeView === 'operations';
   $('liveSummary').hidden = activeView !== 'live';
+  $('operationsSection').hidden = activeView !== 'operations';
   $('lastUpdate').textContent = activeView === 'live'
     ? (payload.meta.live_updated_at ? `Snapshot LIVE: ${payload.meta.live_updated_at} · aggiornamento automatico ogni 15 minuti` : 'Snapshot LIVE non ancora disponibile')
     : (payload.meta.updated_at ? `Ultimo aggiornamento: ${payload.meta.updated_at}` : 'In attesa della prima generazione automatica');
@@ -115,6 +119,10 @@ function render() {
   $('highKpi').textContent = rows.filter(x => x.band === 'ALTA').length;
   $('okKpi').textContent = resultRows.filter(x => x.result === 'OK').length;
   $('koKpi').textContent = resultRows.filter(x => x.result === 'KO').length;
+  if (activeView === 'operations') {
+    $('content').innerHTML = '';
+    return;
+  }
   if (activeView === 'engines') return renderEngines();
   if (activeView === 'live') return renderLive(rows);
   const visible = activeView === 'results' ? resultRows : rows;

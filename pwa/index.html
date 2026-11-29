@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/gioover-ov25-192.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/gioover-ov25-apple-180.png">
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
   <title>GioOver 2.5</title>
 </head>
 <body>
@@ -40,7 +40,21 @@
       <article><span>KO</span><strong id="koKpi" class="ko">—</strong></article>
     </section>
 
-    <section class="operations panel" aria-labelledby="operationsTitle">
+    <section id="filterSection" class="panel filters" aria-label="Filtri">
+      <label>Giornata<select id="dateFilter"></select></label>
+      <label>Engine<select id="engineFilter"><option value="">Tutti</option></select></label>
+      <label>Fascia<select id="bandFilter"><option value="">Tutte</option><option>ALTA</option><option>MEDIA</option><option>BASSA</option></select></label>
+    </section>
+
+    <nav class="tabs" aria-label="Sezioni">
+      <button class="active" data-view="predictions">Pronostici</button>
+      <button data-view="results">Risultati</button>
+      <button data-view="engines">Engine</button>
+      <button data-view="live">Monitor LIVE</button>
+      <button data-view="operations">Operazioni</button>
+    </nav>
+
+    <section id="operationsSection" class="operations panel" aria-labelledby="operationsTitle" hidden>
       <div class="operations-heading">
         <div>
           <p class="eyebrow">OPERAZIONI MANUALI</p>
@@ -58,21 +72,8 @@
           <button id="generateRanking" class="operation-button secondary" type="button">Genera ranking</button>
         </article>
       </div>
-      <p id="operationStatus" class="operation-status" aria-live="polite">L'esecuzione viene confermata nella pagina GitHub che si apre.</p>
+      <p id="operationStatus" class="operation-status" aria-live="polite">Dopo il pulsante si apre GitHub in una nuova scheda: incolla la data e premi <strong>Run workflow</strong>. Questa pagina resta aperta.</p>
     </section>
-
-    <section id="filterSection" class="panel filters" aria-label="Filtri">
-      <label>Giornata<select id="dateFilter"></select></label>
-      <label>Engine<select id="engineFilter"><option value="">Tutti</option></select></label>
-      <label>Fascia<select id="bandFilter"><option value="">Tutte</option><option>ALTA</option><option>MEDIA</option><option>BASSA</option></select></label>
-    </section>
-
-    <nav class="tabs" aria-label="Sezioni">
-      <button class="active" data-view="predictions">Pronostici</button>
-      <button data-view="results">Risultati</button>
-      <button data-view="engines">Engine</button>
-      <button data-view="live">Monitor LIVE</button>
-    </nav>
 
     <section id="statusMessage" class="notice" hidden></section>
     <section id="liveSummary" class="live-summary" hidden>
@@ -83,6 +84,6 @@
   </main>
 
   <footer>GioOver 2.5 · dati aggiornati automaticamente</footer>
-  <script src="app.js?v=12" defer></script>
+  <script src="app.js?v=13" defer></script>
 </body>
 </html>
