@@ -32,3 +32,5 @@ data/debug/flashscore_tournament_from_*/
 # Legacy LIVE paths (do not accidentally recommit old local files).
 /data/debug/live_unmatched_*.csv
 /data/operational/kickoff_times.csv
+analysis/data_quality_report/anomalies.csv
+analysis/data_quality_report/report_ai.md
