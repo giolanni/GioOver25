@@ -217,7 +217,7 @@ def _results_table(rows,market,styles,gs1=False,ticket_keys=None):
     return table
 
 def _results_summary(rows, market, styles, gs1=False):
-    """Report exact ALTA and immature ALTA separately; never merge them."""
+    """GS1: all proposals and each populated band; other engines: ALTA separately."""
     def summary(label, group):
         outcomes = [str(r.get("Outcome" if gs1 else market, "") or "").strip().upper()
                     for r in group]
@@ -226,16 +226,31 @@ def _results_summary(rows, market, styles, gs1=False):
         text = f"Totale {label} {len(group)}  |  OK {ok}  |  KO {ko}"
         if pending:
             text += f"  |  In attesa {pending}"
+        if gs1:
+            pct = f"{100 * ok / (ok + ko):.2f}%".replace(".", ",") if ok + ko else "N/D"
+            text += f"  |  % OK {pct}"
         return text
 
     def band(row):
         return str(row.get("Band", "") or "").strip().upper()
 
-    high = [r for r in rows if band(r) == "ALTA"]
-    immature = [r for r in rows if band(r).startswith("IMM-ALTA-")]
-    labels = [summary("ALTA", high)]
-    if immature:
-        labels.append(summary("IMM-ALTA", immature))
+    if gs1:
+        groups = {}
+        for row in rows:
+            name = band(row)
+            if name.startswith(("PROX-", "NEAR")):
+                name = "OSSERVAZIONE"
+            groups.setdefault(name or "NON CLASSIFICATA", []).append(row)
+        labels = [summary("COMPLESSIVO", rows)]
+        priority = {"ALTA": 0, "MEDIA": 1, "OSSERVAZIONE": 2}
+        for name in sorted(groups, key=lambda n: (priority.get(n, 9), n)):
+            labels.append(summary(name, groups[name]))
+    else:
+        high = [r for r in rows if band(r) == "ALTA"]
+        immature = [r for r in rows if band(r).startswith("IMM-ALTA-")]
+        labels = [summary("ALTA", high)]
+        if immature:
+            labels.append(summary("IMM-ALTA", immature))
     return [dr._p(label, styles["meta_stats"]) for label in labels]
 
 
