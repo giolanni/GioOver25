@@ -1,17 +1,18 @@
 ﻿Round;Position;Team;Played;Wins;Draws;Losses;GF;GA;GD;Points;PPG
-4;1;Wilberforce Strikers;7;4;2;1;10;4;6;14;2.0
-4;2;Bo Rangers;7;4;2;1;9;5;4;14;2.0
-4;3;Waterloo;7;4;2;1;9;5;4;14;2.0
-4;4;Kallon;6;3;3;0;6;3;3;12;2.0
-4;5;Bhantal;7;3;2;2;7;4;3;11;1.571
-4;6;Bai Bureh Warriors;7;2;5;0;4;2;2;11;1.571
-4;7;Kamboi Eagles;7;2;3;2;5;3;2;9;1.286
-4;8;Star Sport Academy;5;2;3;0;3;1;2;9;1.8
-4;9;Old Edwardians;7;2;3;2;6;5;1;9;1.286
-4;10;Western;7;2;3;2;6;5;1;9;1.286
-4;11;East End Lions;6;1;4;1;7;7;0;7;1.167
-4;12;Ports Authority;7;1;4;2;3;4;-1;7;1.0
-4;13;Wusum Stars;7;1;2;4;3;8;-5;5;0.714
-4;14;Mighty Blackpool;7;1;1;5;5;12;-7;4;0.571
-4;15;Bullom Stars;7;1;1;5;2;10;-8;4;0.571
-4;16;Diamond Stars;7;0;2;5;0;7;-7;2;0.286
+5;1;Wilberforce Strikers;8;5;2;1;12;5;7;17;2.125
+5;2;Waterloo;8;5;2;1;10;5;5;17;2.125
+5;3;Bo Rangers;8;4;3;1;9;5;4;15;1.875
+5;4;Bai Bureh Warriors;8;3;5;0;7;2;5;14;1.75
+5;5;Bhantal;8;4;2;2;8;4;4;14;1.75
+5;6;Star Sport Academy;6;3;3;0;5;2;3;12;2.0
+5;7;Kallon;7;3;3;1;6;4;2;12;1.714
+5;8;Western;7;2;3;2;6;5;1;9;1.286
+5;9;Old Edwardians;8;2;3;3;6;7;-1;9;1.125
+5;10;Kamboi Eagles;8;2;3;3;5;6;-1;9;1.125
+5;11;East End Lions;7;1;5;1;7;7;0;8;1.143
+5;12;Ports Authority;8;1;4;3;3;5;-2;7;0.875
+5;13;Bullom Stars;8;2;1;5;4;10;-6;7;0.875
+5;14;Wusum Stars;8;1;2;5;4;10;-6;5;0.625
+5;15;Mighty Blackpool;8;1;1;6;6;14;-8;4;0.5
+5;16;Western United;1;1;0;0;2;0;2;3;3.0
+5;17;Diamond Stars;8;0;2;6;0;9;-9;2;0.25

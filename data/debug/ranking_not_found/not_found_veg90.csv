@@ -1,104 +1,532 @@
 ﻿LeagueId;MatchDate;Home;Away;HG;AG;Reason
-Angola_GirabolaLeague;2026-11-25;Primeiro de Agosto;Kabuscorp;1;2;Nessuna prediction con stessi nomi canonici
-Angola_GirabolaLeague;2026-11-25;Petro;Cabinda;3;1;Nessuna prediction con stessi nomi canonici
-SaudiArabia_Division1;2026-11-25;Al Anwar;Al Jandal;2;1;Nessuna prediction con stessi nomi canonici
-SaudiArabia_Division1;2026-11-25;Al Bukiryah;Al Wehda;2;4;Nessuna prediction con stessi nomi canonici
-SaudiArabia_Division1;2026-11-25;Al Ula;Al Adalah;3;0;Nessuna prediction con stessi nomi canonici
-Armenia_FirstLeague;2026-11-25;Ararat-Armenia 2;Noah 2;1;1;Nessuna prediction con stessi nomi canonici
-Botswana_PremierLeague;2026-11-25;Enesia;Police XI;1;1;Nessuna prediction con stessi nomi canonici
-Botswana_PremierLeague;2026-11-25;Sua Flamingoes;Jwaneng Galaxy;1;2;Nessuna prediction con stessi nomi canonici
-Botswana_PremierLeague;2026-11-25;Matebele;Gaborone Utd;2;1;Nessuna prediction con stessi nomi canonici
-Botswana_PremierLeague;2026-11-25;Tonota;Nico United;1;0;Nessuna prediction con stessi nomi canonici
-Bulgaria_VtoraLiga;2026-11-25;Ludogorets 2;Etar;1;1;Nessuna prediction con stessi nomi canonici
-Bulgaria_ThirdLeagueSouthWest;2026-11-25;CSKA Sofia III;Septemvri Sofia 2;1;2;Nessuna prediction con stessi nomi canonici
-Camerun_EliteOne;2026-11-25;Victoria United;Aigle Royal;3;1;Nessuna prediction con stessi nomi canonici
-CongoDr_Ligue1;2026-11-25;New Jack;Etoile du Congo;1;1;Nessuna prediction con stessi nomi canonici
-CongoDr_Ligue1;2026-11-25;AS Vita Club;Dauphins Noirs;1;0;Nessuna prediction con stessi nomi canonici
-Etiopia_PremierLeague;2026-11-25;Bahir Dar Kenema;Welwalo Adigrat;1;1;Nessuna prediction con stessi nomi canonici
-Georgia_CrystalbetErovnuliLiga;2026-11-25;Samgurali;Torpedo Kutaisi;0;1;Nessuna prediction con stessi nomi canonici
-Georgia_CrystalbetErovnuliLiga;2026-11-25;Rustavi;Meshakhte Tkibuli;2;1;Nessuna prediction con stessi nomi canonici
-Japan_J1League;2026-11-25;Avispa Fukuoka;Yokohama M.;1;2;Nessuna prediction con stessi nomi canonici
-Japan_J1League;2026-11-25;Chiba;Nagoya;1;2;Nessuna prediction con stessi nomi canonici
-Japan_J1League;2026-11-25;Mito;Verdy;1;0;Nessuna prediction con stessi nomi canonici
-Japan_J1League;2026-11-25;Okayama;Shimizu;2;0;Nessuna prediction con stessi nomi canonici
-Japan_J1League;2026-11-25;Tokyo;Hiroshima;2;2;Nessuna prediction con stessi nomi canonici
-Japan_J1League;2026-11-25;V-Varen Nagasaki;Kawasaki;1;2;Nessuna prediction con stessi nomi canonici
-Japan_J1League;2026-11-25;Urawa;C-Osaka;2;2;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Imabari;Tegevajaro Miyazaki;2;1;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Vanraure;Albirex Niigata;0;1;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Iwaki;Toyama;0;1;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Omiya Ardija;Tokushima;1;2;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Sagan Tosu;Oita;4;0;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Sapporo;Fujieda MYFC;2;1;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Shonan;Kofu;1;0;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Tochigi City;Blaublitz;0;0;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Yamagata;Iwata;1;0;Nessuna prediction con stessi nomi canonici
-Japan_J2League;2026-11-25;Yokohama FC;Vegalta Sendai;2;1;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Ryukyu;Kumamoto;1;1;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Kitakyushu;Kanazawa;1;1;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Reilac Shiga;Kochi United;0;1;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Sagamihara;Ehime;3;0;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Gifu;Kusatsu;0;1;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Kamatamare;Tottori;1;0;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Nagano;Kagoshima Utd;0;2;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Nara Club;Yamaga;2;1;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Osaka;Tochigi;1;0;Nessuna prediction con stessi nomi canonici
-Japan_J3League;2026-11-25;Renofa Yamaguchi;Fukushima Utd;1;2;Nessuna prediction con stessi nomi canonici
-England_Championship;2026-11-25;Bolton;West Brom;1;3;Nessuna prediction con stessi nomi canonici
-England_Championship;2026-11-25;Burnley;Birmingham;0;2;Nessuna prediction con stessi nomi canonici
-England_Championship;2026-11-25;Watford;Blackburn;0;1;Nessuna prediction con stessi nomi canonici
-England_Championship;2026-11-25;Stoke;Millwall;2;1;Nessuna prediction con stessi nomi canonici
-England_ProfessionalDevelopmentLeague;2026-11-25;Peterborough U21;Hull U21;3;0;Nessuna prediction con stessi nomi canonici
-Italy_SerieB;2026-11-25;Cremonese;Avellino;0;1;Nessuna prediction con stessi nomi canonici
-Italy_SerieB;2026-11-25;Mantova;Arezzo;3;0;Nessuna prediction con stessi nomi canonici
-Italy_SerieB;2026-11-25;Padova;Sampdoria;1;2;Nessuna prediction con stessi nomi canonici
-Italy_SerieB;2026-11-25;Pisa;Modena;1;1;Nessuna prediction con stessi nomi canonici
-Italy_SerieC_GironeB;2026-11-25;Atalanta U23;Pineto;1;1;Nessuna prediction con stessi nomi canonici
-Italy_SerieC_GironeC;2026-11-25;Audace Cerignola;Inter U23;3;0;Nessuna prediction con stessi nomi canonici
-Kenya_PremierLeague;2026-11-25;Kakamega Homeboyz;Shabana;3;2;Nessuna prediction con stessi nomi canonici
-Kenya_PremierLeague;2026-11-25;3K FC;Nairobi United;0;2;Nessuna prediction con stessi nomi canonici
-Kenya_PremierLeague;2026-11-25;APS Bomet;Migori;0;0;Nessuna prediction con stessi nomi canonici
-Kenya_PremierLeague;2026-11-25;Tusker;Posta Rangers;2;1;Nessuna prediction con stessi nomi canonici
-Kenya_PremierLeague;2026-11-25;Ulinzi Stars;Leopards;0;0;Nessuna prediction con stessi nomi canonici
-Kosovo_LigaePare;2026-11-25;2 Korriku;KF Lepenci Kacanik;2;2;Nessuna prediction con stessi nomi canonici
-Kosovo_LigaePare;2026-11-25;Istogu;Suhareka;4;2;Nessuna prediction con stessi nomi canonici
-Libano_PremierLeague;2026-11-25;Al Sahel;Al Ansar;0;1;Nessuna prediction con stessi nomi canonici
-Libano_PremierLeague;2026-11-25;Safa;Nejmeh SC;0;1;Nessuna prediction con stessi nomi canonici
-Liberia_LFAFirstDivision;2026-11-25;Shaita;Freeport;0;2;Nessuna prediction con stessi nomi canonici
-Liberia_LFAFirstDivision;2026-11-25;Borough;BEA Mountain;0;3;Nessuna prediction con stessi nomi canonici
-Liberia_LFAFirstDivision;2026-11-25;NPA Anchors;Black Man Warrior;1;0;Nessuna prediction con stessi nomi canonici
-Liberia_LFAFirstDivision;2026-11-25;Paynesville;LISCR FC;2;3;Nessuna prediction con stessi nomi canonici
-Liberia_LFAFirstDivision;2026-11-25;Wologizi;Watanga;3;0;Nessuna prediction con stessi nomi canonici
-Mexico_LigaPremierSerieA;2026-11-25;Ciervos;Vaqueros Reynosa;0;5;Nessuna prediction con stessi nomi canonici
-Mexico_LigaPremierSerieA;2026-11-25;Guerreros de Autlan;Heroes de Zaci;7;0;Nessuna prediction con stessi nomi canonici
-Montenegro_PrvaCrnogorskaLiga;2026-11-25;Bokelj;Petrovac;0;0;Nessuna prediction con stessi nomi canonici
-Montenegro_DrugaLiga;2026-11-25;Iskra;Kom Podgorica;0;1;Nessuna prediction con stessi nomi canonici
-Mozambico_Mocambola;2026-11-25;Maxaquene;AD Pemba;1;1;Nessuna prediction con stessi nomi canonici
-Myanmar_MLeague;2026-11-25;Shan Utd;Thitsar Arman;4;3;Nessuna prediction con stessi nomi canonici
-Myanmar_MLeague;2026-11-25;Yangon Utd;Myawady;3;0;Nessuna prediction con stessi nomi canonici
-Poland_Division2;2026-11-25;R. Rzeszow;Swit Szczecin;1;1;Nessuna prediction con stessi nomi canonici
-Poland_IIILiga_Group1;2026-11-25;Jagiellonia 2;Widzew Lodz 2;4;0;Nessuna prediction con stessi nomi canonici
-Poland_IIILiga_Group2;2026-11-25;Lech 2;Koszalin;2;0;Nessuna prediction con stessi nomi canonici
-Qatar_QSL2;2026-11-25;Al Kharitiyath;Al Gharafa 2;0;0;Nessuna prediction con stessi nomi canonici
-Qatar_QSL2;2026-11-25;Al Bidda;Al Markhiya;3;2;Nessuna prediction con stessi nomi canonici
-Qatar_QSL2;2026-11-25;Al Khor;Shamal 2;3;0;Nessuna prediction con stessi nomi canonici
-Ruanda_PremierLeague;2026-11-25;Al-Merreikh;Kigali FC;2;0;Nessuna prediction con stessi nomi canonici
-Ruanda_PremierLeague;2026-11-25;APR;Musanze;3;0;Nessuna prediction con stessi nomi canonici
-Russia_FNL;2026-11-25;Neftekhimik;R. Volgograd;2;1;Nessuna prediction con stessi nomi canonici
-Russia_FNL;2026-11-25;Kamaz;Yenisey;2;2;Nessuna prediction con stessi nomi canonici
-Serbia_SuperLiga;2026-11-25;Radnicki Nis;Zeleznicar Pancevo;0;2;Nessuna prediction con stessi nomi canonici
-Taiwan_PremierLeague;2026-11-25;Taiwan Steel;Taichung Rock;4;0;Nessuna prediction con stessi nomi canonici
-Turkmenistan_YokaryLiga;2026-11-25;Kopetdag Asgabat;Ahal;0;0;Nessuna prediction con stessi nomi canonici
-Ukraine_PremierLeague;2026-11-25;Kryvbas;FC Kharkiv;0;2;Nessuna prediction con stessi nomi canonici
-Uganda_PremierLeague;2026-11-25;Maroons;Villa;0;3;Nessuna prediction con stessi nomi canonici
-Uganda_PremierLeague;2026-11-25;NEC FC;Kataka;2;1;Nessuna prediction con stessi nomi canonici
-Uganda_PremierLeague;2026-11-25;Ntugasaze;Police;3;2;Nessuna prediction con stessi nomi canonici
-Uruguay_SegundaDivision;2026-11-25;Colon;Atenas;2;0;Nessuna prediction con stessi nomi canonici
-USA_MLS;2026-11-25;San Jose Earthquakes;Houston Dynamo;2;1;Nessuna prediction con stessi nomi canonici
-Zambia_SuperLeague;2026-11-25;Kabwe;Nkwazi;1;1;Nessuna prediction con stessi nomi canonici
-Zambia_SuperLeague;2026-11-25;NAPSA Stars;Konkola;1;1;Nessuna prediction con stessi nomi canonici
-Zambia_SuperLeague;2026-11-25;Nchanga Rangers;Kansanshi;0;0;Nessuna prediction con stessi nomi canonici
-Zambia_SuperLeague;2026-11-25;Roan United;Mufulira;1;1;Nessuna prediction con stessi nomi canonici
-Zambia_SuperLeague;2026-11-25;Trident;MUZA;0;0;Nessuna prediction con stessi nomi canonici
-Zambia_SuperLeague;2026-11-25;Zanaco;Nkana;0;1;Nessuna prediction con stessi nomi canonici
-Zimbabwe_PremierSoccerLeague;2026-11-25;Herentals;ZPC Kariba;0;2;Nessuna prediction con stessi nomi canonici
+Albania_AbissnetSuperiore;2026-11-29;Egnatia;AF Elbasani;2;1;Nessuna prediction con stessi nomi canonici
+Andorra_PrimeraDivisio;2026-11-29;Sporting Escaldes;Carroi;2;1;Nessuna prediction con stessi nomi canonici
+Andorra_PrimeraDivisio;2026-11-29;Penya;Atletic Escaldes;1;0;Nessuna prediction con stessi nomi canonici
+Andorra_PrimeraDivisio;2026-11-29;Ordino;FC Santa Coloma;1;3;Nessuna prediction con stessi nomi canonici
+Andorra_PrimeraDivisio;2026-11-29;Inter Escaldes;Casa de Portugal;1;1;Nessuna prediction con stessi nomi canonici
+Angola_GirabolaLeague;2026-11-29;FC Luanda;CD Lunda Sul;0;1;Nessuna prediction con stessi nomi canonici
+Angola_GirabolaLeague;2026-11-29;Primeiro de Maio;Interclube;1;1;Nessuna prediction con stessi nomi canonici
+AntiguaBarbuda_ABFAPremierLeague;2026-11-29;Old Road;Grenades;2;2;Nessuna prediction con stessi nomi canonici
+SaudiArabia_Division1;2026-11-29;Damac;Al Jeel;2;2;Nessuna prediction con stessi nomi canonici
+SaudiArabia_Division1;2026-11-29;Al Saqer;Al Orubah;0;1;Nessuna prediction con stessi nomi canonici
+Argentina_PrimeraNacional;2026-11-29;Deportivo Madryn;Gimnasia Jujuy;2;1;Nessuna prediction con stessi nomi canonici
+Argentina_PrimeraB;2026-11-29;Deportivo Armenio;Arsenal Sarandi;0;0;Nessuna prediction con stessi nomi canonici
+Argentina_PrimeraB;2026-11-29;Deportivo Camioneros;Talleres (R.E);1;0;Nessuna prediction con stessi nomi canonici
+Armenia_PremierLeague;2026-11-29;Pyunik;Ararat;1;0;Nessuna prediction con stessi nomi canonici
+Aruba_DivisiondiHonor;2026-11-29;Britannia;Estrella;2;0;Nessuna prediction con stessi nomi canonici
+Austria_Bundesliga;2026-11-29;Ried;Hartberg;0;0;Nessuna prediction con stessi nomi canonici
+Austria_Bundesliga;2026-11-29;Sturm Graz;Tirol;1;2;Nessuna prediction con stessi nomi canonici
+Austria_Bundesliga;2026-11-29;Salzburg;LASK;1;1;Nessuna prediction con stessi nomi canonici
+Austria_2Liga;2026-11-29;Hertha Wels;Floridsdorfer AC;0;2;Nessuna prediction con stessi nomi canonici
+Austria_Wien;2026-11-29;Dinamo Helfort;Slovan HAC;1;0;Nessuna prediction con stessi nomi canonici
+Austria_Wien;2026-11-29;Sportunion Mauer;Post Wien;3;1;Nessuna prediction con stessi nomi canonici
+Azerbaijan_PremierLeague;2026-11-29;Shamakhi;Gabala;2;0;Nessuna prediction con stessi nomi canonici
+Azerbaijan_PremierLeague;2026-11-29;Qarabag;Sumqayit;4;2;Nessuna prediction con stessi nomi canonici
+Bahrain_PremierLeague;2026-11-29;Al Hidd;Al Khalidiyah;1;6;Nessuna prediction con stessi nomi canonici
+Bahrain_PremierLeague;2026-11-29;Al Najma;Al Muharraq;1;3;Nessuna prediction con stessi nomi canonici
+Belgium_JupilerProLeague;2026-11-29;St. Truiden;Genk;3;3;Nessuna prediction con stessi nomi canonici
+Belgium_JupilerProLeague;2026-11-29;Anversa;Anderlecht;0;1;Nessuna prediction con stessi nomi canonici
+Belgium_JupilerProLeague;2026-11-29;St. Liege;Club Brugge;3;1;Nessuna prediction con stessi nomi canonici
+Belgium_JupilerProLeague;2026-11-29;Royale Union SG;Gent;3;1;Nessuna prediction con stessi nomi canonici
+Belgium_ChallengerProLeague;2026-11-29;Virton;Dender;0;2;Nessuna prediction con stessi nomi canonici
+Belgium_ChallengerProLeague;2026-11-29;Hasselt;RFC Liege;5;1;Nessuna prediction con stessi nomi canonici
+Belgium_NationalDivision1ACFF;2026-11-29;Charleroi B;Tubize-Braine;1;3;Nessuna prediction con stessi nomi canonici
+Belgium_NationalDivision1VV;2026-11-29;Cercle Brugge 2;Belisia Bilzen;2;1;Nessuna prediction con stessi nomi canonici
+Belgium_NationalDivision1VV;2026-11-29;Knokke;Hoogstraten;1;2;Nessuna prediction con stessi nomi canonici
+Belgium_NationalDivision1VV;2026-11-29;KRC Harelbeke;Houtvenne;0;1;Nessuna prediction con stessi nomi canonici
+Belgium_NationalDivision1VV;2026-11-29;Leuven B;Mandel United;3;2;Nessuna prediction con stessi nomi canonici
+Belgium_NationalDivision1VV;2026-11-29;Zelzate;Dessel;2;2;Nessuna prediction con stessi nomi canonici
+Benin_Ligue1;2026-11-29;AS Cotonou;Cavaliers;1;0;Nessuna prediction con stessi nomi canonici
+Benin_Ligue1;2026-11-29;Ayema;Coton FC;2;1;Nessuna prediction con stessi nomi canonici
+Benin_Ligue1;2026-11-29;Bani Ganse;Pantheres;1;0;Nessuna prediction con stessi nomi canonici
+Benin_Ligue1;2026-11-29;FC Loto;Krake;2;0;Nessuna prediction con stessi nomi canonici
+Belarus_VysshayaLiga;2026-11-29;Neman;Gomel;2;3;Nessuna prediction con stessi nomi canonici
+Belarus_VysshayaLiga;2026-11-29;Slavia Mozyr;Dynamo Brest;0;1;Nessuna prediction con stessi nomi canonici
+Belarus_VysshayaLiga;2026-11-29;Zhodino;Baranovici;1;2;Nessuna prediction con stessi nomi canonici
+Bolivia_DivisionProfesional;2026-11-29;Nacional Potosi;Oriente Petrolero;5;0;Nessuna prediction con stessi nomi canonici
+Bolivia_DivisionProfesional;2026-11-29;Aurora;The Strongest;2;1;Nessuna prediction con stessi nomi canonici
+Bolivia_DivisionProfesional;2026-11-29;Bolivar;Always Ready;2;2;Nessuna prediction con stessi nomi canonici
+Bosnia_WWINLigaBiH;2026-11-29;Borac Banja Luka;Sarajevo;3;2;Nessuna prediction con stessi nomi canonici
+Botswana_PremierLeague;2026-11-29;Gaborone Utd;Centre Chiefs;0;1;Nessuna prediction con stessi nomi canonici
+Botswana_PremierLeague;2026-11-29;Jwaneng Galaxy;BDF XI;4;0;Nessuna prediction con stessi nomi canonici
+Botswana_PremierLeague;2026-11-29;Orapa United;Prisons XI Gaborone;3;0;Nessuna prediction con stessi nomi canonici
+Bulgaria_ParvaLiga;2026-11-29;Arda;CSKA 1948 Sofia;2;1;Nessuna prediction con stessi nomi canonici
+BurkinaFaso_PremierLeague;2026-11-29;Kadiogo;Salitas;1;0;Nessuna prediction con stessi nomi canonici
+BurkinaFaso_PremierLeague;2026-11-29;Sonabel Ouagadougou;RDF;1;0;Nessuna prediction con stessi nomi canonici
+Burundi_PrimusLeague;2026-11-29;Bumamuru;Muzinga;2;2;Nessuna prediction con stessi nomi canonici
+Burundi_PrimusLeague;2026-11-29;Kayanza;Musongati;0;2;Nessuna prediction con stessi nomi canonici
+Burundi_PrimusLeague;2026-11-29;Ngozi City;Olympic S.;0;1;Nessuna prediction con stessi nomi canonici
+Burundi_PrimusLeague;2026-11-29;Royal Vision;Le Messager Ngozi;5;2;Nessuna prediction con stessi nomi canonici
+Cambogia_CPL;2026-11-29;Angkor Tiger;NagaWorld;2;1;Nessuna prediction con stessi nomi canonici
+Cambogia_CPL;2026-11-29;Life FC;Visakha;1;1;Nessuna prediction con stessi nomi canonici
+Cipro_CyprusLeague;2026-11-29;Pafos;Aris;0;1;Nessuna prediction con stessi nomi canonici
+Cipro_Division2;2026-11-29;Doxa;Digenis Akritas;1;0;Nessuna prediction con stessi nomi canonici
+CongoDr_Ligue1;2026-11-29;Novakin;New Jack;2;0;Nessuna prediction con stessi nomi canonici
+CongoDr_Ligue1;2026-11-29;FC Renaissance;MK Etancheite;4;0;Nessuna prediction con stessi nomi canonici
+CostaDAvorio_Ligue1;2026-11-29;Agboville;Zoman;1;1;Nessuna prediction con stessi nomi canonici
+CostaDAvorio_Ligue1;2026-11-29;Bouake;Mouna;2;0;Nessuna prediction con stessi nomi canonici
+CostaDAvorio_Ligue1;2026-11-29;San Pedro;Academie de FAD;0;1;Nessuna prediction con stessi nomi canonici
+CostaDAvorio_Ligue1;2026-11-29;Stella Adjame;Korhogo;2;1;Nessuna prediction con stessi nomi canonici
+CostaDAvorio_Ligue1;2026-11-29;Tchologo;SOL;1;1;Nessuna prediction con stessi nomi canonici
+Croatia_HNL;2026-11-29;Gorica;Din. Zagabria;0;3;Nessuna prediction con stessi nomi canonici
+Croatia_HNL;2026-11-29;Hajduk Split;Rudes;4;1;Nessuna prediction con stessi nomi canonici
+Croatia_PrvaNL;2026-11-29;Cibalia;Opatija;1;1;Nessuna prediction con stessi nomi canonici
+Croatia_PrvaNL;2026-11-29;Croatia Zmijavci;Jadran LP;2;1;Nessuna prediction con stessi nomi canonici
+Croatia_PrvaNL;2026-11-29;Karlovac;Kustosija;1;0;Nessuna prediction con stessi nomi canonici
+Denmark_Superliga;2026-11-29;Lyngby;Viborg;2;4;Nessuna prediction con stessi nomi canonici
+Denmark_Superliga;2026-11-29;Randers;Horsens;1;0;Nessuna prediction con stessi nomi canonici
+Denmark_Superliga;2026-11-29;FC Copenhagen;Midtjylland;0;0;Nessuna prediction con stessi nomi canonici
+Denmark_Superliga;2026-11-29;Silkeborg;Aarhus;0;3;Nessuna prediction con stessi nomi canonici
+Denmark_1stDivision;2026-11-29;Hobro;Fredericia;0;5;Nessuna prediction con stessi nomi canonici
+EmiratiArabi_Division1;2026-11-29;Al Urooba;Al Bataeh;2;1;Nessuna prediction con stessi nomi canonici
+EmiratiArabi_Division1;2026-11-29;Dibba Al Fujairah;Forte Virtus;0;1;Nessuna prediction con stessi nomi canonici
+Eswatini_SwaziMTNPremierLeague;2026-11-29;Green Mamba;Moneni Pirates;1;0;Nessuna prediction con stessi nomi canonici
+Eswatini_SwaziMTNPremierLeague;2026-11-29;Red Rhinos;Ezulwini;0;1;Nessuna prediction con stessi nomi canonici
+Eswatini_SwaziMTNPremierLeague;2026-11-29;Ubombo Sugar;Mbabane Highlanders;0;2;Nessuna prediction con stessi nomi canonici
+Etiopia_PremierLeague;2026-11-29;Adama City;Hawassa;2;0;Nessuna prediction con stessi nomi canonici
+Etiopia_PremierLeague;2026-11-29;St. George;Welayta Dicha;0;0;Nessuna prediction con stessi nomi canonici
+Etiopia_PremierLeague;2026-11-29;Bahir Dar Kenema;Mechal;0;0;Nessuna prediction con stessi nomi canonici
+Etiopia_PremierLeague;2026-11-29;Negele Arsi Ketema;Sidama Bunna;0;2;Nessuna prediction con stessi nomi canonici
+Filippine_PFL;2026-11-29;Tuloy;Azkals;3;5;Nessuna prediction con stessi nomi canonici
+France_Ligue1;2026-11-29;Auxerre;Marsiglia;0;2;Nessuna prediction con stessi nomi canonici
+France_Ligue1;2026-11-29;Tolosa;Rennes;3;2;Nessuna prediction con stessi nomi canonici
+France_Ligue1;2026-11-29;Lione;Monaco;1;3;Nessuna prediction con stessi nomi canonici
+Georgia_CrystalbetErovnuliLiga;2026-11-29;Meshakhte Tkibuli;Din. Tbilisi;3;0;Nessuna prediction con stessi nomi canonici
+Germany_Bundesliga;2026-11-29;Friburgo;RB Lipsia;2;2;Nessuna prediction con stessi nomi canonici
+Germany_Bundesliga;2026-11-29;Hoffenheim;Augusta;0;4;Nessuna prediction con stessi nomi canonici
+Germany_Bundesliga;2026-11-29;Dortmund;Leverkusen;1;2;Nessuna prediction con stessi nomi canonici
+Germany_2Bundesliga;2026-11-29;Braunschweig;Wolfsburg;1;1;Nessuna prediction con stessi nomi canonici
+Germany_2Bundesliga;2026-11-29;Furth;Bielefeld;0;0;Nessuna prediction con stessi nomi canonici
+Germany_2Bundesliga;2026-11-29;Magdeburg;Cottbus;2;1;Nessuna prediction con stessi nomi canonici
+Germany_3Liga;2026-11-29;Viktoria Koln;Fortuna Colonia;4;1;Nessuna prediction con stessi nomi canonici
+Germany_3Liga;2026-11-29;Wehen;Meppen;1;1;Nessuna prediction con stessi nomi canonici
+Germany_3Liga;2026-11-29;Ingolstadt;Regensburg;1;1;Nessuna prediction con stessi nomi canonici
+Germany_Regionalliga_West;2026-11-29;Paderborn 2;Schalke 2;5;1;Nessuna prediction con stessi nomi canonici
+Germany_Regionalliga_Sudwest;2026-11-29;Mainz 2;Homburg;0;4;Nessuna prediction con stessi nomi canonici
+Germany_Regionalliga_Sudwest;2026-11-29;Ulm;Kickers Stoccarda;1;2;Nessuna prediction con stessi nomi canonici
+Germany_Regionalliga_Sudwest;2026-11-29;VfR Mannheim;FSV Francoforte;1;0;Nessuna prediction con stessi nomi canonici
+Germany_Regionalliga_Bayern;2026-11-29;Bayern 2;Burghausen;2;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_NOFV_Nord;2026-11-29;Hertha Zehlendorf;Stendal;7;0;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_NOFV_Nord;2026-11-29;Klosterfelde;Makkabi Berlin;3;1;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_NOFV_Nord;2026-11-29;Neustrelitz;TB Berlin;0;1;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_NOFV_Nord;2026-11-29;Sparta Lichtenberg;Lichtenberg;4;4;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_NOFV_Sud;2026-11-29;Glauchau;Krieschow;3;1;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Hamburg;2026-11-29;Paloma;HT 16;1;3;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Hamburg;2026-11-29;Niendorfer TSV;HEBC Hamburg;2;5;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Hamburg;2026-11-29;Tesla Hamburg;Vorwarts-Wacker;0;5;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Niedersachsen;2026-11-29;Egestorf-Langreder;BSV Rehden;0;1;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Niedersachsen;2026-11-29;Hemmingen;Verden;0;4;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Westfalen;2026-11-29;Gievenbeck;Schermbeck 2020;5;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Westfalen;2026-11-29;Munster 2;SpVgg Herne Horsthausen;0;3;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Westfalen;2026-11-29;Verl 2;Hiltrup;3;3;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Hessen;2026-11-29;Kassel 2;Giessen;3;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Hessen;2026-11-29;Darmstadt U21;CSC 03 Kassel;1;1;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_BadenWurttemberg;2026-11-29;Karlsruher 2;Oberachern;0;0;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_BadenWurttemberg;2026-11-29;Neckarsulm;Singen;3;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_BadenWurttemberg;2026-11-29;1. FC Muhlhausen;Backnang;2;1;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Mittelrhein;2026-11-29;Merten;Fortuna Colonia 2;4;4;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Mittelrhein;2026-11-29;Siegburger;Konigsdorf;4;3;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Mittelrhein;2026-11-29;Neunkirchen-Seelscheid;Duren;1;6;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Mittelrhein;2026-11-29;Hurth;Bornheim;2;4;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Mittelrhein;2026-11-29;Chlodwig Zulpich;Porz;1;3;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Mittelrhein;2026-11-29;Frechen;Hennef;1;0;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Mittelrhein;2026-11-29;Lindenthal-Hohenlind;Wegberg-Beeck;0;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Niederrhein;2026-11-29;Dingden;Sonsbeck;1;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Niederrhein;2026-11-29;FC Monheim;SSVg Velbert;4;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Niederrhein;2026-11-29;Buderich;Meerbusch;3;2;Nessuna prediction con stessi nomi canonici
+Germany_Oberliga_Niederrhein;2026-11-29;SC St.Tonis;SW Essen;1;3;Nessuna prediction con stessi nomi canonici
+Giamaica_PremierLeague;2026-11-29;Cavalier;Tru-Juice;0;2;Nessuna prediction con stessi nomi canonici
+Giamaica_PremierLeague;2026-11-29;Dunbeholden;Racing United;2;2;Nessuna prediction con stessi nomi canonici
+Giamaica_PremierLeague;2026-11-29;Humble Lions;Montego Bay;1;5;Nessuna prediction con stessi nomi canonici
+Japan_J1League;2026-11-29;Mito;V-Varen Nagasaki;1;0;Nessuna prediction con stessi nomi canonici
+Japan_J1League;2026-11-29;Yokohama M.;Tokyo;1;1;Nessuna prediction con stessi nomi canonici
+Japan_J1League;2026-11-29;Kawasaki;G-Osaka;1;2;Nessuna prediction con stessi nomi canonici
+Japan_J1League;2026-11-29;Nagoya;Avispa Fukuoka;1;0;Nessuna prediction con stessi nomi canonici
+Japan_J1League;2026-11-29;Machida;Verdy;4;1;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Vanraure;Fujieda MYFC;1;0;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Albirex Niigata;Kofu;5;3;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Blaublitz;Yokohama FC;1;1;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Iwata;Tochigi City;1;0;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Oita;Tokushima;1;2;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Shonan;Toyama;0;1;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Tegevajaro Miyazaki;Sagan Tosu;1;2;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Vegalta Sendai;Yamagata;3;0;Nessuna prediction con stessi nomi canonici
+Japan_J2League;2026-11-29;Iwaki;Sapporo;3;1;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Kumamoto;Osaka;1;3;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Fukushima Utd;Tottori;0;0;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Kagoshima Utd;Kamatamare;4;2;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Kanazawa;Gifu;1;1;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Kusatsu;Yamaga;1;1;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Nagano;Kitakyushu;2;0;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Reilac Shiga;Ehime;3;1;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Tochigi;Sagamihara;0;2;Nessuna prediction con stessi nomi canonici
+Japan_J3League;2026-11-29;Ryukyu;Renofa Yamaguchi;1;2;Nessuna prediction con stessi nomi canonici
+Gibilterra_NationalLeague;2026-11-29;Europa Point;Lincoln;1;0;Nessuna prediction con stessi nomi canonici
+Gibilterra_NationalLeague;2026-11-29;Magpies;Europa FC;0;0;Nessuna prediction con stessi nomi canonici
+HongKong_PremierLeague;2026-11-29;Kowloon City;Eastern District;0;3;Nessuna prediction con stessi nomi canonici
+HongKong_PremierLeague;2026-11-29;Hong Kong FC;Hong Kong Rangers;1;1;Nessuna prediction con stessi nomi canonici
+India_ISL;2026-11-29;Goa;Kerala Blasters;2;3;Nessuna prediction con stessi nomi canonici
+India_ISL;2026-11-29;East Bengal;Mohun Bagan;0;1;Nessuna prediction con stessi nomi canonici
+Indonesia_SuperLeague;2026-11-29;Arema;Persebaya;1;0;Nessuna prediction con stessi nomi canonici
+Indonesia_SuperLeague;2026-11-29;Persita;Persib;2;1;Nessuna prediction con stessi nomi canonici
+Indonesia_SuperLeague;2026-11-29;Borneo;Persik Kediri;3;2;Nessuna prediction con stessi nomi canonici
+Indonesia_Championship_East;2026-11-29;Persipura;PSBS Biak Numfor;2;0;Nessuna prediction con stessi nomi canonici
+Indonesia_Championship_West;2026-11-29;PSIS Semarang;PSGC Ciamis;4;1;Nessuna prediction con stessi nomi canonici
+England_PremierLeague;2026-11-29;Everton;Liverpool;1;1;Nessuna prediction con stessi nomi canonici
+England_PremierLeague;2026-11-29;Brighton;Newcastle;0;1;Nessuna prediction con stessi nomi canonici
+England_PremierLeague;2026-11-29;Crystal Palace;Hull;2;3;Nessuna prediction con stessi nomi canonici
+England_PremierLeague;2026-11-29;Fulham;Bournemouth;1;2;Nessuna prediction con stessi nomi canonici
+England_PremierLeague;2026-11-29;Sunderland;Tottenham;0;2;Nessuna prediction con stessi nomi canonici
+England_PremierLeague;2026-11-29;Arsenal;Manchester City;2;2;Nessuna prediction con stessi nomi canonici
+England_Championship;2026-11-29;Swansea;Cardiff;3;0;Nessuna prediction con stessi nomi canonici
+Iraq_StarsLeague;2026-11-29;Al Golan;Erbil;1;1;Nessuna prediction con stessi nomi canonici
+Iraq_StarsLeague;2026-11-29;Al Karkh;Al Zawraa;0;1;Nessuna prediction con stessi nomi canonici
+Iraq_StarsLeague;2026-11-29;Duhok;Diala;4;1;Nessuna prediction con stessi nomi canonici
+Iraq_StarsLeague;2026-11-29;Naft Missan;Al Shorta;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieA;2026-11-29;Udinese;Fiorentina;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieA;2026-11-29;Sassuolo;Napoli;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieA;2026-11-29;Roma;Monza;4;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieA;2026-11-29;Como;Juventus;3;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieB;2026-11-29;Modena;Padova;3;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieB;2026-11-29;Südtirol;Mantova;0;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieB;2026-11-29;Sampdoria;Cremonese;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieB;2026-11-29;Arezzo;Pisa;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeA;2026-11-29;Arzignano;Trento;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeA;2026-11-29;Cittadella;Pro Vercelli;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeA;2026-11-29;Juventus U23;Dolomiti Bellunesi;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeA;2026-11-29;AlbinoLeffe;Treviso;3;3;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeA;2026-11-29;Renate;Folgore Caratese;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeB;2026-11-29;Spezia;Pineto;2;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeB;2026-11-29;Perugia;Livorno;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeB;2026-11-29;Ravenna;Torres;3;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeB;2026-11-29;Atalanta U23;Forlì;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeB;2026-11-29;Vis Pesaro;Sambenedettese;0;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeC;2026-11-29;Barletta;Inter U23;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeC;2026-11-29;Casarano;Catania;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeC;2026-11-29;Potenza;Audace Cerignola;3;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeC;2026-11-29;Bari;Savoia;3;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieC_GironeC;2026-11-29;Crotone;Picerno;2;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Bra;Valenzana;0;3;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Celle Varazze;Asti;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Chisola;Imperia;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Derthona FbC;Borgosesia;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Saluzzo;Millesimo;0;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;AS Biellese;Fezzanese;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Gozzano;Sestri Levante;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Ligorna;Alessandria;2;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeA;2026-11-29;Sanremese;Lascaris;4;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Chievo;Brusaporto;3;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Ciserano-Bergamo;Caldiero Terme;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Club Milano;Piacenza;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Leon;Fiorenzuola;2;3;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Milan U23;Real Calepina;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Pavonese;Villa Valle;2;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Rovato Vertovese;Nibbiano & Valtidone;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Tritium;Scanzorosciate;0;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeB;2026-11-29;Virtus Verona;Pro Palazzolo;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Altavilla;Bassano;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Bolzano;Triestina;2;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Calvi Noale;Campodarsego;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Este;Legnago Salus;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Luparense;FC Obermais;2;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Sandona;Cjarlins Muzane;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Schio;Mestre;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeC;2026-11-29;Union Clodiense;Conegliano;2;3;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;Castellanzese;Pro Sesto;2;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;Correggese;Oltrepo;2;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;Pavia;Varese FC;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;Pistoiese;Lentigione;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;Pro Patria;Tropical Coriano;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;Sant'Angelo;Solbiatese;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;USD Casatese;Pontedera;3;3;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeD;2026-11-29;Varesina;Crema;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Flaminia;Siena;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Follonica Gavorrano;SCD Progresso;4;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Ghiviborgo;Seravezza Pozzi;0;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Mezzolara;Lucchese;3;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Prato;Montevarchi;4;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;San Donato;Ternana;0;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Sasso Marconi;Grassina;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Scandicci;Tau;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeE;2026-11-29;Terranuova Traiana;Rondinella;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Angelana;Trestina;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Foligno;Teramo;0;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;L'Aquila;Giulianova;2;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Montecchio Gallo;Termoli;2;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Notaresco Calcio;Fossombrone;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Pietralunga;Ancona;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Recanatese;Atletico Ascoli;0;4;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Santegidiese;Lanciano FC;0;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeF;2026-11-29;Maceratese;Vigor Senigallia;2;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeG;2026-11-29;Budoni;Unipomezia;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeG;2026-11-29;Citta di Anagni;Atl. Lodigiani;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeG;2026-11-29;Paganese;Aranova;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeG;2026-11-29;Sarnese;Albalonga;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeG;2026-11-29;Venafro;Anzio Calcio 1924;3;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeG;2026-11-29;Ossese;Sarrabus Ogliastra;2;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeG;2026-11-29;Trastevere Calcio;Latte Dolce;2;3;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Gladiator;Ischia;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Gravina;Melfi;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Manfredonia;Martina Calcio;0;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Real Forio 2014;Ebolitana;2;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Real Normanna;Francavilla;2;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Brindisi;Palmese 1914;0;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Turris;Nocerina;2;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Virtus Francavilla;A.C Nardò;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeH;2026-11-29;Fidelis Andria;Bisceglie;1;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Castrumfavara;Sambiase;1;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Nissa;Athletic Palermo;5;2;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Reggina;Siracusa;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Trapani;Gela;2;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;USD Ragusa;Enna;3;1;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Vibonese;Licata;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Vigor Lamezia;Modica;0;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Calcio Avola;Milazzo;1;0;Nessuna prediction con stessi nomi canonici
+Italy_SerieD_GironeI;2026-11-29;Igea Virtus;Digiesse PraiaTortora;3;1;Nessuna prediction con stessi nomi canonici
+Kenya_PremierLeague;2026-11-29;Shabana;Ulinzi Stars;2;1;Nessuna prediction con stessi nomi canonici
+Kenya_PremierLeague;2026-11-29;KCB;Bandari;1;0;Nessuna prediction con stessi nomi canonici
+Kenya_PremierLeague;2026-11-29;Posta Rangers;Nairobi United;0;0;Nessuna prediction con stessi nomi canonici
+Kenya_PremierLeague;2026-11-29;Leopards;Tusker;1;1;Nessuna prediction con stessi nomi canonici
+Kosovo_Superliga;2026-11-29;Gjilani;Drita;0;0;Nessuna prediction con stessi nomi canonici
+Kuwait_PremierLeague;2026-11-29;Al Sahel;Al Shabab;1;1;Nessuna prediction con stessi nomi canonici
+Kuwait_PremierLeague;2026-11-29;Al Naser;Al Jahra;3;0;Nessuna prediction con stessi nomi canonici
+Laos_LaoLeague;2026-11-29;Chanthabouly;BIS;1;1;Nessuna prediction con stessi nomi canonici
+Laos_LaoLeague;2026-11-29;Salavan United;Champasak Avenir;5;1;Nessuna prediction con stessi nomi canonici
+Lesotho_PremierLeague;2026-11-29;LU FC;Defence Force;0;2;Nessuna prediction con stessi nomi canonici
+Lesotho_PremierLeague;2026-11-29;Members;Majantja;0;0;Nessuna prediction con stessi nomi canonici
+Lesotho_PremierLeague;2026-11-29;Mzamane;Lifofane;0;4;Nessuna prediction con stessi nomi canonici
+Lesotho_PremierLeague;2026-11-29;Lijabatho;LMPS;2;2;Nessuna prediction con stessi nomi canonici
+Libano_PremierLeague;2026-11-29;Al Riyadi Abbasiyah;Al Sahel;1;1;Nessuna prediction con stessi nomi canonici
+Libano_PremierLeague;2026-11-29;Nejmeh SC;Al Hikma;1;1;Nessuna prediction con stessi nomi canonici
+Libano_PremierLeague;2026-11-29;Jwayya;Safa;2;4;Nessuna prediction con stessi nomi canonici
+Libano_PremierLeague;2026-11-29;Al Ansar;Tripoli;5;1;Nessuna prediction con stessi nomi canonici
+Libia_PremierLeague;2026-11-29;Al Afreeki;Al-Nasr;1;1;Nessuna prediction con stessi nomi canonici
+Libia_PremierLeague;2026-11-29;Al Sadaqa;Khaleej Sirte;0;0;Nessuna prediction con stessi nomi canonici
+Libia_PremierLeague;2026-11-29;Al Ahly Benghazi;Al Akhdar;1;0;Nessuna prediction con stessi nomi canonici
+Lussemburgo_BGLLigue;2026-11-29;Jeunesse Esch;Dudelange;3;3;Nessuna prediction con stessi nomi canonici
+Lussemburgo_BGLLigue;2026-11-29;Mondorf;Ettelbruck;3;0;Nessuna prediction con stessi nomi canonici
+Lussemburgo_BGLLigue;2026-11-29;Niedercorn;Victoria Rosport;6;0;Nessuna prediction con stessi nomi canonici
+Lussemburgo_BGLLigue;2026-11-29;Rumelange;Kaerjeng;2;5;Nessuna prediction con stessi nomi canonici
+Lussemburgo_BGLLigue;2026-11-29;UNA Strassen;Hesperange;2;1;Nessuna prediction con stessi nomi canonici
+Lussemburgo_BGLLigue;2026-11-29;Walferdange;Racing Luxembourg;4;1;Nessuna prediction con stessi nomi canonici
+Malawi_SuperLeague;2026-11-29;Kamuzu Barracks;Dedza Dynamos;2;0;Nessuna prediction con stessi nomi canonici
+Malawi_SuperLeague;2026-11-29;Moyale Barracks;Big Bullets;1;1;Nessuna prediction con stessi nomi canonici
+Malawi_SuperLeague;2026-11-29;MAFCO;Silver Strikers;2;2;Nessuna prediction con stessi nomi canonici
+Malawi_SuperLeague;2026-11-29;Masters FC;Ekhaya;1;2;Nessuna prediction con stessi nomi canonici
+Malawi_SuperLeague;2026-11-29;Mighty Wanderers;Chitipa United;0;0;Nessuna prediction con stessi nomi canonici
+Mali_PremiereDivision;2026-11-29;Djoliba;USFAS Bamako;3;1;Nessuna prediction con stessi nomi canonici
+Malta_ChallengeLeague;2026-11-29;Pieta;Gudja;3;1;Nessuna prediction con stessi nomi canonici
+Malta_ChallengeLeague;2026-11-29;Sirens;Victoria Hotspurs;1;3;Nessuna prediction con stessi nomi canonici
+Malta_ChallengeLeague;2026-11-29;Attard;Mgarr;1;0;Nessuna prediction con stessi nomi canonici
+Malta_ChallengeLeague;2026-11-29;Naxxar;Swieqi;1;5;Nessuna prediction con stessi nomi canonici
+Malta_ChallengeLeague;2026-11-29;St. Andrews;Vittoriosa;1;1;Nessuna prediction con stessi nomi canonici
+Mauritania_Ligue1;2026-11-29;Tevragh-Zeina;SNIM;1;1;Nessuna prediction con stessi nomi canonici
+Mexico_LigaMX_Apertura;2026-11-29;Atlas;Toluca;2;2;Nessuna prediction con stessi nomi canonici
+Mexico_LigaMX_Apertura;2026-11-29;Club America;Monterrey;0;2;Nessuna prediction con stessi nomi canonici
+Mexico_LigaExpansionMX_Apertura;2026-11-29;Atletico La Paz;Atl. Morelia;3;1;Nessuna prediction con stessi nomi canonici
+Mexico_PrimeraPremier;2026-11-29;Deportiva Venados;Chapulineros;6;1;Nessuna prediction con stessi nomi canonici
+Mexico_PrimeraPremier;2026-11-29;Chiapas;Tapachula;3;2;Nessuna prediction con stessi nomi canonici
+Mexico_PrimeraPremier;2026-11-29;Celaya;Inter Playa Del Carmen;5;1;Nessuna prediction con stessi nomi canonici
+Mexico_LigaPremierSerieA;2026-11-29;Dragones de Oaxaca;Club Calor;2;0;Nessuna prediction con stessi nomi canonici
+Mexico_LigaPremierSerieA;2026-11-29;La Tribu de Cd. Juarez;Mineros de Fresnillo;5;0;Nessuna prediction con stessi nomi canonici
+Moldova_SuperLiga;2026-11-29;Balti;S. Tiraspol;2;3;Nessuna prediction con stessi nomi canonici
+Moldova_SuperLiga;2026-11-29;Petrocub;Politehnica UTM;2;0;Nessuna prediction con stessi nomi canonici
+Montenegro_PrvaCrnogorskaLiga;2026-11-29;Arsenal Tivat;Petrovac;1;1;Nessuna prediction con stessi nomi canonici
+Montenegro_PrvaCrnogorskaLiga;2026-11-29;Decic;Sutjeska;0;0;Nessuna prediction con stessi nomi canonici
+Montenegro_DrugaLiga;2026-11-29;Grbalj;Zeta;1;0;Nessuna prediction con stessi nomi canonici
+Montenegro_DrugaLiga;2026-11-29;Kom Podgorica;Mogren;2;0;Nessuna prediction con stessi nomi canonici
+Montenegro_DrugaLiga;2026-11-29;Rudar;Iskra;1;1;Nessuna prediction con stessi nomi canonici
+Mozambico_Mocambola;2026-11-29;AD Pemba;Baia de Pemba;1;1;Nessuna prediction con stessi nomi canonici
+Mozambico_Mocambola;2026-11-29;Costa do Sol;Maxaquene;0;0;Nessuna prediction con stessi nomi canonici
+Mozambico_Mocambola;2026-11-29;ENH Vilankulo;Ferroviario Lichinga;2;1;Nessuna prediction con stessi nomi canonici
+Mozambico_Mocambola;2026-11-29;Ferroviario Nacala;Ferroviario Nampula;2;1;Nessuna prediction con stessi nomi canonici
+Mozambico_Mocambola;2026-11-29;Sofala;Ferroviario Beira;0;2;Nessuna prediction con stessi nomi canonici
+Mozambico_Mocambola;2026-11-29;UD Songo;Chingale de Tete;5;0;Nessuna prediction con stessi nomi canonici
+Myanmar_MLeague;2026-11-29;Hantharwady Utd;Myawady;2;1;Nessuna prediction con stessi nomi canonici
+Myanmar_MLeague;2026-11-29;Ispe FC;Chinland;2;1;Nessuna prediction con stessi nomi canonici
+Myanmar_MLeague;2026-11-29;Dagon;Yangon Utd;0;4;Nessuna prediction con stessi nomi canonici
+Niger_SuperLigue;2026-11-29;ASGNN;Police;1;0;Nessuna prediction con stessi nomi canonici
+Niger_SuperLigue;2026-11-29;AS UAM;ASFAN;0;1;Nessuna prediction con stessi nomi canonici
+Nigeria_NPFL;2026-11-29;Enyimba;Barau;1;1;Nessuna prediction con stessi nomi canonici
+Nigeria_NPFL;2026-11-29;Inter Lagos;Bendel;1;3;Nessuna prediction con stessi nomi canonici
+Nigeria_NPFL;2026-11-29;Kano;Abia Warriors;0;0;Nessuna prediction con stessi nomi canonici
+Nigeria_NPFL;2026-11-29;Katsina Utd;Ranchers Bees;2;1;Nessuna prediction con stessi nomi canonici
+Nigeria_NPFL;2026-11-29;Nasarawa;Sporting Lagos;3;3;Nessuna prediction con stessi nomi canonici
+Nigeria_NPFL;2026-11-29;Niger;Kwara;1;1;Nessuna prediction con stessi nomi canonici
+Nigeria_NPFL;2026-11-29;Warri Wolves;Kun Khalifa;0;2;Nessuna prediction con stessi nomi canonici
+Nigeria_NNL;2026-11-29;Akubudike;Akwa United;1;3;Nessuna prediction con stessi nomi canonici
+Nigeria_NNL;2026-11-29;Ekiti United;Abia Comets;2;0;Nessuna prediction con stessi nomi canonici
+Nigeria_NNL;2026-11-29;El Kanemi;Neurospark;1;0;Nessuna prediction con stessi nomi canonici
+Nigeria_NNL;2026-11-29;Gombe;Basira;1;0;Nessuna prediction con stessi nomi canonici
+Nigeria_NNL;2026-11-29;Heartland;Edel;1;0;Nessuna prediction con stessi nomi canonici
+Nigeria_NNL;2026-11-29;Mighty Jets;Bichi First;0;0;Nessuna prediction con stessi nomi canonici
+Norway_Eliteserien;2026-11-29;Fredrikstad;Aalesund;4;3;Nessuna prediction con stessi nomi canonici
+Norway_Eliteserien;2026-11-29;Brann;Kristiansund;2;0;Nessuna prediction con stessi nomi canonici
+Norway_Eliteserien;2026-11-29;Sandefjord;Tromsø;2;2;Nessuna prediction con stessi nomi canonici
+Norway_Eliteserien;2026-11-29;Start;Sarpsborg 08;2;1;Nessuna prediction con stessi nomi canonici
+Norway_Eliteserien;2026-11-29;Viking;Vålerenga;7;2;Nessuna prediction con stessi nomi canonici
+Norway_OBOSLigaen;2026-11-29;Stabaek;Odd;2;1;Nessuna prediction con stessi nomi canonici
+Netherlands_Eredivisie;2026-11-29;Den Haag;Utrecht;3;4;Nessuna prediction con stessi nomi canonici
+Netherlands_Eredivisie;2026-11-29;Feyenoord;Ajax;1;1;Nessuna prediction con stessi nomi canonici
+Netherlands_Eredivisie;2026-11-29;Sittard;Heerenveen;1;2;Nessuna prediction con stessi nomi canonici
+Netherlands_Eredivisie;2026-11-29;Zwolle;Alkmaar;1;1;Nessuna prediction con stessi nomi canonici
+Netherlands_Eredivisie;2026-11-29;Nijmegen;Twente;0;1;Nessuna prediction con stessi nomi canonici
+Netherlands_EersteDivisie;2026-11-29;Roda;De Graafschap;1;2;Nessuna prediction con stessi nomi canonici
+Peru_Liga2_GroupA;2026-11-29;ADA Jaen;U. San Martin;1;0;Nessuna prediction con stessi nomi canonici
+Peru_Liga2_GroupA;2026-11-29;Union Comercio;Carlos Mannucci;4;4;Nessuna prediction con stessi nomi canonici
+Poland_Ekstraklasa;2026-11-29;Lech;Pogon Szczecin;0;3;Nessuna prediction con stessi nomi canonici
+Poland_Ekstraklasa;2026-11-29;Legia;Wieczysta Krakow;2;0;Nessuna prediction con stessi nomi canonici
+Poland_Ekstraklasa;2026-11-29;Jagiellonia;Radomiak Radom;2;1;Nessuna prediction con stessi nomi canonici
+Poland_Division1;2026-11-29;LKS Lodz;Lechia;2;1;Nessuna prediction con stessi nomi canonici
+Poland_Division1;2026-11-29;Puszcza;Stal Mielec;2;3;Nessuna prediction con stessi nomi canonici
+Poland_Division2;2026-11-29;Hutnik Krakow;Sandecja;0;1;Nessuna prediction con stessi nomi canonici
+Poland_Division2;2026-11-29;R. Rzeszow;Pruszkow;0;1;Nessuna prediction con stessi nomi canonici
+Poland_IIILiga_Group1;2026-11-29;T. Mazowiecki;Plock 2;2;1;Nessuna prediction con stessi nomi canonici
+Poland_IIILiga_Group1;2026-11-29;Widzew Lodz 2;Zabki;3;0;Nessuna prediction con stessi nomi canonici
+Poland_IIILiga_Group4;2026-11-29;Jaroslaw;Wisloka Debica;2;2;Nessuna prediction con stessi nomi canonici
+Portugal_LigaPortugal;2026-11-29;Gil Vicente;Estoril;4;1;Nessuna prediction con stessi nomi canonici
+Portugal_LigaPortugal;2026-11-29;FC Porto;Sporting;2;0;Nessuna prediction con stessi nomi canonici
+Portugal_LigaPortugal2;2026-11-29;Penafiel;Benfica B;0;0;Nessuna prediction con stessi nomi canonici
+Portugal_LigaPortugal2;2026-11-29;Felgueiras;FC Porto B;3;3;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieB;2026-11-29;Louletano;Oliveirense;0;1;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieB;2026-11-29;Atletico;Lusitano GC;0;1;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieB;2026-11-29;Caldas;Os Belenenses;1;2;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieB;2026-11-29;Vitoria Sernache;Mafra;1;0;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieB;2026-11-29;Santarem;Covilha;3;2;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieA;2026-11-29;Guimaraes B;Paredes;0;1;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieA;2026-11-29;SC Vianense;Fafe;1;1;Nessuna prediction con stessi nomi canonici
+Portugal_Liga3_SerieA;2026-11-29;S. Joao Ver;Leca;0;2;Nessuna prediction con stessi nomi canonici
+Qatar_QSL;2026-11-29;Shamal;Al-Rayyan;2;2;Nessuna prediction con stessi nomi canonici
+Qatar_QSL;2026-11-29;Qatar SC;Al Shahaniya;2;2;Nessuna prediction con stessi nomi canonici
+CzechRepublic_1Liga;2026-11-29;Slavia Praga;Ostrava;3;2;Nessuna prediction con stessi nomi canonici
+CzechRepublic_1Liga;2026-11-29;Brno;Plzen;0;0;Nessuna prediction con stessi nomi canonici
+CzechRepublic_1Liga;2026-11-29;Jablonec;Pardubice;1;0;Nessuna prediction con stessi nomi canonici
+CzechRepublic_1Liga;2026-11-29;Zlin;Sparta Praga;0;3;Nessuna prediction con stessi nomi canonici
+CzechRepublic_ChNL;2026-11-29;Slavia Praga B;Ceska Lipa;1;1;Nessuna prediction con stessi nomi canonici
+Romania_Superliga;2026-11-29;Otelul;UTA Arad;1;0;Nessuna prediction con stessi nomi canonici
+Romania_Superliga;2026-11-29;Rapid Bucarest;Botosani;5;0;Nessuna prediction con stessi nomi canonici
+Ruanda_PremierLeague;2026-11-29;Kigali FC;Sunrise;1;1;Nessuna prediction con stessi nomi canonici
+Ruanda_PremierLeague;2026-11-29;Marines;Etoile de L'Est;1;1;Nessuna prediction con stessi nomi canonici
+Ruanda_PremierLeague;2026-11-29;Mukura Victory Sports;Gorilla;0;0;Nessuna prediction con stessi nomi canonici
+Russia_PremierLeague;2026-11-29;Orenburg;Rodina Moscow;1;2;Nessuna prediction con stessi nomi canonici
+Russia_PremierLeague;2026-11-29;FK Rostov;Krasnodar;1;1;Nessuna prediction con stessi nomi canonici
+Russia_PremierLeague;2026-11-29;Samara;Din. Mosca;0;0;Nessuna prediction con stessi nomi canonici
+Russia_PremierLeague;2026-11-29;Lok. Mosca;Dynamo Makhachkala;2;1;Nessuna prediction con stessi nomi canonici
+Russia_FNL;2026-11-29;Leningradets;Ulyanovsk;2;3;Nessuna prediction con stessi nomi canonici
+Russia_FNL;2026-11-29;Veles Moscow;Ufa;4;1;Nessuna prediction con stessi nomi canonici
+Russia_FNL;2026-11-29;Neftekhimik;Pari NN;0;0;Nessuna prediction con stessi nomi canonici
+Russia_FNL;2026-11-29;R. Volgograd;Kamaz;1;0;Nessuna prediction con stessi nomi canonici
+Russia_FNL;2026-11-29;S. Kostroma;Chelyabinsk;0;2;Nessuna prediction con stessi nomi canonici
+SanMarino_CampionatoSammarinese;2026-11-29;La Fiorita;Tre Penne;1;1;Nessuna prediction con stessi nomi canonici
+SanMarino_CampionatoSammarinese;2026-11-29;Libertas;Domagnano;1;2;Nessuna prediction con stessi nomi canonici
+SanMarino_CampionatoSammarinese;2026-11-29;San Marino Academy U22;Tre Fiori;0;4;Nessuna prediction con stessi nomi canonici
+SanMarino_CampionatoSammarinese;2026-11-29;Virtus;Cailungo;2;1;Nessuna prediction con stessi nomi canonici
+Scotland_Premiership;2026-11-29;Hearts;Celtic;3;1;Nessuna prediction con stessi nomi canonici
+Serbia_SuperLiga;2026-11-29;Novi Pazar;Stella Rossa;0;3;Nessuna prediction con stessi nomi canonici
+Serbia_SuperLiga;2026-11-29;Zeleznicar Pancevo;OFK Belgrado;2;0;Nessuna prediction con stessi nomi canonici
+Serbia_PrvaLiga;2026-11-29;Bor 1919;Loznica;5;0;Nessuna prediction con stessi nomi canonici
+SierraLeone_PremierLeague;2026-11-29;Bo Rangers;East End Lions;0;0;Nessuna prediction con stessi nomi canonici
+SierraLeone_PremierLeague;2026-11-29;Waterloo;Ports Authority;1;0;Nessuna prediction con stessi nomi canonici
+SierraLeone_PremierLeague;2026-11-29;Wilberforce Strikers;Mighty Blackpool;2;1;Nessuna prediction con stessi nomi canonici
+Singapore_PremierLeague;2026-11-29;Tampines;FC Jurong;1;0;Nessuna prediction con stessi nomi canonici
+Singapore_PremierLeague;2026-11-29;Young Lions;Lion City;1;2;Nessuna prediction con stessi nomi canonici
+Slovakia_NikeLiga;2026-11-29;Skalica;Michalovce;0;0;Nessuna prediction con stessi nomi canonici
+Slovakia_NikeLiga;2026-11-29;Trnava;Trencin;1;0;Nessuna prediction con stessi nomi canonici
+Slovenia_PrvaLiga;2026-11-29;Grosuplje;O. Ljubljana;0;1;Nessuna prediction con stessi nomi canonici
+Slovenia_PrvaLiga;2026-11-29;Koper;Celje;1;1;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga;2026-11-29;Valencia;Osasuna;1;1;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga;2026-11-29;A Coruna;Barcellona;1;5;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga;2026-11-29;Celta Vigo;Villarreal;1;2;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga;2026-11-29;Real Sociedad;Siviglia;2;4;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga2;2026-11-29;Granada;Ceuta;3;1;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga2;2026-11-29;Maiorca;Castellon;0;0;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga2;2026-11-29;Cadice;Cordoba;1;3;Nessuna prediction con stessi nomi canonici
+Spain_LaLiga2;2026-11-29;Almeria;Gijon;1;0;Nessuna prediction con stessi nomi canonici
+Spain_PrimeraRFEFGroup1;2026-11-29;Racing Club Ferrol;AD Merida;1;1;Nessuna prediction con stessi nomi canonici
+Spain_PrimeraRFEFGroup1;2026-11-29;Real Aviles;Mirandes;0;3;Nessuna prediction con stessi nomi canonici
+Spain_PrimeraRFEFGroup2;2026-11-29;Gimnastic;Teruel;0;0;Nessuna prediction con stessi nomi canonici
+Spain_PrimeraRFEFGroup2;2026-11-29;Rayo Majadahonda;Real Madrid B;0;0;Nessuna prediction con stessi nomi canonici
+Spain_PrimeraRFEFGroup2;2026-11-29;Murcia;Sant Andreu;0;2;Nessuna prediction con stessi nomi canonici
+SriLanka_SuperLeague;2026-11-29;Colombo;Blue Star;1;1;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague1;2026-11-29;Ulsan HD;Jeonbuk;1;2;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague1;2026-11-29;Incheon;Gangwon;1;4;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague2;2026-11-29;Asan;Busan;0;0;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague2;2026-11-29;Cheonan City;Daegu;1;1;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague2;2026-11-29;Gimpo FC;Hwaseong;0;1;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague2;2026-11-29;Gyeongnam;Seoul E-Land;0;2;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague2;2026-11-29;Jeonnam;Suwon Bluewings;2;2;Nessuna prediction con stessi nomi canonici
+SouthKorea_KLeague2;2026-11-29;Suwon FC;Cheongju Jikji;3;3;Nessuna prediction con stessi nomi canonici
+Suriname_SML;2026-11-29;PVV;Inter Wanica;1;3;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Degerfors;Orgryte;0;2;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Djurgarden;Hacken;1;0;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Elfsborg;GAIS;1;1;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Göteborg;Sirius;0;1;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Halmstad;Mjallby;2;1;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Kalmar;AIK Stockholm;5;0;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Malmo FF;Brommapojkarna;1;1;Nessuna prediction con stessi nomi canonici
+Sweden_Allsvenskan;2026-11-29;Västerås SK;Hammarby;1;0;Nessuna prediction con stessi nomi canonici
+Switzerland_SuperLeague;2026-11-29;Luzern;Lugano;2;2;Nessuna prediction con stessi nomi canonici
+Switzerland_SuperLeague;2026-11-29;Sion;Young Boys;0;1;Nessuna prediction con stessi nomi canonici
+Switzerland_SuperLeague;2026-11-29;Thun;St. Gallen;2;0;Nessuna prediction con stessi nomi canonici
+Taiwan_PremierLeague;2026-11-29;AC Taipei;Taipower;2;1;Nessuna prediction con stessi nomi canonici
+Taiwan_PremierLeague;2026-11-29;Taichung;Tatung;2;1;Nessuna prediction con stessi nomi canonici
+Taiwan_PremierLeague;2026-11-29;Taiwan Steel;Hang Yuen;1;2;Nessuna prediction con stessi nomi canonici
+Taiwan_PremierLeague;2026-11-29;Taichung Rock;Kaohsiung;0;1;Nessuna prediction con stessi nomi canonici
+Tunisia_LigueProfessionnelle1;2026-11-29;Hammam-Lif;Olympique Beja;2;1;Nessuna prediction con stessi nomi canonici
+Tunisia_LigueProfessionnelle1;2026-11-29;JS Omrane;Monastir;0;2;Nessuna prediction con stessi nomi canonici
+Tunisia_Ligue2;2026-11-29;CO Medenine;Bouchamma;0;0;Nessuna prediction con stessi nomi canonici
+Tunisia_Ligue2;2026-11-29;Gafsa;Stade Gabesien;0;0;Nessuna prediction con stessi nomi canonici
+Tunisia_Ligue2;2026-11-29;Kairouanaise;Moknine;0;1;Nessuna prediction con stessi nomi canonici
+Tunisia_Ligue2;2026-11-29;Kasserine;Jendouba Sport;1;1;Nessuna prediction con stessi nomi canonici
+Tunisia_Ligue2;2026-11-29;Korba;Ariana;2;2;Nessuna prediction con stessi nomi canonici
+Tunisia_Ligue2;2026-11-29;Megrine;BS Bouhajla;0;1;Nessuna prediction con stessi nomi canonici
+Tunisia_Ligue2;2026-11-29;Olympique Kef;Redeyef;2;0;Nessuna prediction con stessi nomi canonici
+Turkey_SuperLig;2026-11-29;Corum;Kocaelispor;0;1;Nessuna prediction con stessi nomi canonici
+Turkey_SuperLig;2026-11-29;Eyupspor;Basaksehir;1;5;Nessuna prediction con stessi nomi canonici
+Turkey_SuperLig;2026-11-29;Fenerbahce;Erzurumspor;3;0;Nessuna prediction con stessi nomi canonici
+Turkey_1Lig;2026-11-29;Pendikspor;Igdir FK;3;0;Nessuna prediction con stessi nomi canonici
+Turkey_1Lig;2026-11-29;Antalyaspor;Karagumruk;3;0;Nessuna prediction con stessi nomi canonici
+Turkey_1Lig;2026-11-29;Boluspor;Erokspor;0;2;Nessuna prediction con stessi nomi canonici
+Turkey_1Lig;2026-11-29;Keciorengucu;Kayserispor;1;1;Nessuna prediction con stessi nomi canonici
+Turkey_2LigWhiteGroup;2026-11-29;Arnavutkoy Bl.;Musspor;1;3;Nessuna prediction con stessi nomi canonici
+Turkey_2LigWhiteGroup;2026-11-29;Elazigspor;Aksaray Bld.;5;1;Nessuna prediction con stessi nomi canonici
+Turkey_2LigWhiteGroup;2026-11-29;Erbaaspor;Menemenspor;2;1;Nessuna prediction con stessi nomi canonici
+Turkey_2LigWhiteGroup;2026-11-29;Guzide Gebzespor;Adana Demirspor;7;2;Nessuna prediction con stessi nomi canonici
+Turkey_2LigRedGroup;2026-11-29;12 Bingol;Ankara Demirspor;1;5;Nessuna prediction con stessi nomi canonici
+Turkey_2LigRedGroup;2026-11-29;Adana;Kutahyaspor;2;3;Nessuna prediction con stessi nomi canonici
+Turkey_2LigRedGroup;2026-11-29;Trabzon FK;Kirklarelispor;2;0;Nessuna prediction con stessi nomi canonici
+Turkey_2LigRedGroup;2026-11-29;Fethiyespor;Iskenderunspor;5;0;Nessuna prediction con stessi nomi canonici
+Turkey_2LigRedGroup;2026-11-29;Ankaragucu;Beyoglu Yeni Carsi;2;5;Nessuna prediction con stessi nomi canonici
+Turkmenistan_YokaryLiga;2026-11-29;Ahal;FC Asgabat;2;1;Nessuna prediction con stessi nomi canonici
+Turkmenistan_YokaryLiga;2026-11-29;Altyn Asyr;Nebitci;4;0;Nessuna prediction con stessi nomi canonici
+Turkmenistan_YokaryLiga;2026-11-29;Merw;Sagadam;1;1;Nessuna prediction con stessi nomi canonici
+Ukraine_PremierLeague;2026-11-29;Epitsentr;LNZ Cherkasy;0;2;Nessuna prediction con stessi nomi canonici
+Ukraine_PremierLeague;2026-11-29;Kryvbas;Veres-Rivne;2;0;Nessuna prediction con stessi nomi canonici
+Ukraine_PremierLeague;2026-11-29;Karpaty Lviv;Polissya Zhytomyr;1;1;Nessuna prediction con stessi nomi canonici
+Ukraine_PershaLiga;2026-11-29;SC Poltava;Fenix Mariupol;0;0;Nessuna prediction con stessi nomi canonici
+Ukraine_PershaLiga;2026-11-29;Nyva Ternopil;UCSA;1;0;Nessuna prediction con stessi nomi canonici
+Ukraine_DruhaLiga;2026-11-29;Skala 1911;Bratslav Vinnytsia;1;7;Nessuna prediction con stessi nomi canonici
+Ukraine_DruhaLiga;2026-11-29;Rukh Lviv;FC Vilkhivtsi;1;1;Nessuna prediction con stessi nomi canonici
+Uganda_BigLeague;2026-11-29;Amus College;Pakwach Young Stars;3;0;Nessuna prediction con stessi nomi canonici
+Uganda_BigLeague;2026-11-29;Calvary;Onduparaka;1;0;Nessuna prediction con stessi nomi canonici
+Uganda_BigLeague;2026-11-29;Catda;Kiyinda Boys;0;1;Nessuna prediction con stessi nomi canonici
+Uganda_BigLeague;2026-11-29;Iganga United;Kaaro Karungi;2;0;Nessuna prediction con stessi nomi canonici
+Hungary_NBI;2026-11-29;Ferencvaros;Zalaegerszeg;1;0;Nessuna prediction con stessi nomi canonici
+Hungary_NBI;2026-11-29;Paks;Puskas Academy;3;3;Nessuna prediction con stessi nomi canonici
+Hungary_NBII;2026-11-29;Karcagi;Nagykanizsa;1;1;Nessuna prediction con stessi nomi canonici
+Hungary_NBII;2026-11-29;Csakvari;DVTK;0;3;Nessuna prediction con stessi nomi canonici
+Hungary_NBIIISouthwest;2026-11-29;MTK 2;Majosi;1;0;Nessuna prediction con stessi nomi canonici
+USA_MLS;2026-11-29;Cincinnati;Nashville SC;1;0;Nessuna prediction con stessi nomi canonici
+USA_MLS;2026-11-29;Los Angeles FC;St. Louis City;4;1;Nessuna prediction con stessi nomi canonici
+USA_MLS;2026-11-29;Portland Timbers;FC Dallas;2;3;Nessuna prediction con stessi nomi canonici
+Uzbekistan_SuperLeague;2026-11-29;Termez Surkhon;Lok. Tashkent;0;2;Nessuna prediction con stessi nomi canonici
+Uzbekistan_SuperLeague;2026-11-29;Andijan;Bunyodkor;3;1;Nessuna prediction con stessi nomi canonici
+Uzbekistan_SuperLeague;2026-11-29;Nasaf Qarshi;OKMK;3;0;Nessuna prediction con stessi nomi canonici
+Uzbekistan_SuperLeague;2026-11-29;Sogdiana;Navbahor Namangan;2;1;Nessuna prediction con stessi nomi canonici
+Vietnam_VLeague1;2026-11-29;Thanh Hoa;Truong Tuoi Dong Nai;1;0;Nessuna prediction con stessi nomi canonici
+Vietnam_VLeague1;2026-11-29;Hai Phong;Viettel;3;2;Nessuna prediction con stessi nomi canonici
+Zambia_SuperLeague;2026-11-29;Green Eagles;Mufulira;1;0;Nessuna prediction con stessi nomi canonici
+Zambia_SuperLeague;2026-11-29;Kansanshi;Makeni All Stars;4;0;Nessuna prediction con stessi nomi canonici
+Zambia_SuperLeague;2026-11-29;Power Dynamos;Konkola;1;0;Nessuna prediction con stessi nomi canonici
+Zambia_SuperLeague;2026-11-29;Red Arrows;Mutondo Stars;1;0;Nessuna prediction con stessi nomi canonici
+Zambia_SuperLeague;2026-11-29;Zesco Utd;Kabwe;1;0;Nessuna prediction con stessi nomi canonici
