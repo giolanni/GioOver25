@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/gioover-ov25-192.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/gioover-ov25-apple-180.png">
-  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="styles.css?v=14">
   <title>GioOver 2.5</title>
 </head>
 <body>
@@ -55,24 +55,13 @@
     </nav>
 
     <section id="operationsSection" class="operations panel" aria-labelledby="operationsTitle" hidden>
-      <div class="operations-heading">
-        <div>
-          <p class="eyebrow">OPERAZIONI MANUALI</p>
-          <h2 id="operationsTitle">Aggiorna i dati</h2>
-        </div>
+      <h2 id="operationsTitle" class="sr-only">Operazioni manuali</h2>
+      <div class="operation-bar">
         <label>Data<input id="operationDate" type="date" required></label>
+        <button id="generateResults" class="operation-button" type="button">Genera risultati</button>
+        <button id="generateRanking" class="operation-button secondary" type="button">Genera ranking</button>
       </div>
-      <div class="operation-grid">
-        <article>
-          <div><strong>Genera risultati</strong><span>Scarica i risultati della data e avvia Append Results.</span></div>
-          <button id="generateResults" class="operation-button" type="button">Genera risultati</button>
-        </article>
-        <article>
-          <div><strong>Genera ranking</strong><span>Scarica tutte le partite della data e avvia Rank Matches.</span></div>
-          <button id="generateRanking" class="operation-button secondary" type="button">Genera ranking</button>
-        </article>
-      </div>
-      <p id="operationStatus" class="operation-status" aria-live="polite">Dopo il pulsante si apre GitHub in una nuova scheda: incolla la data e premi <strong>Run workflow</strong>. Questa pagina resta aperta.</p>
+      <p id="operationStatus" class="operation-status" aria-live="polite" hidden></p>
     </section>
 
     <section id="statusMessage" class="notice" hidden></section>
@@ -84,6 +73,6 @@
   </main>
 
   <footer>GioOver 2.5 · dati aggiornati automaticamente</footer>
-  <script src="app.js?v=13" defer></script>
+  <script src="app.js?v=14" defer></script>
 </body>
 </html>

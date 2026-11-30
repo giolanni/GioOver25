@@ -24,6 +24,7 @@ async function openOperation(type) {
   const selectedDate = $('operationDate').value;
   if (!selectedDate) {
     $('operationStatus').textContent = 'Seleziona prima una data.';
+    $('operationStatus').hidden = false;
     $('operationDate').focus();
     return;
   }
@@ -41,6 +42,7 @@ async function openOperation(type) {
   $('operationStatus').textContent = copied
     ? `Data ${selectedDate} copiata. Su GitHub incollala nel campo Data e premi Run workflow.`
     : `Su GitHub inserisci ${selectedDate} nel campo Data e premi Run workflow.`;
+  $('operationStatus').hidden = false;
   if (!workflowWindow) $('operationStatus').textContent += ' Il browser ha bloccato la nuova scheda: abilita i popup e riprova.';
 }
 
