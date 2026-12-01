@@ -1,4 +1,11 @@
 ﻿LeagueId;MatchDate;Home;Away
+Bolivia_DivisionProfesional;2026-12-01;Tomayapo;Guabira
+Bolivia_DivisionProfesional;2026-12-01;Real Potosi;Universitario de Vinto
+England_PremierLeague;2026-12-01;Coventry;Ipswich
+England_LeagueOne;2026-12-01;Reading;Doncaster
+SanMarino_CampionatoSammarinese;2026-12-01;Faetano;Folgore
+SanMarino_CampionatoSammarinese;2026-12-01;Murata;Fiorentino
+SanMarino_CampionatoSammarinese;2026-12-01;San Giovanni;Juvenes/Dogana
 Algeria_Ligue1;2026-12-01;Olympique Akbou;Temouchent
 Algeria_Ligue1;2026-12-01;Ben Aknoun;Oran
 Algeria_Ligue1;2026-12-01;Saoura;JS Kabylie
@@ -14,19 +21,16 @@ Aruba_DivisiondiHonor;2026-12-01;River Plate;La Fama
 Austria_Wien;2026-12-01;Stammersdorf;Red Star-Penzing
 Austria_Wien;2026-12-01;Schwechat;A XIII-Auhof Center
 Bolivia_DivisionProfesional;2026-12-01;Real Oruro;Academia del Balompie
-Bolivia_DivisionProfesional;2026-12-01;Tomayapo;Guabira
 Bosnia_WWINLigaBiH;2026-12-01;Radnik Bijeljina;Celik Zenica
 Bosnia_WWINLigaBiH;2026-12-01;Zeljeznicar;Sloga Meridian
 Cipro_CyprusLeague;2026-12-01;AEK Larnaca;AEL Limassol
-CongoDr_Ligue1;2026-12-01;Manika;Simba
-CongoDr_Ligue1;2026-12-01;Dauphins Noirs;Celeste
 CongoDr_Ligue1;2026-12-01;Etoile du Congo;AC Rangers
+CongoDr_Ligue1;2026-12-01;Manika;Simba
 Wales_CymruNorth;2026-12-01;Bangor 1876;Ruthin
 Georgia_CrystalbetErovnuliLiga;2026-12-01;Dila Gori;Samgurali
 Georgia_CrystalbetErovnuliLiga;2026-12-01;Iberia 1999;Dinamo Batumi
 Germany_Oberliga_Hamburg;2026-12-01;Dassendorf;Pinneberg
 Giamaica_PremierLeague;2026-12-01;Arnett Gardens;Chapelton
-England_PremierLeague;2026-12-01;Coventry;Ipswich
 England_LeagueOne;2026-12-01;Leyton Orient;Peterborough
 England_LeagueOne;2026-12-01;Barnsley;Wycombe
 England_LeagueOne;2026-12-01;Blackpool;Luton
@@ -38,7 +42,6 @@ England_LeagueOne;2026-12-01;Mansfield;Stockport
 England_LeagueOne;2026-12-01;Notts County;Wimbledon
 England_LeagueOne;2026-12-01;Oxford Utd;Sheffield Wed
 England_LeagueOne;2026-12-01;Plymouth;Bromley
-England_LeagueOne;2026-12-01;Reading;Doncaster
 England_LeagueTwo;2026-12-01;Accrington;Crewe
 England_LeagueTwo;2026-12-01;Barnet;Rotherham
 England_LeagueTwo;2026-12-01;Cheltenham;Rochdale
@@ -56,7 +59,6 @@ England_SouthernLeaguePremierCentral;2026-12-01;Bishop's Stortford;Stourbridge
 England_SouthernLeaguePremierSouth;2026-12-01;Berkhamsted;Basingstoke
 England_IsthmianLeaguePremierDivision;2026-12-01;Chatham;St. Albans
 England_IsthmianLeaguePremierDivision;2026-12-01;Cheshunt;Dartford
-England_IsthmianLeaguePremierDivision;2026-12-01;Leatherhead;Eastbourne Boro
 England_ProfessionalDevelopmentLeague;2026-12-01;Sheffield Wed U21;Barnsley U21
 England_ProfessionalDevelopmentLeague;2026-12-01;Charlton U21;QPR U21
 England_ProfessionalDevelopmentLeague;2026-12-01;Coventry U21;Bristol City U21
@@ -76,17 +78,12 @@ Israele_LigaAlefSouth;2026-12-01;Hapoel Azor;SC Dimona
 Kuwait_PremierLeague;2026-12-01;Al Tadamon;Al Arabi
 Kuwait_PremierLeague;2026-12-01;Al Kuwait;Al Salmiya
 Liberia_LFAFirstDivision;2026-12-01;LPRC Oiler;Heaven Eleven
-Libia_PremierLeague;2026-12-01;Al Taawun;Al Tahaddi
+Liberia_LFAFirstDivision;2026-12-01;Fassell;Borough
 NorthMacedonia_1MFL;2026-12-01;FK Skopje;Shkendija Haracine
 NorthMacedonia_1MFL;2026-12-01;Bregalnica;Sileks
 Qatar_QSL2;2026-12-01;Shamal 2;Umm-Salal
 Qatar_QSL2;2026-12-01;Al Khor;Muaither SC
-SanMarino_CampionatoSammarinese;2026-12-01;Faetano;Folgore
-SanMarino_CampionatoSammarinese;2026-12-01;Murata;Fiorentino
-SanMarino_CampionatoSammarinese;2026-12-01;San Giovanni;Juvenes/Dogana
 Scotland_Championship;2026-12-01;Dunfermline;Arbroath
-Scotland_Championship;2026-12-01;Morton;Ayr
-Serbia_PrvaLiga;2026-12-01;Metalac;Vozdovac
 Siria_PremierLeague;2026-12-01;Homs Al Fidaa;Damascus Al Ahli
 Uganda_PremierLeague;2026-12-01;BUL;Kigezi HomeBoyz
 Uganda_PremierLeague;2026-12-01;Kitara;Maroons
