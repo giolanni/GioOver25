@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/gioover-ov25-192.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/gioover-ov25-apple-180.png">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=15">
   <title>GioOver 2.5</title>
 </head>
 <body>
@@ -32,6 +32,11 @@
       </div>
       <button id="refreshButton" class="refresh" aria-label="Aggiorna dati">Aggiorna</button>
     </section>
+
+    <nav id="reportLinks" class="report-links" aria-label="Ultimi PDF disponibili" hidden>
+      <a data-report="predictions" download hidden>PDF pronostici · <time></time></a>
+      <a data-report="results" download hidden>PDF risultati · <time></time></a>
+    </nav>
 
     <section id="kpiSection" class="kpis" aria-label="Riepilogo">
       <article><span>Partite</span><strong id="matchesKpi">—</strong></article>
@@ -73,6 +78,6 @@
   </main>
 
   <footer>GioOver 2.5 · dati aggiornati automaticamente</footer>
-  <script src="app.js?v=14" defer></script>
+  <script src="app.js?v=15" defer></script>
 </body>
 </html>

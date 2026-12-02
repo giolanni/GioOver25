@@ -8,6 +8,7 @@ on:
       - 'tools/build_pwa_data.py'
       - 'data/output_ranking/**'
       - 'data/output_gs1_over/**'
+      - 'data/output_report/**'
       - 'data/storico/ranking/**'
       - '.github/workflows/deploy-pwa.yml'
   workflow_dispatch:

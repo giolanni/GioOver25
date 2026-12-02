@@ -1,4 +1,4 @@
-"""Build the static JSON consumed by the GioOver PWA.
+"""Build the static JSON and stage the latest PDFs for the GioOver PWA.
 
 The script only reads repository outputs; it does not scrape or alter rankings.
 """
@@ -7,7 +7,9 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 from datetime import date, datetime, timedelta, timezone
+from hashlib import sha256
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -18,6 +20,39 @@ HISTORY_DAYS = 2
 STATS_DAYS = 30
 FINAL_STATUSES = {"FINAL", "FT", "FINALE", "FINISHED"}
 RUNNING_STATUSES = {"LIVE", "IN_PLAY", "1H", "2H", "HT"}
+REPORT_NAME = re.compile(r"GioOver_(Risultati_)?([0-9]{4}-[0-9]{2}-[0-9]{2})\.pdf")
+
+
+def publish_latest_reports() -> dict[str, dict[str, str]]:
+    source = ROOT / "data" / "output_report"
+    latest: dict[str, tuple[str, Path]] = {}
+    # Prefer the active report if its date also exists in the archive.
+    for directory in (source, source / "OLD"):
+        for path in directory.glob("GioOver_*.pdf"):
+            match = REPORT_NAME.fullmatch(path.name)
+            if not match or not path.is_file():
+                continue
+            results, day = match.groups()
+            try:
+                date.fromisoformat(day)
+            except ValueError:
+                continue
+            kind = "results" if results else "predictions"
+            if kind not in latest or day > latest[kind][0]:
+                latest[kind] = day, path
+
+    destination = OUTPUT.parent / "reports"
+    reports = {}
+    for kind, (day, path) in latest.items():
+        destination.mkdir(parents=True, exist_ok=True)
+        pdf = path.read_bytes()
+        (destination / path.name).write_bytes(pdf)
+        reports[kind] = {
+            "date": day,
+            "filename": path.name,
+            "version": sha256(pdf).hexdigest()[:12],
+        }
+    return reports
 
 
 def read_csv(path: Path) -> list[dict[str, str]]:
@@ -226,6 +261,7 @@ def main() -> None:
         },
         "matches": matches,
         "engines": engines,
+        "reports": publish_latest_reports(),
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

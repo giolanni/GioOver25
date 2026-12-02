@@ -106,6 +106,27 @@ function liveSummary(rows, onlyHigh = false) {
   return `OK ${counts.OK} · KO ${counts.KO} · Attesa ${counts.PENDING} · Senza dati ${counts.UNKNOWN} · Finali ${ok}/${total} (${rate})`;
 }
 
+function renderReportLinks() {
+  const links = $('reportLinks');
+  let available = false;
+  for (const link of links.querySelectorAll('a')) {
+    const report = payload.reports?.[link.dataset.report];
+    link.hidden = !report;
+    if (!report) {
+      link.removeAttribute('href');
+      continue;
+    }
+    const filename = encodeURIComponent(report.filename);
+    link.href = `./data/reports/${filename}?v=${encodeURIComponent(report.version)}`;
+    link.download = report.filename;
+    const time = link.querySelector('time');
+    time.dateTime = report.date;
+    time.textContent = formatDate(report.date);
+    available = true;
+  }
+  links.hidden = !available || !['predictions', 'results'].includes(activeView);
+}
+
 function render() {
   const rows = filteredMatches();
   const resultRows = rows.filter(x => ['OK','KO'].includes(x.result));
@@ -114,6 +135,7 @@ function render() {
   $('filterSection').hidden = activeView === 'engines' || activeView === 'operations';
   $('liveSummary').hidden = activeView !== 'live';
   $('operationsSection').hidden = activeView !== 'operations';
+  renderReportLinks();
   $('lastUpdate').textContent = activeView === 'live'
     ? (payload.meta.live_updated_at ? `Snapshot LIVE: ${payload.meta.live_updated_at} · aggiornamento automatico ogni 15 minuti` : 'Snapshot LIVE non ancora disponibile')
     : (payload.meta.updated_at ? `Ultimo aggiornamento: ${payload.meta.updated_at}` : 'In attesa della prima generazione automatica');

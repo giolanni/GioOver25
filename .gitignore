@@ -34,3 +34,6 @@ data/debug/flashscore_tournament_from_*/
 /data/operational/kickoff_times.csv
 analysis/data_quality_report/anomalies.csv
 analysis/data_quality_report/report_ai.md
+
+# Copie dei PDF incluse nel pacchetto della PWA.
+/pwa/data/reports/
