@@ -84,10 +84,10 @@ function filteredMatches() {
     const bandMatch = !band || x.band === band;
     return (!date || x.match_date === date) && (!engine || x.engine === engine) && bandMatch;
   });
-  if (band === 'ALTA') {
+  if (activeView === 'predictions' || band === 'ALTA') {
     matches.sort((a, b) => {
-      const scoreA = Number.isFinite(Number(a.score)) ? Number(a.score) : -Infinity;
-      const scoreB = Number.isFinite(Number(b.score)) ? Number(b.score) : -Infinity;
+      const scoreA = Number.isFinite(a.score) ? a.score : -Infinity;
+      const scoreB = Number.isFinite(b.score) ? b.score : -Infinity;
       return scoreB - scoreA || String(a.start_time || '99:99').localeCompare(String(b.start_time || '99:99'));
     });
   }
