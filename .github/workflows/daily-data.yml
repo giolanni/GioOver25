@@ -1,17 +1,9 @@
 name: Aggiorna dati GioOver
 
 on:
-  push:
-    branches: [v2-dev]
-    paths: ['.github/workflows/daily-data.yml']
   schedule:
-    # GitHub usa UTC: 05:17 UTC corrisponde alle 06:17 in Italia d'inverno
-    # e alle 07:17 d'estate. Il minuto 17 evita il picco di carico di inizio ora.
-    - cron: '17 5 * * *'
-    # Recuperi: sono innocui se i dati del giorno sono gia presenti.
-    # Piu' tentativi riducono il rischio che GitHub salti una singola pianificazione.
-    - cron: '32,47 5 * * *'
-    - cron: '2,17 6 * * *'
+    - cron: '0 2 * * *'
+      timezone: Europe/Rome
   workflow_dispatch:
     inputs:
       operation:
@@ -36,6 +28,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Rome
     timeout-minutes: 45
     outputs:
       operation: ${{ steps.operation.outputs.operation }}
@@ -50,24 +44,14 @@ jobs:
           cache: pip
       - name: Installa dipendenze
         run: pip install -r requirements.txt
-      - name: Determina operazione pianificata
+      - name: Determina operazione
         id: operation
         shell: bash
+        env:
+          OPERATION: ${{ github.event_name == 'schedule' && 'morning' || inputs.operation }}
         run: |
-          if [[ "${{ github.event_name }}" == "push" ]]; then
-            operation="morning_recovery"
-          elif [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            operation="${{ inputs.operation }}"
-          elif [[ "${{ github.event.schedule }}" == "17 5 * * *" ]]; then
-            operation="morning"
-          elif [[ "${{ github.event.schedule }}" == "32,47 5 * * *" || "${{ github.event.schedule }}" == "2,17 6 * * *" ]]; then
-            operation="morning_recovery"
-          else
-            echo "Pianificazione non riconosciuta: ${{ github.event.schedule }}" >&2
-            exit 1
-          fi
-          echo "operation=$operation" >> "$GITHUB_OUTPUT"
-          echo "Operazione: $operation"
+          echo "operation=$OPERATION" >> "$GITHUB_OUTPUT"
+          echo "Operazione: $OPERATION"
       - name: Esegue pipeline
         run: python tools/run_scheduled_pipeline.py "${{ steps.operation.outputs.operation }}"
       - name: Registra aggiornamenti su v2-dev
