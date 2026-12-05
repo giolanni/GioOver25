@@ -43,11 +43,6 @@ Austria_2Liga;2026-12-05;BW Linz;Bregenz
 Azerbaijan_PremierLeague;2026-12-05;Imisli FK;Gabala
 Bahrain_PremierLeague;2026-12-05;Al Muharraq;Aali Club
 Bahrain_PremierLeague;2026-12-05;Manama Club;East Riffa
-Bangladesh_BFL;2026-12-05;Abahani Limited;Bashundara Kings
-Bangladesh_BFL;2026-12-05;Brothers U.;Arambagh
-Bangladesh_BFL;2026-12-05;Fortis;Dhaka Wanderers
-Bangladesh_BFL;2026-12-05;PWD Sports Club;Fakirerpool YMC
-Bangladesh_BFL;2026-12-05;Rahmatgonj MFS;City Club
 Belgium_ChallengerProLeague;2026-12-05;Genk U23;Francs Borains
 Belgium_ChallengerProLeague;2026-12-05;K. Lierse S.K.;Hasselt
 Belgium_NationalDivision1ACFF;2026-12-05;Royal Union SG 2;Flenu
@@ -98,9 +93,9 @@ Burundi_PrimusLeague;2026-12-05;Muzinga;Inter Star
 Burundi_PrimusLeague;2026-12-05;Panthere Noir;Royal Vision
 Cambogia_CPL;2026-12-05;NagaWorld;Visakha
 Camerun_EliteTwo;2026-12-05;Fauve Azur Elite;Kumba
-Camerun_EliteTwo;2026-12-05;Sable;Elecsport
 Camerun_EliteTwo;2026-12-05;AS Fap;Atlantic
 Camerun_EliteTwo;2026-12-05;Fortuna Mfou;Bamboutos FC
+Camerun_EliteTwo;2026-12-05;Sable;Elecsport
 Cipro_CyprusLeague;2026-12-05;APOEL;Ol. Nicosia
 Cipro_Division2;2026-12-05;Achnas;Paralimni
 Cipro_Division2;2026-12-05;Apea Akrotiriou;Anagennisi
@@ -137,7 +132,6 @@ Etiopia_PremierLeague;2026-12-05;Adama City;Gamo Chencha
 Etiopia_PremierLeague;2026-12-05;Ethiopia Bunna;Hadiya Hossana
 Etiopia_PremierLeague;2026-12-05;Bahir Dar Kenema;Ethiopia Nigd Bank
 Etiopia_PremierLeague;2026-12-05;Welwalo Adigrat;Ethiopian Insurance
-Filippine_PFL;2026-12-05;Davao Aguilas;Cebu FC
 Filippine_PFL;2026-12-05;Manila Digger;Philippine Army
 France_Ligue1;2026-12-05;Lilla;Auxerre
 France_Ligue1;2026-12-05;Lens;Le Havre
@@ -284,6 +278,8 @@ Ghana_DivisionOneLeague;2026-12-05;Northern City;Kalibi SC
 Japan_J1League;2026-12-05;Chiba;Kashima
 Japan_J1League;2026-12-05;Urawa;Nagoya
 Japan_J1League;2026-12-05;Verdy;Kyoto
+Japan_J1League;2026-12-05;C-Osaka;Mito
+Japan_J1League;2026-12-05;V-Varen Nagasaki;Shimizu
 Japan_J2League;2026-12-05;Fujieda MYFC;Blaublitz
 Japan_J2League;2026-12-05;Kofu;Sagan Tosu
 Japan_J2League;2026-12-05;Sapporo;Albirex Niigata
@@ -298,7 +294,6 @@ Gibilterra_NationalLeague;2026-12-05;Lynx;Magpies
 Gibilterra_NationalLeague;2026-12-05;Mons Calpe;St Josephs
 India_ISL;2026-12-05;Goa;Mumbai City
 India_ISL;2026-12-05;Inter Kashi;Mohun Bagan
-Indonesia_SuperLeague;2026-12-05;Persijap Jepara;Arema
 Indonesia_SuperLeague;2026-12-05;Garudayaksa;Borneo
 Indonesia_SuperLeague;2026-12-05;Java United;PSIM Yogyakarta
 England_PremierLeague;2026-12-05;Chelsea;Liverpool
@@ -414,7 +409,6 @@ Kenya_PremierLeague;2026-12-05;Mombasa United;Posta Rangers
 Kenya_PremierLeague;2026-12-05;Muranga;Shabana
 Kuwait_PremierLeague;2026-12-05;Al Shabab;Al Kuwait
 Kuwait_PremierLeague;2026-12-05;Al Arabi;Al Sahel
-Laos_LaoLeague;2026-12-05;GB FC;Ezra
 Laos_LaoLeague;2026-12-05;Savannakhet;Salavan United
 Lesotho_PremierLeague;2026-12-05;LCS;Lioli
 Lesotho_PremierLeague;2026-12-05;Defence Force;Linare
@@ -605,7 +599,6 @@ Spain_PrimeraRFEFGroup2;2026-12-05;Teruel;Torremolinos
 Spain_PrimeraRFEFGroup2;2026-12-05;Sant Andreu;Algeciras
 Spain_PrimeraRFEFGroup2;2026-12-05;Cartagena;Hercules
 SriLanka_SuperLeague;2026-12-05;Red Star;Blue Star
-SouthKorea_KLeague2;2026-12-05;Seoul E-Land;Daegu
 Suriname_SML;2026-12-05;Voorwaarts;Inter Wanica
 Suriname_SML;2026-12-05;PVV;Flora
 Switzerland_SuperLeague;2026-12-05;Thun;Luzern
@@ -636,10 +629,8 @@ Hungary_NBI;2026-12-05;Debrecen;Kisvarda
 Hungary_NBI;2026-12-05;Ujpest;Paks
 Hungary_NBI;2026-12-05;Nyiregyhaza;MTK Budapest
 Uruguay_SegundaDivision;2026-12-05;Atenas;Colon
-Uzbekistan_ProLiga;2026-12-05;FarDU;Olimpik-Mobiuz
 Vietnam_VLeague1;2026-12-05;Gia Lai;Truong Tuoi Dong Nai
 Vietnam_VLeague1;2026-12-05;Bac Ninh;Hong Linh Ha Tinh
-Vietnam_VLeague2;2026-12-05;Lam Dong;Hung Yen
 Vietnam_VLeague2;2026-12-05;Van Hien;Long An
 Vietnam_VLeague2;2026-12-05;PVF-CAND;Thai Nguyen
 Vietnam_VLeague2;2026-12-05;Xuan Thien Phu Tho;Hue
@@ -647,5 +638,4 @@ Zambia_SuperLeague;2026-12-05;Green Eagles;Zesco Utd
 Zambia_SuperLeague;2026-12-05;Kansanshi;MUZA
 Zambia_SuperLeague;2026-12-05;Mufulira;Red Arrows
 Zambia_SuperLeague;2026-12-05;NAPSA Stars;Trident
-AntiguaBarbuda_ABFAPremierLeague;2026-12-05;Green City;Greenbay Hoppers
 Aruba_DivisiondiHonor;2026-12-05;Estrella;Dakota
