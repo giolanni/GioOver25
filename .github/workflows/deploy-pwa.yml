@@ -12,6 +12,10 @@ on:
       - 'data/storico/ranking/**'
       - '.github/workflows/deploy-pwa.yml'
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Genera risultati manualmente', 'Genera ranking manualmente']
+    types: [completed]
+    branches: [v2-dev]
   schedule:
     # Snapshot LIVE ogni 15 minuti nelle ore di gioco, evitando i minuti di picco.
     - cron: '7,22,37,52 9-22 * * *'
@@ -27,9 +31,12 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'workflow_dispatch' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: v2-dev
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
