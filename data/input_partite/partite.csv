@@ -43,6 +43,11 @@ Austria_2Liga;2026-12-05;BW Linz;Bregenz
 Azerbaijan_PremierLeague;2026-12-05;Imisli FK;Gabala
 Bahrain_PremierLeague;2026-12-05;Al Muharraq;Aali Club
 Bahrain_PremierLeague;2026-12-05;Manama Club;East Riffa
+Bangladesh_BFL;2026-12-05;Abahani Limited;Bashundara Kings
+Bangladesh_BFL;2026-12-05;Brothers U.;Arambagh
+Bangladesh_BFL;2026-12-05;Fortis;Dhaka Wanderers
+Bangladesh_BFL;2026-12-05;PWD Sports Club;Fakirerpool YMC
+Bangladesh_BFL;2026-12-05;Rahmatgonj MFS;City Club
 Belgium_ChallengerProLeague;2026-12-05;Genk U23;Francs Borains
 Belgium_ChallengerProLeague;2026-12-05;K. Lierse S.K.;Hasselt
 Belgium_NationalDivision1ACFF;2026-12-05;Royal Union SG 2;Flenu
@@ -106,15 +111,14 @@ Cipro_Division2;2026-12-05;PAEEK;ASIL Lysi
 Cipro_Division2;2026-12-05;Polemidion;Ayia Napa
 CongoDr_Ligue1;2026-12-05;AC Rangers;Novakin
 CongoDr_Ligue1;2026-12-05;Sanga Balende;Butras
+CongoDr_Ligue1;2026-12-05;AS Vita Club;FC Renaissance
 CostaDAvorio_Ligue1;2026-12-05;Adiake;Stella Adjame
 CostaDAvorio_Ligue1;2026-12-05;Zoman;Yamoussoukro
-Croatia_HNL;2026-12-05;Rudes;Istra 1961
 Croatia_HNL;2026-12-05;Slaven Belupo;Hajduk Split
 Croatia_PrvaNL;2026-12-05;Jadran LP;Karlovac
 Croatia_PrvaNL;2026-12-05;Dubrava;Din. Zagabria 2
 Croatia_PrvaNL;2026-12-05;Opatija;Croatia Zmijavci
 Croatia_PrvaNL;2026-12-05;Orijent;Mladost Zdralovi
-Croatia_PrvaNL;2026-12-05;Vukovar 1991;Dugopolje
 Croatia_DrugaNL;2026-12-05;Bjelovar;Zagora
 Croatia_DrugaNL;2026-12-05;Dragovoljac;Solin
 Croatia_DrugaNL;2026-12-05;Grobnican;Dugo Selo
@@ -132,6 +136,7 @@ Etiopia_PremierLeague;2026-12-05;Adama City;Gamo Chencha
 Etiopia_PremierLeague;2026-12-05;Ethiopia Bunna;Hadiya Hossana
 Etiopia_PremierLeague;2026-12-05;Bahir Dar Kenema;Ethiopia Nigd Bank
 Etiopia_PremierLeague;2026-12-05;Welwalo Adigrat;Ethiopian Insurance
+Filippine_PFL;2026-12-05;Davao Aguilas;Cebu FC
 Filippine_PFL;2026-12-05;Manila Digger;Philippine Army
 France_Ligue1;2026-12-05;Lilla;Auxerre
 France_Ligue1;2026-12-05;Lens;Le Havre
@@ -256,9 +261,6 @@ Germany_Oberliga_RheinlandPfalzSaar;2026-12-05;Emmelshausen-Karbach;Ahrweiler
 Germany_Oberliga_RheinlandPfalzSaar;2026-12-05;Eisbachtal;Cosmos Koblenz
 Germany_Oberliga_RheinlandPfalzSaar;2026-12-05;Diefflen;RW Koblenz
 Germany_Oberliga_Bayern_Nord;2026-12-05;Aschaffenburg;Nordlingen
-Germany_Oberliga_Bayern_Nord;2026-12-05;Bamberg;Kornburg
-Germany_Oberliga_Bayern_Nord;2026-12-05;Bayern Hof;Ammerthal
-Germany_Oberliga_Bayern_Nord;2026-12-05;Weiden;DJK Bamberg
 Germany_Oberliga_BadenWurttemberg;2026-12-05;Backnang;Teningen
 Germany_Oberliga_BadenWurttemberg;2026-12-05;Bahlinger;Pforzheim
 Germany_Oberliga_BadenWurttemberg;2026-12-05;FC Holzhausen;Karlsruher II
@@ -294,6 +296,7 @@ Gibilterra_NationalLeague;2026-12-05;Lynx;Magpies
 Gibilterra_NationalLeague;2026-12-05;Mons Calpe;St Josephs
 India_ISL;2026-12-05;Goa;Mumbai City
 India_ISL;2026-12-05;Inter Kashi;Mohun Bagan
+Indonesia_SuperLeague;2026-12-05;Persijap Jepara;Arema
 Indonesia_SuperLeague;2026-12-05;Garudayaksa;Borneo
 Indonesia_SuperLeague;2026-12-05;Java United;PSIM Yogyakarta
 England_PremierLeague;2026-12-05;Chelsea;Liverpool
@@ -409,6 +412,7 @@ Kenya_PremierLeague;2026-12-05;Mombasa United;Posta Rangers
 Kenya_PremierLeague;2026-12-05;Muranga;Shabana
 Kuwait_PremierLeague;2026-12-05;Al Shabab;Al Kuwait
 Kuwait_PremierLeague;2026-12-05;Al Arabi;Al Sahel
+Laos_LaoLeague;2026-12-05;GB FC;Ezra
 Laos_LaoLeague;2026-12-05;Savannakhet;Salavan United
 Lesotho_PremierLeague;2026-12-05;LCS;Lioli
 Lesotho_PremierLeague;2026-12-05;Defence Force;Linare
@@ -456,7 +460,6 @@ Nigeria_NNL;2026-12-05;Godswill Akpabio;Crown
 Nigeria_NNL;2026-12-05;Khairu;Ekiti United
 Nigeria_NNL;2026-12-05;Rovers FC;Sunshine Stars
 Nigeria_NNL;2026-12-05;Sokoto;Yobe Stars
-Nigeria_NNL;2026-12-05;Stormers;Eko United
 Norway_Eliteserien;2026-12-05;Aalesund;Bodo/Glimt
 Norway_Eliteserien;2026-12-05;Vålerenga;Rosenborg
 Netherlands_Eredivisie;2026-12-05;Willem II;Feyenoord
@@ -599,6 +602,7 @@ Spain_PrimeraRFEFGroup2;2026-12-05;Teruel;Torremolinos
 Spain_PrimeraRFEFGroup2;2026-12-05;Sant Andreu;Algeciras
 Spain_PrimeraRFEFGroup2;2026-12-05;Cartagena;Hercules
 SriLanka_SuperLeague;2026-12-05;Red Star;Blue Star
+SouthKorea_KLeague2;2026-12-05;Seoul E-Land;Daegu
 Suriname_SML;2026-12-05;Voorwaarts;Inter Wanica
 Suriname_SML;2026-12-05;PVV;Flora
 Switzerland_SuperLeague;2026-12-05;Thun;Luzern
@@ -629,8 +633,10 @@ Hungary_NBI;2026-12-05;Debrecen;Kisvarda
 Hungary_NBI;2026-12-05;Ujpest;Paks
 Hungary_NBI;2026-12-05;Nyiregyhaza;MTK Budapest
 Uruguay_SegundaDivision;2026-12-05;Atenas;Colon
+Uzbekistan_ProLiga;2026-12-05;FarDU;Olimpik-Mobiuz
 Vietnam_VLeague1;2026-12-05;Gia Lai;Truong Tuoi Dong Nai
 Vietnam_VLeague1;2026-12-05;Bac Ninh;Hong Linh Ha Tinh
+Vietnam_VLeague2;2026-12-05;Lam Dong;Hung Yen
 Vietnam_VLeague2;2026-12-05;Van Hien;Long An
 Vietnam_VLeague2;2026-12-05;PVF-CAND;Thai Nguyen
 Vietnam_VLeague2;2026-12-05;Xuan Thien Phu Tho;Hue
@@ -638,4 +644,5 @@ Zambia_SuperLeague;2026-12-05;Green Eagles;Zesco Utd
 Zambia_SuperLeague;2026-12-05;Kansanshi;MUZA
 Zambia_SuperLeague;2026-12-05;Mufulira;Red Arrows
 Zambia_SuperLeague;2026-12-05;NAPSA Stars;Trident
+AntiguaBarbuda_ABFAPremierLeague;2026-12-05;Green City;Greenbay Hoppers
 Aruba_DivisiondiHonor;2026-12-05;Estrella;Dakota
