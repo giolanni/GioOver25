@@ -2040,7 +2040,7 @@
 2026-12-01;2026-12-01;SaudiArabia_Division2;10;Al Nairea;Hottain;;NESSUN-SEGNALE;FINAL;1;1;2;KO;OK;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;SaudiArabia_Division2;SaudiArabia_Division2
 2026-12-01;2026-12-01;Bolivia_DivisionProfesional;;Real Potosi;Universitario de Vinto;60.62798970026782;BASSA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional
 2026-12-02;2026-12-02;Camerun_EliteOne;9;Panthere;Gazelle;67.10043305605188;ALTA;FINAL;3;2;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Camerun_EliteOne;Camerun_EliteOne
-2026-12-02;2026-12-06;Camerun_EliteOne;10;Panthere;Cotonsport;63.011601960419604;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Camerun_EliteOne;Camerun_EliteOne
+2026-12-06;2026-12-06;Camerun_EliteOne;;Panthere;Cotonsport;61.7779566737882;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Camerun_EliteOne;Camerun_EliteOne
 2026-12-02;2026-12-02;Germany_Regionalliga_Bayern;24;Bayern 2;Vilzing;62.79012834551051;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Regionalliga_Bayern;Germany_Regionalliga_Bayern
 2026-12-02;2026-12-02;Bolivia_DivisionProfesional;33;The Strongest;Nacional Potosi;62.789526002283615;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Bolivia_DivisionProfesional;Bolivia_DivisionProfesional
 2026-12-02;2026-12-02;Germany_Oberliga_RheinlandPfalzSaar;23;Hertha Wiesbach;Auersmacher;62.65106558511936;BASSA;FINAL;3;4;7;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Oberliga_RheinlandPfalzSaar;Germany_Oberliga_RheinlandPfalzSaar
@@ -3112,7 +3112,7 @@
 2026-12-06;2026-12-06;Bermuda_PremierLeague;8;X-Roads Warriors;YMSC;72.33606672946084;ALTA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Bermuda_PremierLeague;Bermuda_PremierLeague
 2026-12-06;2026-12-06;Germany_Oberliga_Niederrhein;17;Solingen-Wald;Schonnebeck;71.01794182586659;ALTA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein
 2026-12-06;2026-12-06;Germany_Oberliga_SchleswigHolstein;;VfR Neumunster;Phonix Lubeck B;70.77755918249493;ALTA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Oberliga_SchleswigHolstein;Germany_Oberliga_SchleswigHolstein
-2026-12-06;2026-12-06;AntiguaBarbuda_ABFAPremierLeague;;Old Road;Aston Villa;70.11287486120969;ALTA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague
+2026-12-06;2026-12-07;AntiguaBarbuda_ABFAPremierLeague;;Old Road;Aston Villa;70.11287486120969;ALTA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague
 2026-12-06;2026-12-06;Germany_Oberliga_Mittelrhein;9;Fortuna Colonia 2;Bornheim;69.91197923188497;ALTA;FINAL;0;0;0;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein
 2026-12-06;2026-12-06;Germany_Oberliga_Mittelrhein;9;Duren;Frechen;69.7392543239754;ALTA;FINAL;4;1;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Oberliga_Mittelrhein;Germany_Oberliga_Mittelrhein
 2026-12-06;2026-12-06;Netherlands_Eredivisie;16;Ajax;Utrecht;69.59302923383026;ALTA;FINAL;4;0;4;OK;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Netherlands_Eredivisie;Netherlands_Eredivisie
@@ -3157,7 +3157,7 @@
 2026-12-06;2026-12-06;Germany_2Bundesliga;14;St. Pauli;Heidenheim;63.76538092882057;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_2Bundesliga;Germany_2Bundesliga
 2026-12-06;2026-12-06;Cambogia_CPL;10;Tiffy Army;Kirivong Sok Sen Chey;63.7068938485126;BASSA;FINAL;1;0;1;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Cambogia_CPL;Cambogia_CPL
 2026-12-06;2026-12-06;Netherlands_Eredivisie;16;G.A. Eagles;Twente;63.65300005138085;BASSA;FINAL;3;2;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Netherlands_Eredivisie;Netherlands_Eredivisie
-2026-12-06;2026-12-06;USA_MLS;43;Vancouver Whitecaps;San Jose Earthquakes;63.633393225401825;BASSA;FINAL;4;2;6;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;USA_MLS;USA_MLS
+2026-12-06;2026-12-07;USA_MLS;43;Vancouver Whitecaps;San Jose Earthquakes;63.633393225401825;BASSA;FINAL;4;2;6;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;USA_MLS;USA_MLS
 2026-12-06;2026-12-06;Bermuda_PremierLeague;8;Paget;PHC Zebras;63.54520360194444;BASSA;FINAL;2;4;6;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Bermuda_PremierLeague;Bermuda_PremierLeague
 2026-12-06;2026-12-06;Italy_SerieD_GironeB;17;Real Calepina;Leon;63.54497274185069;BASSA;FINAL;4;0;4;OK;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Italy_SerieD_GironeB;Italy_SerieD_GironeB
 2026-12-06;2026-12-06;Malta_ChallengeLeague;10;Tarxien;Naxxar;63.45336786648852;BASSA;FINAL;0;3;3;OK;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Malta_ChallengeLeague;Malta_ChallengeLeague
@@ -3204,7 +3204,6 @@
 2026-12-06;2026-12-06;Italy_SerieD_GironeD;17;Pontedera;Correggese;61.92380929949232;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Italy_SerieD_GironeD;Italy_SerieD_GironeD
 2026-12-06;2026-12-06;CzechRepublic_1Liga;21;Plzen;Teplice;61.908418223215335;BASSA;FINAL;3;2;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;CzechRepublic_1Liga;CzechRepublic_1Liga
 2026-12-06;2026-12-06;France_Ligue1;13;Marsiglia;Nizza;61.84199708928338;BASSA;FINAL;1;0;1;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;France_Ligue1;France_Ligue1
-2026-12-06;2026-12-06;Camerun_EliteOne;;Panthere;Cotonsport;61.7779566737882;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Camerun_EliteOne;Camerun_EliteOne
 2026-12-06;2026-12-06;Germany_3Liga;17;Hoffenheim 2;Saarbrucken;61.77516486741401;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_3Liga;Germany_3Liga
 2026-12-06;2026-12-06;Netherlands_EersteDivisie;21;Heracles;FC Emmen;61.75243891582891;BASSA;FINAL;7;0;7;OK;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Netherlands_EersteDivisie;Netherlands_EersteDivisie
 2026-12-06;2026-12-06;Italy_SerieC_GironeA;17;Alcione Milano;Pergolettese;61.71510013050637;BASSA;FINAL;0;0;0;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Italy_SerieC_GironeA;Italy_SerieC_GironeA
