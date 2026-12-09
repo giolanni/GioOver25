@@ -30,13 +30,22 @@ jobs:
           cache: pip
       - name: Valida data
         env:
-          TARGET_DATE: ${{ inputs.target_date }}
-        run: python -c "from datetime import datetime; import os; datetime.strptime(os.environ['TARGET_DATE'],'%Y-%m-%d')"
+          RAW_TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          python - <<'PY' >> "$GITHUB_ENV"
+          import os
+          from datetime import datetime
+
+          raw = os.environ["RAW_TARGET_DATE"].strip()
+          try:
+              day = datetime.strptime(raw, "%Y-%m-%d").date()
+          except ValueError:
+              raise SystemExit("Data non valida. Usa il formato AAAA-MM-GG.")
+          print(f"TARGET_DATE={day.isoformat()}")
+          PY
       - name: Installa dipendenze
         run: pip install -r requirements.txt
       - name: Scarica partite e avvia Rank Matches
-        env:
-          TARGET_DATE: ${{ inputs.target_date }}
         shell: bash
         run: |
           python getmatches.py --date "$TARGET_DATE"
@@ -53,5 +62,5 @@ jobs:
             echo "Nessuna modifica da pubblicare."
             exit 0
           fi
-          git commit -m "Ranking manuale ${{ inputs.target_date }}"
+          git commit -m "Ranking manuale $TARGET_DATE"
           git push origin HEAD:v2-dev
