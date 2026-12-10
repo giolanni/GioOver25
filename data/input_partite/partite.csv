@@ -1,7 +1,6 @@
 ﻿LeagueId;MatchDate;Home;Away
 Algeria_Ligue1;2026-12-10;MC Alger;Setif
 SaudiArabia_ProfessionalLeague;2026-12-10;Abha;Al Riyadh
-SaudiArabia_ProfessionalLeague;2026-12-10;Al Faysaly;Al Khaleej
 SaudiArabia_ProfessionalLeague;2026-12-10;Al Diriyah;Al Fayha
 SaudiArabia_Division2;2026-12-10;Al Rawdah;Al Najoom
 SaudiArabia_Division2;2026-12-10;Al Sharq;Jubbah
@@ -11,10 +10,9 @@ SaudiArabia_Division2;2026-12-10;Al Loa;Al Hada
 SaudiArabia_Division2;2026-12-10;Jerash;Al Arabi
 SaudiArabia_Division2;2026-12-10;Al Entesar;Al Jubail
 Azerbaijan_FirstLeague;2026-12-10;Shimal;Moik Baku
-Azerbaijan_FirstLeague;2026-12-10;Khankendi;Gancabasar
 Bermuda_PremierLeague;2026-12-10;YMSC;North Village Rams
 Botswana_PremierLeague;2026-12-10;Matebele;Extension Gunners
-Camerun_EliteOne;2026-12-10;Aigle Moungo;Unisport Bafang
+CongoDr_Ligue1;2026-12-10;Etoile du Congo;AS Vita Club
 CongoDr_Ligue1;2026-12-10;Maniema;Etoile de Kivu
 CongoDr_Ligue1;2026-12-10;Mazembe;Sanga Balende
 Eswatini_SwaziMTNPremierLeague;2026-12-10;Green Mamba;Amawele
@@ -22,20 +20,14 @@ Eswatini_SwaziMTNPremierLeague;2026-12-10;Tabankulu;PPK Professionals
 Eswatini_SwaziMTNPremierLeague;2026-12-10;Young Buffaloes;Ubombo Sugar
 France_National;2026-12-10;Orleans;Caen
 India_ISL;2026-12-10;Kerala Blasters;SC Delhi
-India_ISL;2026-12-10;Chennaiyin;Churchill Brothers
 Indonesia_SuperLeague;2026-12-10;Persijap Jepara;Persita
 England_LeagueOne;2026-12-10;Leicester;Sheffield Wed
 Iraq_StarsLeague;2026-12-10;Al Musel;Ghaz Al Shamal
-Iraq_StarsLeague;2026-12-10;Al Golan;Karbala
 Israele_LigaAlefNorth;2026-12-10;Nof Hagalil;Araba
-Israele_LigaAlefSouth;2026-12-10;Jerusalem FC;Ironi Beit Shemesh
 Israele_LigaAlefSouth;2026-12-10;Maccabi Yavne;Ramat Hasharon
 Israele_LigaAlefSouth;2026-12-10;Hapoel Mahane Yehuda;Kfar Saba 1928
 Israele_LigaAlefSouth;2026-12-10;H. Herzliya;Hapoel Hadera
 Israele_LigaAlefSouth;2026-12-10;Tzeirei Tira;Nordia Jerusalem
-Kuwait_Division1;2026-12-10;Khaitan;Burgan
-Kuwait_Division1;2026-12-10;Sporty;Al Shamiya
-Kuwait_Division1;2026-12-10;Yarmouk;Ittihad Al-Shorta
 Libano_PremierLeague;2026-12-10;Al Akhaa Al Ahli;Al Riyadi Abbasiyah
 Liberia_LFAFirstDivision;2026-12-10;Wologizi;LISCR FC
 Liberia_LFAFirstDivision;2026-12-10;District 17;Black Man Warrior
@@ -46,6 +38,10 @@ Liberia_LFAFirstDivision;2026-12-10;Downtown;Fassell
 Liberia_LFAFirstDivision;2026-12-10;Freeport;Watanga
 Liberia_LFAFirstDivision;2026-12-10;Heaven Eleven;Paynesville
 Liberia_LFAFirstDivision;2026-12-10;Shaita;BEA Mountain
+Mauritania_Ligue1;2026-12-10;Kedia;Chemal
+Mauritania_Ligue1;2026-12-10;Nzeidane;Douane
+Mauritania_Ligue1;2026-12-10;Pompiers;SNIM
+Mauritania_Ligue1;2026-12-10;Tevragh-Zeina;Nouadhibou
 Montenegro_PrvaCrnogorskaLiga;2026-12-10;Decic;Arsenal Tivat
 Montenegro_PrvaCrnogorskaLiga;2026-12-10;Jezero;Mornar
 Poland_Division2;2026-12-10;Zawisza;Tychy
@@ -55,11 +51,9 @@ Serbia_SuperLiga;2026-12-10;Radnicki 1923;Partizan
 Serbia_PrvaLiga;2026-12-10;Borac 1926;Dubocica
 Serbia_PrvaLiga;2026-12-10;Graficar Beograd;Proleter 023
 Serbia_PrvaLiga;2026-12-10;Metalac;Vozdovac
-Seychelles_PremierLeague;2026-12-10;Foresters FC;Rovers
 Siria_PremierLeague;2026-12-10;Al Jaish;Damascus Al Ahli
 Siria_PremierLeague;2026-12-10;Qamishli;Homs Al Fidaa
 Tunisia_LigueProfessionnelle1;2026-12-10;Marsa;CS Sfaxien
 Turkey_1Lig;2026-12-10;Umraniyespor;Boluspor
-Uganda_PremierLeague;2026-12-10;Blacks Power;Kataka
 Uganda_PremierLeague;2026-12-10;Lugazi;UPDF
 Uganda_PremierLeague;2026-12-10;Vipers;Kampala City
