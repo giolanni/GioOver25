@@ -27,8 +27,8 @@ V20_FAMILY = [
     "v20plus", "v20defplus_v3", "v20defplus_v2", "v20defplus",
     "v20", "v20def", "v20select", "v20defselect",
 ]
-PERMISSIVE_EXCLUDED = {"v27", "v30", "veg90"}
-SPECIAL_ENGINES = ("v27", "v30", "veg90", "vg2.2", "vg2.6")
+PERMISSIVE_EXCLUDED = {"v27", "v28", "v30", "veg90"}
+SPECIAL_ENGINES = ("v27", "v28", "v30", "veg90", "vg2.2", "vg2.6")
 
 INK = colors.HexColor("#182230")
 MUTED = colors.HexColor("#667085")
@@ -475,6 +475,10 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
             "Over 2.5 molto selettivo: richiede forte attacco della squadra di casa "
             "(HomeAttack >=12.428) e almeno 2.20 gol subiti di media dall'ospite nelle ultime 5."
         ),
+        "v28": (
+            "Over 2.5 sperimentale: HomeAttack >=12.428 e almeno 3.00 gol subiti "
+            "di media dall'ospite nelle ultime 5; soglia da validare prospetticamente."
+        ),
         "v30": (
             "Over 2.5 specializzato negli storici giovani: lavora con maturita' 7-8 gare, "
             "forte tendenza Over recente e crescita dei gol fatti rispetto allo storico."
@@ -502,7 +506,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         )
         section(engine.upper(), _table(rows, styles, show_score=True), meta)
 
-    # Le sezioni BTTS vengono dopo tutti gli engine Over (V27, V30, VEG90).
+    # Le sezioni BTTS vengono dopo tutti gli engine Over (V27, V28, V30, VEG90).
     goal_rows = _vg1_rows(results_by_engine.get("vg1", []))
     section("GOL - VG1", _table(goal_rows, styles, vg1=True),
             _description("Engine dedicato al mercato GOL/BTTS. Score >65: giallo 65-67.9, arancio 68-71.9, verde >=72.",

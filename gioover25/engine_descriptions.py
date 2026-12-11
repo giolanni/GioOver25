@@ -25,6 +25,7 @@ DESCRIPTIONS = {
     "v26": "Modello Over 2.5 della famiglia V26.",
     "v26def": "V26 con penalizzazione delle difese forti.",
     "v27": "Modello sperimentale Over 2.5 V27.",
+    "v28": "Selezione sperimentale Over 2.5: HomeAttack >= 12.428 e gol subiti ospite ultime 5 >= 3.00.",
     "v30": "Modello Over 2.5 per campioni con storico giovane.",
     "v31": "Modello Over 2.5 per campioni con storico giovane.",
     "vg1": "Modello BTTS originale, fasce native invariate.",
