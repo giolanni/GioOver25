@@ -1,23 +1,15 @@
 ﻿LeagueId;MatchDate;Home;Away
 Albania_KategoriaePare;2026-12-11;Besa;Beselidhja Lezha
-Albania_KategoriaePare;2026-12-11;Flamurtari;Pogradeci
 Algeria_Ligue1;2026-12-11;USM Alger;Oran
 Algeria_Ligue2;2026-12-11;El Bayadh;Arba
-Algeria_Ligue2;2026-12-11;GC Mascara;ASM Oran
 Algeria_Ligue2;2026-12-11;Hussein Dey;Saida
 Algeria_Ligue2;2026-12-11;Khroub;Azazga
-Algeria_Ligue2;2026-12-11;Kolea;WA Mostaganem
 Algeria_Ligue2;2026-12-11;Mostaganem;Taghit
 Algeria_Ligue2;2026-12-11;Sidi Benali;JSM Tiaret
-Algeria_Ligue2;2026-12-11;Tlemcen;Harrach
-Algeria_Ligue2;2026-12-11;USM Blida;RC Kouba
-Angola_GirabolaLeague;2026-12-11;Interclube;Cabinda
 SaudiArabia_ProfessionalLeague;2026-12-11;Al Qadsiah;Al Fateh
-SaudiArabia_ProfessionalLeague;2026-12-11;Al Kholood;Al Hilal
 SaudiArabia_ProfessionalLeague;2026-12-11;Al-Ittihad FC;Al Ahli SC
 SaudiArabia_Division1;2026-12-11;Al Anwar;Al Okhdood
 SaudiArabia_Division1;2026-12-11;Al Ula;Al Jeel
-SaudiArabia_Division1;2026-12-11;Hajer;Al Orubah
 Australia_ALeague;2026-12-11;Adelaide United;Macarthur FC
 Australia_ALeague;2026-12-11;Perth Glory;Melbourne City
 Australia_AustralianChampionship;2026-12-11;Preston Lions;South Melbourne
@@ -28,8 +20,6 @@ Austria_2Liga;2026-12-11;First Vienna;SK Rapid II
 Austria_2Liga;2026-12-11;Voitsberg;BW Linz
 Azerbaijan_PremierLeague;2026-12-11;Shamakhi;Sumqayit
 Azerbaijan_PremierLeague;2026-12-11;Gabala;Kapaz
-Bahrain_PremierLeague;2026-12-11;Aali Club;Al Ahli Manama
-Bahrain_PremierLeague;2026-12-11;Al Najma;Al Ittifaq
 Bangladesh_BFL;2026-12-11;Bangladesh Police;Brothers U.
 Bangladesh_BFL;2026-12-11;Dhaka Wanderers;Chattogram
 Bangladesh_BFL;2026-12-11;Mohammedan;City Club
@@ -37,10 +27,7 @@ Belgium_JupilerProLeague;2026-12-11;Genk;Leuven
 Belgium_ChallengerProLeague;2026-12-11;Eupen;Gent U23
 Belgium_ChallengerProLeague;2026-12-11;Virton;RFC Liege
 Botswana_PremierLeague;2026-12-11;Centre Chiefs;Police XI
-BurkinaFaso_PremierLeague;2026-12-11;Sonabel Ouagadougou;CFFEB
-Camerun_EliteOne;2026-12-11;Stade Renard;Canon Yaounde
 Cipro_Division2;2026-12-11;Doxa;Achnas
-CongoDr_Ligue1;2026-12-11;Malole;Butras
 CongoDr_Ligue1;2026-12-11;Blessing;Don Bosco
 CongoDr_Ligue1;2026-12-11;Lubumbashi Sport;Simba
 CongoDr_Ligue1;2026-12-11;Tanganyika;Manika
@@ -91,7 +78,6 @@ Indonesia_Championship_West;2026-12-11;PSIS Semarang;Persiku Kudus
 England_Championship;2026-12-11;Bolton;Wrexham
 England_NPLPremierDivision;2026-12-11;Curzon Ashton;Cleethorpes
 Iraq_StarsLeague;2026-12-11;Al Karkh;Al Minaa
-Iraq_StarsLeague;2026-12-11;Duhok;Naft Missan
 Iraq_StarsLeague;2026-12-11;Al Karma;Al Talaba
 NorthernIreland_NIFLPremiership;2026-12-11;Bangor FC;Linfield
 NorthernIreland_NIFLChampionship;2026-12-11;Institute;Rathfriland
@@ -156,9 +142,7 @@ Poland_Division1;2026-12-11;Arka;Odra Opole
 Portugal_LigaPortugal;2026-12-11;Academico Viseu;Arouca
 Portugal_Liga3_SerieB;2026-12-11;Mafra;Lusitano GC
 Qatar_QSL2;2026-12-11;Al Bidda;Al Waab
-Qatar_QSL2;2026-12-11;Al Mesaimeer;Al Khor
 Romania_Superliga;2026-12-11;U. Cluj;CFR Cluj
-Romania_Liga2;2026-12-11;CS Din. Bucuresti;Cetatea Suceava
 Romania_Liga3Seria1;2026-12-11;Adjud;FC Bacau 2
 Romania_Liga3Seria1;2026-12-11;Aerostar;Ceahlaul
 Romania_Liga3Seria1;2026-12-11;CSM Vaslui;V. Onesti
@@ -195,7 +179,6 @@ Romania_Liga3Seria8;2026-12-11;Viitorul Cluj;Baia Mare
 SanMarino_CampionatoSammarinese;2026-12-11;Juvenes/Dogana;San Marino Academy U22
 Scotland_Championship;2026-12-11;Arbroath;Partick Thistle
 Seychelles_PremierLeague;2026-12-11;Anse Reunion;Cote d'Or
-Seychelles_PremierLeague;2026-12-11;Bel Air;Bazar Brothers
 SierraLeone_PremierLeague;2026-12-11;Bai Bureh Warriors;Old Edwardians
 SierraLeone_PremierLeague;2026-12-11;Wilberforce Strikers;Ports Authority
 Siria_PremierLeague;2026-12-11;Al Karamah;Al Taliya
