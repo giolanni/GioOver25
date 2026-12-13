@@ -4,7 +4,6 @@ Kyrgyzstan_PremierLiga;16;2026-07-07;Asia Talas;Abdysh-Ata;POSTICIPATA;
 Bhutan_PremierLeague;9;2026-07-08;Paro;Tensung;POSTICIPATA;
 Kyrgyzstan_PremierLiga;16;2026-07-08;Alga;Dordoi Bishkek;POSTICIPATA;
 Austria_Oberosterreich;?;2026-08-07;Ostermiething;Union Unis Gschwandt;POSTICIPATA;
-Wales_CymruSouth;?;2026-08-15;Ynyshir Albions;Aberystwyth;POSTICIPATA;
 Poland_Ekstraklasa;?;2026-08-16;Jagiellonia;Pogon Szczecin;POSTICIPATA;
 Poland_Ekstraklasa;?;2026-08-16;Plock;Lech;POSTICIPATA;
 Estonia_EsiliigaB;?;2026-08-16;Legion;Tammeka U21;POSTICIPATA;
@@ -18,7 +17,6 @@ Wales_CymruNorth;3;2026-08-22;Caersws;Newtown;POSTICIPATA;
 Wales_CymruSouth;;2026-08-28;Treowen;Cardiff Draconians;POSTICIPATA;
 NorthernIreland_NIFLPremiership;;2026-08-29;Ballymena;Larne;POSTICIPATA;
 Norway_3rdDivision_Group5;18;2026-08-21;Skjetten;Skjervoey;POSTICIPATA;
-Wales_CymruSouth;;2026-08-31;Cardiff Draconians;Pontardawe;POSTICIPATA;
 Wales_CymruSouth;;2026-08-31;Newport City;Pure Swansea;POSTICIPATA;
 Wales_CymruSouth;;2026-09-05;Pontardawe;Caerau Ely;POSTICIPATA;
 Wales_CymruSouth;;2026-09-05;Ynyshir Albions;Pontypridd;POSTICIPATA;
@@ -84,7 +82,6 @@ Germany_Oberliga_Westfalen;;2026-10-25;ASC 09 Dortmund;Westfalia Kinderhaus;POST
 Wales_CymruSouth;;2026-10-24;Baglan Dragons;Aberystwyth;POSTICIPATA;
 Wales_CymruSouth;;2026-10-24;Pontardawe;Ynyshir Albions;POSTICIPATA;
 Wales_CymruNorth;;2026-10-24;Bangor 1876;Ruthin;POSTICIPATA;
-Wales_CymruNorth;;2026-10-24;Penrhyncoch;Mold Alexandra;POSTICIPATA;
 Germany_Regionalliga_Bayern;;2026-10-24;Bayern II;Vilzing;POSTICIPATA;
 Germany_Oberliga_SchleswigHolstein;;2026-10-24;PSV Neumunster;Kiel II;POSTICIPATA;
 Germany_Oberliga_Niedersachsen;;2026-10-24;Luneburger Hansa;BSV Rehden;POSTICIPATA;
@@ -497,9 +494,25 @@ Kenya_PremierLeague;;2026-12-11;Nairobi United;Migori;POSTICIPATA;
 Kenya_PremierLeague;;2026-12-11;Posta Rangers;Mara Sugar;POSTICIPATA;
 Romania_Liga3Seria1;;2026-12-11;Aerostar;Ceahlaul;POSTICIPATA;
 AntiguaBarbuda_ABFAPremierLeague;;2026-12-11;Aston Villa;Grenades;POSTICIPATA;
-Eswatini_SwaziMTNPremierLeague;12;2026-12-11;Manzini Sea Birds;Moneni Pirates;NOT_FOUND;Rinvio presunto: assente dai risultati importati
 Bolivia_DivisionProfesional;36;2026-12-11;The Strongest;Guabira;NOT_FOUND;Rinvio presunto: assente dai risultati importati
 CongoDr_Ligue1;13;2026-12-11;Tanganyika;Manika;NOT_FOUND;Rinvio presunto: assente dai risultati importati
-Mali_PremiereDivision;8;2026-12-11;Foot Elite;Onze Createurs;NOT_FOUND;Rinvio presunto: assente dai risultati importati
 Bolivia_DivisionProfesional;36;2026-12-11;Aurora;Blooming;NOT_FOUND;Rinvio presunto: assente dai risultati importati
-CongoDr_Ligue1;;2026-12-11;Malole;Butras;NOT_FOUND;Rinvio presunto: assente dai risultati importati
+Albania_KategoriaePare;;2026-12-12;Korabi Peshkopi;Kukesi;POSTICIPATA;
+AntiguaBarbuda_ABFAPremierLeague;;2026-12-12;Aston Villa;Green City;POSTICIPATA;
+Botswana_PremierLeague;;2026-12-12;Prisons XI Gaborone;Jwaneng Galaxy;POSTICIPATA;
+Germany_Regionalliga_Nord;;2026-12-12;Phonix Lubeck;VfB Oldenburg;POSTICIPATA;
+Germany_Regionalliga_Nordost;;2026-12-12;RSV Eintracht;Jena;POSTICIPATA;
+Germany_Regionalliga_West;;2026-12-12;FC Gutersloh;Colonia II;POSTICIPATA;
+Germany_Regionalliga_West;;2026-12-12;Wiedenbruck;Westfalia Rhynern;POSTICIPATA;
+Germany_Oberliga_NOFV_Sud;;2026-12-12;Auerbach;Halberstadt;POSTICIPATA;
+Germany_Oberliga_NOFV_Sud;;2026-12-12;Einheit Wernigerode;Meuselwitz;POSTICIPATA;
+England_SouthernLeaguePremierSouth;;2026-12-12;Uxbridge;Frome;POSTICIPATA;
+Israele_LigaAlefNorth;;2026-12-12;Tzeirey Um El Fahem;MS Tira;POSTICIPATA;
+Romania_Liga3Seria4;;2026-12-12;Agricola Borcea;Gloria Baneasa;POSTICIPATA;
+Spain_PrimeraRFEFGroup1;;2026-12-12;Zamora;Barakaldo;POSTICIPATA;
+Ukraine_PremierLeague;;2026-12-12;Kudrivka;Shakhtar;POSTICIPATA;
+Aruba_DivisiondiHonor;;2026-12-12;River Plate;Sporting;POSTICIPATA;
+Nigeria_NNL;6;2026-12-12;Daurama;Jigawa Golden Stars;NOT_FOUND;Rinvio presunto: assente dai risultati importati
+Nigeria_NNL;6;2026-12-12;Eko United;Godswill Akpabio;NOT_FOUND;Rinvio presunto: assente dai risultati importati
+Suriname_SML;;2026-12-12;Voorwaarts;SV Transvaal;NOT_FOUND;Rinvio presunto: assente dai risultati importati
+SaudiArabia_Division1;;2026-12-12;Al Saqer;Al Zulfi;NOT_FOUND;Rinvio presunto: assente dai risultati importati
