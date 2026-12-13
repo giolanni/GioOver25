@@ -152,6 +152,23 @@ def _match(row: dict) -> str:
     return f"{row.get('Home','')} - {row.get('Away','')}"
 
 
+def _v27_sort_key(row: dict):
+    """ALTA, poi MEDIA; in ogni fascia gol subiti ospite e HomeAttack decrescenti."""
+    band = str(row.get("Band", "") or "").strip().upper()
+    if band == "ALTA" or band.startswith("IMM-ALTA-"):
+        priority = 0
+    elif band == "MEDIA" or band.startswith("IMM-MEDIA-"):
+        priority = 1
+    else:
+        priority = 2
+    # Il dato di gol subiti e' salvato nel Reason del ranking/storico.
+    match = re.search(r"\bAwayGA5\s*=\s*([0-9]+(?:[.,][0-9]+)?)", str(row.get("Reason", "") or ""), re.IGNORECASE)
+    away_ga = float(match.group(1).replace(",", ".")) if match else -1.0
+    attack = _num(row.get("HomeAttackScore"), default=-1.0)
+    return (priority, -away_ga, -attack, str(row.get("LeagueId", "")),
+            str(row.get("Home", "")), str(row.get("Away", "")))
+
+
 def _display_band(row: dict, *, preserve_media=False) -> str:
     band = str(row.get("Band", "") or "")
     score = _num(row.get("Score"))
@@ -501,6 +518,8 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
     }
     for engine in SPECIAL_ENGINES:
         rows = results_by_engine.get(engine, [])
+        if engine == "v27":
+            rows = sorted(rows, key=_v27_sort_key)
         market = "BTTS" if engine.startswith("vg") else "Over25"
         meta = _description(
             special_descriptions[engine],

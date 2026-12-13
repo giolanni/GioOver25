@@ -314,6 +314,8 @@ def generate_results_report(day:date):
               and (minimum is None or _num(r.get("Score"))>minimum)]
         if exclude:
             rows=[r for r in rows if matchkey(r) not in exclude]
+        if engine=="v27":
+            rows=sorted(rows,key=dr._v27_sort_key)
         section(f"{title} - {engine}",_results_with_summary(rows,market,styles,include_media=engine=="v27"))
         if rows:
             story.extend([dr._p(engine_description(engine),styles["meta"]),Spacer(1,2*mm)])
