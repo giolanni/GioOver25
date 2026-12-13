@@ -85,7 +85,6 @@ def leaderboard(day,market,weekly=False):
         if not folder.is_dir():continue
         engine=folder.name
         if market=="BTTS" and not engine.startswith("vg"):continue
-        if market=="Over25" and engine.startswith("vg"):continue
         unique={}
         for r in dr._history(engine):
             d=dr._parse_date(r.get("MatchDate"))
@@ -113,7 +112,6 @@ def perfect_days_leaderboard(day,market):
         if not folder.is_dir():continue
         engine=folder.name
         if market=="BTTS" and not engine.startswith("vg"):continue
-        if market=="Over25" and engine.startswith("vg"):continue
         unique={}
         for r in dr._history(engine):
             d=dr._parse_date(r.get("MatchDate"))
@@ -172,6 +170,7 @@ def _engine_legend(market,styles):
             "Suffisso def: variante con penalizzazione delle difese forti.",
             "V30 / V31: engine dedicati a campioni con storico giovane.",
             "Altri V*: versioni autonome del ranking Over 2.5.",
+            "VG: selezioni BTTS valutate qui anche sul risultato Over 2.5.",
         ]
     return dr._p("Legenda engine - "+" | ".join(lines),styles["meta"])
 
