@@ -1046,7 +1046,7 @@ def _rank_rows(
 
             if (
                 getattr(engine, "SELECTION_ONLY", False)
-                and base_band != "ALTA"
+                and base_band not in getattr(engine, "SELECTION_BANDS", ("ALTA",))
             ):
                 continue
 

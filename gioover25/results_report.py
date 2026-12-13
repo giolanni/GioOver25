@@ -186,7 +186,7 @@ def _gs1_order(rows):
         matchkey(r)))
 
 
-def _results_table(rows,market,styles,gs1=False,ticket_keys=None):
+def _results_table(rows,market,styles,gs1=False,ticket_keys=None,preserve_media=False):
     ticket_keys=ticket_keys or set()
     headers=["Ora","Lega","Partita","Score","Fascia","Ris.","Esito"]
     times=kickoff_times.index()
@@ -198,7 +198,7 @@ def _results_table(rows,market,styles,gs1=False,ticket_keys=None):
         data.append([kickoff_times.kickoff(r,times) or "-",dr._p(r.get("LeagueId",""),styles["cell"]),
                      dr._p(dr._match(r),styles["cell_bold"]),
                      dr._p((f"{_num(r.get('MinOverRateFull')):.3f} / {_num(r.get('DeltaGA')):+.3f}" if gs1 else str(r.get("Score","") or "N/D")),styles["cell"]),
-                     dr._p(("OSSERVAZIONE" if gs1 and str(r.get("Band","")).startswith(("PROX-","NEAR")) else dr._display_band(r)),styles["cell"]),
+                     dr._p(("OSSERVAZIONE" if gs1 and str(r.get("Band","")).startswith(("PROX-","NEAR")) else dr._display_band(r, preserve_media=preserve_media)),styles["cell"]),
                      score,outcome if outcome in ("OK","KO") else "ATTESA"])
     if len(data)==1:return dr._p("NESSUN PRONOSTICO",styles["empty"])
     table=Table(data,colWidths=[13*mm,28*mm,57*mm,29*mm,23*mm,12*mm,13*mm],repeatRows=1)
@@ -215,7 +215,7 @@ def _results_table(rows,market,styles,gs1=False,ticket_keys=None):
     table.setStyle(TableStyle(commands))
     return table
 
-def _results_summary(rows, market, styles, gs1=False):
+def _results_summary(rows, market, styles, gs1=False, include_media=False):
     """GS1: all proposals and each populated band; other engines: ALTA separately."""
     def summary(label, group):
         outcomes = [str(r.get("Outcome" if gs1 else market, "") or "").strip().upper()
@@ -225,7 +225,7 @@ def _results_summary(rows, market, styles, gs1=False):
         text = f"Totale {label} {len(group)}  |  OK {ok}  |  KO {ko}"
         if pending:
             text += f"  |  In attesa {pending}"
-        if gs1:
+        if gs1 or include_media:
             pct = f"{100 * ok / (ok + ko):.2f}%".replace(".", ",") if ok + ko else "N/D"
             text += f"  |  % OK {pct}"
         return text
@@ -248,17 +248,19 @@ def _results_summary(rows, market, styles, gs1=False):
         high = [r for r in rows if band(r) == "ALTA"]
         immature = [r for r in rows if band(r).startswith("IMM-ALTA-")]
         labels = [summary("ALTA", high)]
+        if include_media:
+            labels.append(summary("MEDIA", [r for r in rows if band(r) == "MEDIA"]))
         if immature:
             labels.append(summary("IMM-ALTA", immature))
     return [dr._p(label, styles["meta_stats"]) for label in labels]
 
 
-def _results_with_summary(rows, market, styles, gs1=False, ticket_keys=None):
+def _results_with_summary(rows, market, styles, gs1=False, ticket_keys=None, include_media=False):
     if not rows:
         return dr._p("NESSUN PRONOSTICO", styles["empty"])
-    return [*_results_summary(rows, market, styles, gs1=gs1),
+    return [*_results_summary(rows, market, styles, gs1=gs1, include_media=include_media),
             Spacer(1, 1.5*mm),
-            _results_table(rows, market, styles, gs1=gs1, ticket_keys=ticket_keys)]
+            _results_table(rows, market, styles, gs1=gs1, ticket_keys=ticket_keys, preserve_media=include_media)]
 
 def _ranking_table(rows,styles):
     if not rows:return dr._p("Nessun esito ALTA definitivo.",styles["empty"])
@@ -312,7 +314,7 @@ def generate_results_report(day:date):
               and (minimum is None or _num(r.get("Score"))>minimum)]
         if exclude:
             rows=[r for r in rows if matchkey(r) not in exclude]
-        section(f"{title} - {engine}",_results_with_summary(rows,market,styles))
+        section(f"{title} - {engine}",_results_with_summary(rows,market,styles,include_media=engine=="v27"))
         if rows:
             story.extend([dr._p(engine_description(engine),styles["meta"]),Spacer(1,2*mm)])
     engine_section("ALGORITMO CAUTO",cautious,minimum=70)

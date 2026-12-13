@@ -152,9 +152,11 @@ def _match(row: dict) -> str:
     return f"{row.get('Home','')} - {row.get('Away','')}"
 
 
-def _display_band(row: dict) -> str:
+def _display_band(row: dict, *, preserve_media=False) -> str:
     band = str(row.get("Band", "") or "")
     score = _num(row.get("Score"))
+    if preserve_media:
+        return band
     if band == "MEDIA" and score > 70:
         return "MEDIA-ALTA"
     if band.startswith("IMM-MEDIA-") and score > 70:
@@ -199,7 +201,7 @@ def _p(text, style):
     return Paragraph(safe, style)
 
 
-def _table(rows: list[dict], styles, *, show_score=True, gs1=False, vg1=False):
+def _table(rows: list[dict], styles, *, show_score=True, gs1=False, vg1=False, preserve_media=False):
     if not rows:
         return _p("NESSUN PRONOSTICO OGGI", styles["empty"])
 
@@ -222,7 +224,7 @@ def _table(rows: list[dict], styles, *, show_score=True, gs1=False, vg1=False):
             _p(r.get("LeagueId"), styles["cell"]),
             _p(_match(r), styles["cell_bold"]),
             f"{_num(r.get('Score')):.1f}",
-            _p(_display_band(r), styles["cell_bold"]),
+            _p(_display_band(r, preserve_media=preserve_media), styles["cell_bold"]),
         ] for r in rows]
         widths = [13*mm, 35*mm, 82*mm, 18*mm, 27*mm]
     else:
@@ -231,7 +233,7 @@ def _table(rows: list[dict], styles, *, show_score=True, gs1=False, vg1=False):
             kickoff_times.kickoff(r, times) or "-",
             _p(r.get("LeagueId"), styles["cell"]),
             _p(_match(r), styles["cell_bold"]),
-            _p(_display_band(r), styles["cell_bold"]),
+            _p(_display_band(r, preserve_media=preserve_media), styles["cell_bold"]),
         ] for r in rows]
         widths = [13*mm, 37*mm, 98*mm, 27*mm]
 
@@ -473,7 +475,8 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
     special_descriptions = {
         "v27": (
             "Over 2.5 molto selettivo: richiede forte attacco della squadra di casa "
-            "(HomeAttack >=12.428) e almeno 2.20 gol subiti di media dall'ospite nelle ultime 5."
+            "(HomeAttack >=12.428) e almeno 2.20 gol subiti di media dall'ospite nelle ultime 5. "
+            "MEDIA sperimentale: HomeAttack >=11 e gol subiti ospite >=1.70."
         ),
         "v28": (
             "Over 2.5 sperimentale: HomeAttack >=12.428 e almeno 3.00 gol subiti "
@@ -501,10 +504,10 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         market = "BTTS" if engine.startswith("vg") else "Over25"
         meta = _description(
             special_descriptions[engine],
-            _performance(engine, report_date, market=market, selected_only=engine in {"vg2.2", "vg2.6"}),
+            _performance(engine, report_date, market=market, selected_only=engine in {"v27", "vg2.2", "vg2.6"}),
             styles,
         )
-        section(engine.upper(), _table(rows, styles, show_score=True), meta)
+        section(engine.upper(), _table(rows, styles, show_score=True, preserve_media=engine == "v27"), meta)
 
     # Le sezioni BTTS vengono dopo tutti gli engine Over (V27, V28, V30, VEG90).
     goal_rows = _vg1_rows(results_by_engine.get("vg1", []))

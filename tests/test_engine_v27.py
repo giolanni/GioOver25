@@ -43,7 +43,7 @@ def test_v27_rejects_below_home_attack_threshold(monkeypatch):
         away_ga_last5=2.20,
     )
 
-    assert result.band == "BASSA"
+    assert result.band == "MEDIA"
 
 
 def test_v27_rejects_below_away_ga_threshold(monkeypatch):
@@ -55,7 +55,15 @@ def test_v27_rejects_below_away_ga_threshold(monkeypatch):
         away_ga_last5=2.19,
     )
 
-    assert result.band == "BASSA"
+    assert result.band == "MEDIA"
+
+
+def test_v27_media_at_thresholds_and_below(monkeypatch):
+    monkeypatch.setattr(v27.v26, "calculate_score", lambda *_: _base(11.0))
+    assert v27.calculate_score(object(), object(), away_ga_last5=1.7).band == "MEDIA"
+    assert v27.calculate_score(object(), object(), away_ga_last5=1.699).band == "BASSA"
+    monkeypatch.setattr(v27.v26, "calculate_score", lambda *_: _base(10.999))
+    assert v27.calculate_score(object(), object(), away_ga_last5=2.2).band == "BASSA"
 
 
 def test_v27_rejects_missing_recent_away_ga(monkeypatch):
