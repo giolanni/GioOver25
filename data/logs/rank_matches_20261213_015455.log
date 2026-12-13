@@ -1,0 +1,7 @@
+[ARCHIVE] data\output_ranking\v27\ranking_v27.csv -> data\output_ranking\v27\old_ranking\ranking_v27_20261213_015455.csv
+[ARCHIVE] v27: 1 ranking archiviati.
+[v27] Ranking generato: C:\Users\GioAsus\repos\GioOver25\data\output_ranking\v27\ranking_v27.csv
+[v27] Storico ranking aggiornato. Nuove previsioni: 16
+[GS1-OVER] ALTA=1 MEDIA=3 nuove_storico=0 output=data\output_gs1_over\ranking_gs1_over.csv
+[GS1-NEAR] {'OSSERVAZIONE': 3} nuove_storico=0 output=data\output_gs1_over\ranking_gs1_over_near.csv
+[ARCHIVE] Copia input: data\input_partite\partite.csv -> data\input_partite\oldmatches\partite_2026_12_13_015510.csv
