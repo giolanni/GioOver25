@@ -48,7 +48,7 @@ Germany_Regionalliga_Nord;;2026-10-03;Norderstedt;Bremer;POSTICIPATA;
 Germany_Regionalliga_Nord;;2026-10-03;Delmenhorst;St. Pauli II;POSTICIPATA;
 Germany_Oberliga_Niedersachsen;;2026-10-21;Drochtersen/Assel II;Luneburger Hansa;POSTICIPATA;
 Germany_Oberliga_Niedersachsen;;2026-10-28;Hemmingen;Egestorf-Langreder;POSTICIPATA;
-Germany_Oberliga_Niedersachsen;;2026-10-04;Hildesheim;Wilhelmshaven;POSTICIPATA;
+Germany_Oberliga_Niedersachsen;;2026-12-13;Hildesheim;Wilhelmshaven;POSTICIPATA;
 Russia_FNL;;2026-10-04;Irkutsk;Cherepovets;POSTICIPATA;
 Montenegro_PrvaCrnogorskaLiga;;2026-10-08;Arsenal Tivat;Decic;POSTICIPATA;
 Russia_FNL;;2026-10-10;Dynamo SPB;Irkutsk;POSTICIPATA;
@@ -67,7 +67,6 @@ England_SouthernLeaguePremierSouth;;2026-10-17;Sholing;Uxbridge;POSTICIPATA;
 Bosnia_WWINLigaBiH;;2026-10-18;Velez Mostar;Borac Banja Luka;POSTICIPATA;
 Germany_Regionalliga_Nord;;2026-10-18;Norderstedt;Eimsbutteler;POSTICIPATA;
 Germany_Oberliga_Hamburg;;2026-10-18;Pinneberg;Dassendorf;POSTICIPATA;
-Germany_Oberliga_Hamburg;;2026-10-18;Tesla Hamburg;Harksheide;POSTICIPATA;
 Germany_Oberliga_SchleswigHolstein;14;2026-10-17;Nordmark Satrup;Kilia Kiel;POSTICIPATA;
 England_SouthernLeaguePremierCentral;;2026-10-19;Redditch;Worcester;POSTICIPATA;
 England_SouthernLeaguePremierCentral;;2026-10-20;Alvechurch;Bromsgrove;POSTICIPATA;
@@ -77,7 +76,7 @@ Wales_CymruPremier;;2026-10-23;Holywell;Penybont;POSTICIPATA;
 Ukraine_PershaLiga;;2026-10-23;FC Chernihiv;Ahrobiznes Volochysk;POSTICIPATA;
 Germany_Regionalliga_Nord;;2026-10-25;Schoningen;VfB Lubeck;POSTICIPATA;
 Germany_Oberliga_SchleswigHolstein;;2026-10-25;Eichede;Nordmark Satrup;POSTICIPATA;
-Germany_Oberliga_Niedersachsen;;2026-10-25;Egestorf-Langreder;Vorsfelde;POSTICIPATA;
+Germany_Oberliga_Niedersachsen;;2026-12-13;Egestorf-Langreder;Vorsfelde;POSTICIPATA;
 Germany_Oberliga_Westfalen;;2026-10-25;ASC 09 Dortmund;Westfalia Kinderhaus;POSTICIPATA;
 Wales_CymruSouth;;2026-10-24;Baglan Dragons;Aberystwyth;POSTICIPATA;
 Wales_CymruSouth;;2026-10-24;Pontardawe;Ynyshir Albions;POSTICIPATA;
@@ -452,14 +451,12 @@ Germany_Oberliga_Westfalen;;2026-11-29;Maaslingen;TuS Hordel;POSTICIPATA;
 Germany_Oberliga_Westfalen;;2026-11-29;Ennepetal;Lippstadt;POSTICIPATA;
 Germany_Oberliga_Hessen;;2026-11-29;Pohlheim;Eddersheim;POSTICIPATA;
 Germany_Oberliga_RheinlandPfalzSaar;;2026-11-29;Elversberg II;Hertha Wiesbach;POSTICIPATA;
-Giamaica_PremierLeague;;2026-11-29;Treasure Beach;Mount Pleasant;POSTICIPATA;
 Netherlands_EersteDivisie;;2026-11-29;FC Volendam;Eindhoven;POSTICIPATA;
 Poland_Division2;;2026-11-29;Bielsko-Biala;Z. Gora;POSTICIPATA;
 Poland_Division2;;2026-11-29;Kleczew;Zawisza;POSTICIPATA;
 CzechRepublic_ChNL;;2026-11-29;Ostrava B;Kladno;POSTICIPATA;
 Suriname_SML;;2026-11-29;Flora;Coronie Boys;POSTICIPATA;
 Uganda_BigLeague;;2026-11-29;Buwambo;Paidha Black Angels;POSTICIPATA;
-Giamaica_PremierLeague;;2026-11-29;Tivoli;Portmore;POSTICIPATA;
 Suriname_SML;;2026-11-29;Voorwaarts;Robinhood;POSTICIPATA;
 Tanzania_LigiKuuBara;14;2026-11-29;Geita Gold;Coastal Union;NOT_FOUND;Rinvio presunto: assente dai risultati importati
 Nigeria_NNL;;2026-11-29;Ekiti United;Khairu;NOT_FOUND;Rinvio presunto: assente dai risultati importati
@@ -512,7 +509,22 @@ Romania_Liga3Seria4;;2026-12-12;Agricola Borcea;Gloria Baneasa;POSTICIPATA;
 Spain_PrimeraRFEFGroup1;;2026-12-12;Zamora;Barakaldo;POSTICIPATA;
 Ukraine_PremierLeague;;2026-12-12;Kudrivka;Shakhtar;POSTICIPATA;
 Aruba_DivisiondiHonor;;2026-12-12;River Plate;Sporting;POSTICIPATA;
-Nigeria_NNL;6;2026-12-12;Daurama;Jigawa Golden Stars;NOT_FOUND;Rinvio presunto: assente dai risultati importati
 Nigeria_NNL;6;2026-12-12;Eko United;Godswill Akpabio;NOT_FOUND;Rinvio presunto: assente dai risultati importati
 Suriname_SML;;2026-12-12;Voorwaarts;SV Transvaal;NOT_FOUND;Rinvio presunto: assente dai risultati importati
 SaudiArabia_Division1;;2026-12-12;Al Saqer;Al Zulfi;NOT_FOUND;Rinvio presunto: assente dai risultati importati
+CostaDAvorio_Ligue1;;2026-12-13;Bouake;Agboville;POSTICIPATA;
+CostaDAvorio_Ligue1;;2026-12-13;Tchologo;Zoman;POSTICIPATA;
+Germany_Regionalliga_Nord;;2026-12-13;St. Pauli II;Delmenhorst;POSTICIPATA;
+Germany_Regionalliga_Nordost;;2026-12-13;Altglienicke;Babelsberg;POSTICIPATA;
+Germany_Regionalliga_Nordost;;2026-12-13;Tasmania Berlin;Erfurt;POSTICIPATA;
+Germany_Oberliga_NOFV_Nord;;2026-12-13;Berliner AK 07;Siedenbollentin;POSTICIPATA;
+Germany_Oberliga_NOFV_Nord;;2026-12-13;Hertha Zehlendorf;TB Berlin;POSTICIPATA;
+Germany_Oberliga_NOFV_Nord;;2026-12-13;Neustrelitz;Hansa Rostock II;POSTICIPATA;
+Germany_Oberliga_NOFV_Nord;;2026-12-13;Stendal;Makkabi Berlin;POSTICIPATA;
+Germany_Oberliga_NOFV_Sud;;2026-12-13;Dresden II;1.FC Frankfurt;POSTICIPATA;
+Germany_Oberliga_NOFV_Sud;;2026-12-13;Einheit Rudolstadt;Halle;POSTICIPATA;
+Germany_Oberliga_NOFV_Sud;;2026-12-13;Krieschow;Weissenfels;POSTICIPATA;
+Germany_Oberliga_Westfalen;;2026-12-13;Erkenschwick;Lippstadt;POSTICIPATA;
+Germany_Oberliga_Niederrhein;;2026-12-13;Dingden;Uerdingen;POSTICIPATA;
+CzechRepublic_1Liga;;2026-12-13;Jablonec;Bohemians;POSTICIPATA;
+Ukraine_PremierLeague;;2026-12-13;Livyi Bereg;Dyn. Kyiv;POSTICIPATA;
