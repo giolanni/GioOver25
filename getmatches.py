@@ -25,6 +25,7 @@ def parser(description):
     g.add_argument("--today", action="store_true")
     g.add_argument("--tomorrow", action="store_true")
     p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--require-matches", action="store_true", help="Termina con errore se nessuna partita viene acquisita.")
     return p
 
 def main():
@@ -38,6 +39,8 @@ def main():
     print(f"[GETMATCHES] {target}: {len(matches)} partite finali")
     if not matches and not args.dry_run:
         print(f"[WARN] 0 righe ottenute: {output.name} NON viene sovrascritto.")
+        if args.require_matches:
+            raise SystemExit("Nessuna partita acquisita: ranking interrotto.")
         return
     if not args.dry_run:
         write_csv(output, "rank", matches)
