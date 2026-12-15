@@ -1,5 +1,6 @@
 import unittest
-from datetime import datetime
+from datetime import date, datetime
+from io import StringIO
 from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
@@ -45,6 +46,34 @@ class SofaScoreFallbackTests(unittest.TestCase):
         with patch.object(sofascore, 'get_json', side_effect=fake):
             with self.assertRaises(RuntimeError):
                 sofascore.fetch_day('2026-09-12')
+
+    def test_next_and_fallback_404_preserve_last_with_coverage_warning(self):
+        today = date.today().isoformat()
+        match = self.event(10, 25914, today)
+        def fake(url):
+            if url.endswith('/seasons'):
+                return {'seasons':[{'id':91326, 'year':today[:4]}]}
+            if '/events/last/' in url:
+                return {'events':[match], 'hasNextPage':False}
+            raise sofascore.SofaScoreHTTPError(404, url)
+        capture = StringIO()
+        with patch.object(sofascore, 'get_json', side_effect=fake), patch('sys.stdout', capture):
+            self.assertEqual(sofascore.fetch_day(today), [match])
+        self.assertIn('copertura della data richiesta potrebbe essere incompleta', capture.getvalue())
+        self.assertIn('Gare future non verificabili', capture.getvalue())
+
+    def test_next_failure_without_matches_is_not_silently_complete(self):
+        today = date.today().isoformat()
+        def fake(url):
+            if url.endswith('/seasons'):
+                return {'seasons':[{'id':91326, 'year':today[:4]}]}
+            if '/events/last/' in url:
+                return {'events':[], 'hasNextPage':False}
+            raise sofascore.SofaScoreHTTPError(404, url)
+        capture = StringIO()
+        with patch.object(sofascore, 'get_json', side_effect=fake), patch('sys.stdout', capture):
+            self.assertEqual(sofascore.fetch_day(today), [])
+        self.assertIn('potrebbe essere incompleta', capture.getvalue())
 
 
 if __name__ == '__main__':

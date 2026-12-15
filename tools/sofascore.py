@@ -129,10 +129,12 @@ def fetch_season_events(season_id: int, direction: str):
 
 def fetch_day(day: str):
     target = date.fromisoformat(day)
+    last_events = None
     try:
         season_id = get_season_id(target.year)
-        # Non usare dati parziali se una delle due richieste fallisce.
-        events = fetch_season_events(season_id, "last")
+        # Conserva i dati storici se la richiesta delle gare future fallisce.
+        last_events = fetch_season_events(season_id, "last")
+        events = list(last_events)
         if target >= date.today():
             events += fetch_season_events(season_id, "next")
     except SofaScoreHTTPError as exc:
@@ -147,6 +149,15 @@ def fetch_day(day: str):
             try:
                 data = get_json(f"{API}/sport/football/scheduled-events/{feed_date.isoformat()}")
             except SofaScoreHTTPError as fallback_exc:
+                if last_events is not None and "/events/next/" in exc.url:
+                    events = last_events
+                    print(
+                        f"[SOFASCORE WARN] Gare future non verificabili ({exc}); "
+                        f"calendario alternativo non disponibile ({fallback_exc}). "
+                        "Uso solo le gare gia' presenti nello storico della stagione: "
+                        "la copertura della data richiesta potrebbe essere incompleta."
+                    )
+                    break
                 raise RuntimeError(
                     f"Richiesta stagione fallita ({exc}); anche il calendario alternativo "
                     f"non e' disponibile ({fallback_exc})."
@@ -158,7 +169,8 @@ def fetch_day(day: str):
                 unique_tournament = tournament.get("uniqueTournament") or {}
                 if str(unique_tournament.get("id", "")) == str(KOLMONEN_TOURNAMENT_ID):
                     events.append(event)
-        print(f"[SOFASCORE] Calendario alternativo: {len(events)} eventi Kolmonen nei feed consultati.")
+        else:
+            print(f"[SOFASCORE] Calendario alternativo: {len(events)} eventi Kolmonen nei feed consultati.")
 
     found = {}
     for event in events:
