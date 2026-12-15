@@ -165,7 +165,8 @@ def sofascore_matches(target: date, mode: str):
             f"[SOFASCORE WARN] Provider non disponibile: "
             f"{exc.__class__.__name__}: {exc}"
         )
-        print("[SOFASCORE] 0 valide | provider saltato")
+        print("[SOFASCORE] Provider saltato: copertura Kolmonen non verificata; "
+              "continuo solo con i dati degli altri provider.")
         return []
     for event in events:
         home_raw = event.get("homeTeam", {}).get("name", "")
