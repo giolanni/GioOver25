@@ -1,8 +1,8 @@
 ﻿Round;Position;Team;Played;Wins;Draws;Losses;GF;GA;GD;Points;PPG
 7;1;Military Union;7;6;1;0;18;5;13;19;2.714
 7;2;Al Ittihad;7;5;2;0;16;3;13;17;2.429
-7;3;Al Ahly Benghazi;7;5;2;0;7;1;6;17;2.429
-7;4;Asswehly;6;5;1;0;11;2;9;16;2.667
+7;3;Asswehly;7;5;2;0;11;2;9;17;2.429
+7;4;Al Ahly Benghazi;7;5;2;0;7;1;6;17;2.429
 7;5;Al Madina;6;5;1;0;11;4;7;16;2.667
 7;6;Al Ahly Tripoli;6;5;0;1;19;4;15;15;2.5
 7;7;Al Hilal Benghazi;7;4;3;0;13;4;9;15;2.143
@@ -24,6 +24,6 @@
 7;23;Al Sharara;7;1;1;5;3;8;-5;4;0.571
 7;24;Khaleej Sirte;7;0;3;4;2;8;-6;3;0.429
 7;25;Al Sadaqa;7;0;2;5;2;15;-13;2;0.286
-7;26;Shabab Al Ghar;3;0;0;3;0;6;-6;0;0.0
-7;27;Al Shomooa;5;0;0;5;2;10;-8;0;0.0
+7;26;Al Shomooa;6;0;1;5;2;10;-8;1;0.167
+7;27;Shabab Al Ghar;3;0;0;3;0;6;-6;0;0.0
 7;28;Al Khmes;7;0;0;7;2;27;-25;0;0.0

@@ -37,6 +37,13 @@ python getmatches.py --date 2026-10-03
 tutti i precedenti con --dry-run
 
 
+Ranking solo v13:
+python -m gioover25.rank_matches_v2 data/input_partite/partite.csv --engine v13
+
+Ranking ogni engines:
+python -m gioover25.rank_matches_v2 data/input_partite/partite.csv --engine all
+
+
 # =========================
 # GETRESULTS → risultati.csv
 # =========================
@@ -53,6 +60,24 @@ tutti i precedenti con --dry-run
 Import risultati
 python -m gioover25.append_results data/input_risultati/risultati.csv
 
+
+############### COMANDI GIORNALIERI ###############
+
+# Scarica e registra i risultati di ieri (GetResults + append_results)
+python -m tools.aggiorna_risultati
+python -m tools.aggiorna_risultati --yesterday
+python -m tools.aggiorna_risultati --today
+python -m tools.aggiorna_risultati --date 2026-12-14
+
+# Scarica le partite e genera ranking e report per tutti gli engine (default: oggi)
+python -m tools.genera_pronostici
+python -m tools.genera_pronostici --today
+python -m tools.genera_pronostici --tomorrow
+python -m tools.genera_pronostici --aftertomorrow
+python -m tools.genera_pronostici --date 2026-12-15
+# Le date dei pronostici non possono superare dopodomani.
+# Con zero partite il ranking non viene eseguito sul vecchio file.
+
 STATISTICHE ASUS
 & "gioover25\raccogli_storici.ps1"  
 
@@ -63,11 +88,6 @@ Ranking ASUS
 python -m gioover25.missing_results
 python -m gioover25.missing_results --csv "data\debug\risultati\risultati_mancanti.csv"
 
-Ranking solo v13:
-python -m gioover25.rank_matches_v2 data/input_partite/partite.csv --engine v13
-
-Ranking ogni engines:
-python -m gioover25.rank_matches_v2 data/input_partite/partite.csv --engine all
 
 cancella i ranking già calcolati e li ricalcola
 python -m gioover25.rank_matches_v2 data/input_partite/partite.csv --erase --engine all
@@ -184,19 +204,4 @@ python -m gioover25.rank_matches_v2 data/input_partite/partite.csv --engine v28
 # La copertura storica sul Laboratory deduplicato del 23/11/2026 e 220/773 (28.46%) delle selezioni V27.
 # Verificare su partite future: le soglie sono state scelte con osservazione retrospettiva.
 
-############### COMANDI GIORNALIERI ###############
 
-# Scarica e registra i risultati di ieri (GetResults + append_results)
-python -m tools.aggiorna_risultati
-python -m tools.aggiorna_risultati --yesterday
-python -m tools.aggiorna_risultati --today
-python -m tools.aggiorna_risultati --date 2026-12-14
-
-# Scarica le partite e genera ranking e report per tutti gli engine (default: oggi)
-python -m tools.genera_pronostici
-python -m tools.genera_pronostici --today
-python -m tools.genera_pronostici --tomorrow
-python -m tools.genera_pronostici --aftertomorrow
-python -m tools.genera_pronostici --date 2026-12-15
-# Le date dei pronostici non possono superare dopodomani.
-# Con zero partite il ranking non viene eseguito sul vecchio file.
