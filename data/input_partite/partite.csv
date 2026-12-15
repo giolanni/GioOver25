@@ -1,6 +1,5 @@
 ﻿LeagueId;MatchDate;Home;Away
 Albania_KategoriaePare;2026-12-15;Flamurtari;Besa
-Algeria_Ligue1;2026-12-15;USM Alger;Chlef
 Angola_GirabolaLeague;2026-12-15;Bravos do Maquis;Primeiro de Agosto
 AntiguaBarbuda_ABFAPremierLeague;2026-12-15;Greenbay Hoppers;Potters
 SaudiArabia_ProfessionalLeague;2026-12-15;Al Hazem;Al Qadsiah
@@ -16,27 +15,15 @@ SaudiArabia_Division2;2026-12-15;Jubbah;Al Rawdah
 SaudiArabia_Division2;2026-12-15;Al Qous;Al Entesar
 SaudiArabia_Division2;2026-12-15;Najran;Qilwah
 Aruba_DivisiondiHonor;2026-12-15;Racing Club Aruba;Bubali
+Australia_ALeague;2026-12-15;Adelaide United;Brisbane Roar
+Botswana_PremierLeague;2026-12-15;Prisons XI Gaborone;Jwaneng Galaxy
+Botswana_PremierLeague;2026-12-15;Centre Chiefs;Police XI
 Cipro_CyprusLeague;2026-12-15;Omonia Aradippou;Omonia
 CongoDr_Ligue1;2026-12-15;Butras;AS New Soger
 CongoDr_Ligue1;2026-12-15;Manika;Lubumbashi Sport
 CongoDr_Ligue1;2026-12-15;Simba;Blessing
 Eswatini_SwaziMTNPremierLeague;2026-12-15;Nsingizini Hotspurs;Tabankulu
 Eswatini_SwaziMTNPremierLeague;2026-12-15;PPK Professionals;Royal Leopards
-England_LeagueOne;2026-12-15;Barnsley;Milton Keynes
-England_LeagueOne;2026-12-15;Doncaster;Oxford Utd
-England_LeagueOne;2026-12-15;Peterborough;Notts County
-England_LeagueTwo;2026-12-15;Colchester;Port Vale
-England_NPLPremierDivision;2026-12-15;Ashton Utd;Bury
-England_NPLPremierDivision;2026-12-15;Gainsborough;Alfreton
-England_NPLPremierDivision;2026-12-15;Guiseley;Bamber Bridge
-England_SouthernLeaguePremierCentral;2026-12-15;Alvechurch;Leighton Town
-England_SouthernLeaguePremierCentral;2026-12-15;Halesowen;Peterborough Sports
-England_SouthernLeaguePremierCentral;2026-12-15;Real Bedford;Kettering
-England_SouthernLeaguePremierCentral;2026-12-15;Stourbridge;Anstey Nomads
-England_SouthernLeaguePremierSouth;2026-12-15;Chichester;Gloucester
-England_SouthernLeaguePremierSouth;2026-12-15;Hanwell Town;Uxbridge
-England_IsthmianLeaguePremierDivision;2026-12-15;Cray Wanderers;Leatherhead
-England_IsthmianLeaguePremierDivision;2026-12-15;St. Albans;Brentwood
 England_ProfessionalDevelopmentLeague;2026-12-15;Colchester U21;Coventry U21
 England_ProfessionalDevelopmentLeague;2026-12-15;Fleetwood U21;Sheffield Utd U21
 England_ProfessionalDevelopmentLeague;2026-12-15;Huddersfield U21;Bolton U21
@@ -61,7 +48,6 @@ Israele_LigaAlefSouth;2026-12-15;Holon Yermiyahu;H. Herzliya
 Israele_LigaAlefSouth;2026-12-15;Maccabi Yavne;Tzeirei Tira
 Israele_LigaAlefSouth;2026-12-15;Kfar Saba 1928;Hapoel Sderot
 Israele_LigaAlefSouth;2026-12-15;Ramat Hasharon;Ironi Beit Shemesh
-Israele_LigaAlefSouth;2026-12-15;M. Ironi Ashdod;Hapoel Mahane Yehuda
 Kenya_PremierLeague;2026-12-15;KCB;Police FC
 Libano_PremierLeague;2026-12-15;Al Riyadi Abbasiyah;Tadamon
 Libano_PremierLeague;2026-12-15;Al Sahel;Al Akhaa Al Ahli
@@ -73,8 +59,6 @@ Nigeria_NNL;2026-12-15;Eko United;Godswill Akpabio
 Portugal_LigaPortugal2;2026-12-15;Chaves;FC Porto B
 Romania_Liga2;2026-12-15;Concordia;Steaua Bucuresti
 Ruanda_PremierLeague;2026-12-15;Rayon Sport;Al-Merreikh
-Scotland_Championship;2026-12-15;Dunfermline;Morton
-Scotland_LeagueOne;2026-12-15;Cove Rangers;East Kilbride
 Tunisia_Ligue2;2026-12-15;Ariana;Bouchamma
 Tunisia_Ligue2;2026-12-15;CO Medenine;Stade Gabesien
 Tunisia_Ligue2;2026-12-15;Gafsa;Kalaa
