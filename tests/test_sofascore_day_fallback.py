@@ -1,4 +1,6 @@
 import unittest
+import tempfile
+from pathlib import Path
 from datetime import date, datetime
 from io import StringIO
 from unittest.mock import patch
@@ -74,6 +76,25 @@ class SofaScoreFallbackTests(unittest.TestCase):
         with patch.object(sofascore, 'get_json', side_effect=fake), patch('sys.stdout', capture):
             self.assertEqual(sofascore.fetch_day(today), [])
         self.assertIn('potrebbe essere incompleta', capture.getvalue())
+
+    def test_team_index_uses_season_map_and_preserves_ambiguity(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mapping = root / 'docs/maps/kolmonen_2026_team_league_map.csv'
+            mapping.parent.mkdir(parents=True)
+            mapping.write_text(
+                'LeagueId;CanonicalTeam;SourceTeam;MappingType\n'
+                'L1;SquadraUno;AliasUno;ALIAS\n'
+                'L1;Comune;Comune;AMBIGUOUS_ALIAS\n'
+                'L2;Comune;Comune;AMBIGUOUS_ALIAS\n'
+                'L2;SquadraDue;AliasDue;ALIAS\n', encoding='utf-8')
+            with patch.object(sofascore, 'ROOT', root):
+                groups = sofascore.build_team_index({'L1', 'L2'}, 2026)
+                self.assertEqual(groups['aliasuno'], {'L1'})
+                self.assertEqual(groups['comune'], {'L1', 'L2'})
+                self.assertEqual(sofascore.resolve_group('Comune', 'AliasDue', groups)[0], 'L2')
+                self.assertIsNone(sofascore.resolve_group('Comune', 'Sconosciuta', groups)[0])
+                self.assertNotIn('aliasuno', sofascore.build_team_index({'L1', 'L2'}, 2027))
 
 
 if __name__ == '__main__':

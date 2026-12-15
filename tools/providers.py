@@ -155,7 +155,7 @@ def diretta_matches(target: date, mode: str, registry, *, write_quarantine: bool
 def sofascore_matches(target: date, mode: str):
     from tools.sofascore import kolmonen_ids, build_team_index, fetch_day, resolve_group
 
-    groups = build_team_index(kolmonen_ids())
+    groups = build_team_index(kolmonen_ids(), target.year)
     out = []
     unresolved = 0
     try:

@@ -64,9 +64,27 @@ def kolmonen_ids() -> set[str]:
         }
 
 
-def build_team_index(league_ids: set[str]):
-    """Ricava dagli storici quali squadre appartengono a ciascun gruppo Kolmonen."""
+def build_team_index(league_ids: set[str], year: int | None = None):
+    """Indice squadra-gironi da mapping stagionale e storici disponibili."""
+    year = year or date.today().year
     team_groups = defaultdict(set)
+    mapping = ROOT / "docs" / "maps" / f"kolmonen_{year}_team_league_map.csv"
+    if mapping.is_file():
+        with mapping.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle, delimiter=";"):
+                league = (row.get("LeagueId") or "").strip()
+                if league not in league_ids:
+                    continue
+                for field in ("SourceTeam", "CanonicalTeam"):
+                    team = (row.get(field) or "").strip()
+                    if team:
+                        # Conserva sia l'alias originale sia quello normalizzato dal progetto.
+                        # Un nome presente in piu' gironi rimane ambiguo.
+                        team_groups[norm(team)].add(league)
+                        team_groups[norm(canonical_team(team))].add(league)
+    else:
+        print(f"[SOFASCORE WARN] Mappa Kolmonen {year} non trovata: {mapping}; "
+              "uso solo gli storici disponibili.")
     results_root = ROOT / "data" / "storico" / "risultati"
     for path in results_root.glob("Finland_Kolmonen_*.csv"):
         lid = path.stem
@@ -83,9 +101,10 @@ def build_team_index(league_ids: set[str]):
         except (UnicodeDecodeError, csv.Error):
             continue
     # Ritirata: risultati annullati, quindi assente dagli storici.
-    team_groups[norm(canonical_team("FC Sääripotku"))].add(
-        "Finland_Kolmonen_Western_Group3"
-    )
+    if year == 2026 and "Finland_Kolmonen_Western_Group3" in league_ids:
+        team_groups[norm(canonical_team("FC Sääripotku"))].add(
+            "Finland_Kolmonen_Western_Group3"
+        )
     return team_groups
 
 
@@ -191,7 +210,7 @@ def main():
     target = date.fromisoformat(args.date)
 
     lids = kolmonen_ids()
-    team_groups = build_team_index(lids)
+    team_groups = build_team_index(lids, target.year)
     events = fetch_day(args.date)
 
     print(f"[SOFASCORE] Data: {target.isoformat()}")
