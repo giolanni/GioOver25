@@ -6,8 +6,9 @@ import csv
 import json
 import re
 from collections import defaultdict
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from tools.prepare_input import canonical_team
 
@@ -15,6 +16,14 @@ ROOT = Path(__file__).resolve().parents[1]
 API = "https://www.sofascore.com/api/v1"
 KOLMONEN_TOURNAMENT_ID = 25914
 KOLMONEN_PREFIX = "Finland_Kolmonen_"
+
+
+class SofaScoreHTTPError(RuntimeError):
+    """Errore HTTP con indirizzo, per distinguere un 404 da altri problemi."""
+    def __init__(self, status: int, url: str):
+        self.status = status
+        self.url = url
+        super().__init__(f"HTTP {status}: {url}")
 
 
 def get_json(url: str, timeout: int = 20):
@@ -36,11 +45,8 @@ def get_json(url: str, timeout: int = 20):
             "Origin": "https://www.sofascore.com",
         },
     )
-    if response.status_code == 403:
-        raise SystemExit(
-            "SofaScore ha restituito HTTP 403 anche con TLS Chrome: sorgente non affidabile "
-            "per l'automazione da questa connessione."
-        )
+    if response.status_code >= 400:
+        raise SofaScoreHTTPError(response.status_code, url)
     response.raise_for_status()
     return response.json()
 
@@ -123,18 +129,43 @@ def fetch_season_events(season_id: int, direction: str):
 
 def fetch_day(day: str):
     target = date.fromisoformat(day)
-    season_id = get_season_id(target.year)
-    # 'last' contiene lo storico della stagione. 'next' completa eventuali date future.
-    events = fetch_season_events(season_id, "last")
-    if target >= date.today():
-        events += fetch_season_events(season_id, "next")
+    try:
+        season_id = get_season_id(target.year)
+        # Non usare dati parziali se una delle due richieste fallisce.
+        events = fetch_season_events(season_id, "last")
+        if target >= date.today():
+            events += fetch_season_events(season_id, "next")
+    except SofaScoreHTTPError as exc:
+        if exc.status != 404:
+            raise
+        print(f"[SOFASCORE] {exc}; provo il calendario giornaliero alternativo.")
+        events = []
+        # Le date dei feed possono seguire UTC; includiamo i giorni adiacenti
+        # e sotto filtriamo ogni evento sulla data italiana effettiva.
+        for offset in (0, -1, 1):
+            feed_date = target + timedelta(days=offset)
+            try:
+                data = get_json(f"{API}/sport/football/scheduled-events/{feed_date.isoformat()}")
+            except SofaScoreHTTPError as fallback_exc:
+                raise RuntimeError(
+                    f"Richiesta stagione fallita ({exc}); anche il calendario alternativo "
+                    f"non e' disponibile ({fallback_exc})."
+                ) from fallback_exc
+            if not isinstance(data, dict) or not isinstance(data.get("events"), list):
+                raise RuntimeError(f"Risposta calendario SofaScore non valida per {feed_date}.")
+            for event in data["events"]:
+                tournament = event.get("tournament") or {}
+                unique_tournament = tournament.get("uniqueTournament") or {}
+                if str(unique_tournament.get("id", "")) == str(KOLMONEN_TOURNAMENT_ID):
+                    events.append(event)
+        print(f"[SOFASCORE] Calendario alternativo: {len(events)} eventi Kolmonen nei feed consultati.")
 
     found = {}
     for event in events:
         ts = event.get("startTimestamp")
         if not ts:
             continue
-        event_day = datetime.fromtimestamp(ts).astimezone().date()
+        event_day = datetime.fromtimestamp(ts, ZoneInfo("Europe/Rome")).date()
         if event_day == target:
             found[event.get("id", (event.get("homeTeam", {}).get("name"), event.get("awayTeam", {}).get("name")))] = event
     return list(found.values())
