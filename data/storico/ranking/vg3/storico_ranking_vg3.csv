@@ -456,7 +456,7 @@
 2026-11-27;2026-11-27;Eswatini_SwaziMTNPremierLeague;10;Amawele;Rangers FC;51.27626752136059;BASSA;FINAL;0;1;1;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague
 2026-11-27;2026-11-27;Albania_KategoriaePare;12;Pogradeci;Iliria Fushe-Kruje;51.07885480063786;BASSA;FINAL;3;0;3;OK;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Albania_KategoriaePare;Albania_KategoriaePare
 2026-11-27;2026-11-27;Siria_PremierLeague;7;Al Jaish;Hottin;50.79971137989497;BASSA;FINAL;4;1;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Siria_PremierLeague;Siria_PremierLeague
-2026-11-27;2026-12-15;Albania_KategoriaePare;16;Flamurtari;Besa;50.733733407895066;BASSA;FINAL;2;3;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Albania_KategoriaePare;Albania_KategoriaePare
+2026-12-15;2026-12-15;Albania_KategoriaePare;;Flamurtari;Besa;46.273994033536056;BASSA;FINAL;2;3;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Albania_KategoriaePare;Albania_KategoriaePare
 2026-11-27;2026-11-27;Libano_PremierLeague;8;Tadamon;Al Ahed;50.54086099039963;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Libano_PremierLeague;Libano_PremierLeague
 2026-11-27;2026-11-27;Tanzania_LigiKuuBara;13;Kagera Sugar;Dodoma Jiji;50.52323138488983;BASSA;FINAL;0;0;0;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Tanzania_LigiKuuBara;Tanzania_LigiKuuBara
 2026-11-27;2026-11-27;SriLanka_SuperLeague;14;Sea Hawks;Renown;50.328195599365365;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;SriLanka_SuperLeague;SriLanka_SuperLeague
@@ -921,7 +921,7 @@
 2026-11-28;2026-11-28;SaudiArabia_Division2;9;Al Rawdah;Qilwah;56.664015304446345;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;SaudiArabia_Division2;SaudiArabia_Division2
 2026-11-28;2026-11-28;Eswatini_SwaziMTNPremierLeague;10;Madlenya;Manzini Sea Birds;56.60332541464519;BASSA;FINAL;2;3;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague
 2026-11-28;2026-11-28;France_Ligue1;12;Nizza;Troyes;56.59203229926;BASSA;FINAL;4;1;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;France_Ligue1;France_Ligue1
-2026-11-28;2026-12-15;England_NPLPremierDivision;28;Gainsborough;Alfreton;56.52293403622226;BASSA;FINAL;2;0;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;England_NPLPremierDivision;England_NPLPremierDivision
+2026-12-15;2026-12-15;England_NPLPremierDivision;;Gainsborough;Alfreton;58.115137244072066;BASSA;FINAL;2;0;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;England_NPLPremierDivision;England_NPLPremierDivision
 2026-11-28;2026-11-28;Romania_Liga3Seria2;15;CSM Sacele;Olimpic Zarnesti;56.517731763635695;BASSA;FINAL;3;0;3;OK;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Romania_Liga3Seria2;Romania_Liga3Seria2
 2026-11-28;2026-11-28;Turkey_1Lig;16;Vanspor FK;Bursaspor;56.50055153119504;BASSA;FINAL;1;1;2;KO;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Turkey_1Lig;Turkey_1Lig
 2026-11-28;2026-11-28;Germany_Oberliga_Hessen;;Baunatal;Hadamar;56.49952973763218;BASSA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Oberliga_Hessen;Germany_Oberliga_Hessen
@@ -1187,7 +1187,7 @@
 2026-11-28;2026-11-28;Laos_LaoLeague;8;Savannakhet;Oudomxay Entremets;46.433675444834;BASSA;FINAL;3;1;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Laos_LaoLeague;Laos_LaoLeague
 2026-11-28;2026-11-28;Iraq_StarsLeague;15;Newroz;Al Kahraba;46.403853088142725;BASSA;FINAL;1;1;2;KO;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Iraq_StarsLeague;Iraq_StarsLeague
 2026-11-28;2026-11-28;Cipro_Division2;9;Apea Akrotiriou;Chloraka;46.34123245392121;BASSA;FINAL;0;2;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Cipro_Division2;Cipro_Division2
-2026-11-28;2026-12-15;Algeria_Ligue1;14;USM Alger;Chlef;46.33975614316645;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue1;Algeria_Ligue1
+2026-12-15;2026-12-15;Algeria_Ligue1;;USM Alger;Chlef;43.91292132217038;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue1;Algeria_Ligue1
 2026-11-28;2026-11-28;Algeria_Ligue1;;Saoura;Temouchent;46.1102599994958;BASSA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue1;Algeria_Ligue1
 2026-11-28;2026-11-28;Belarus_VysshayaLiga;35;Vitebsk;Arsenal Dzerzhinsk;45.956373365088226;BASSA;FINAL;4;1;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Belarus_VysshayaLiga;Belarus_VysshayaLiga
 2026-11-28;2026-11-28;Algeria_Ligue1;;Khenchela;Rouisset;45.908182280745336;BASSA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue1;Algeria_Ligue1
@@ -4151,7 +4151,7 @@
 2026-12-11;2026-12-11;Algeria_Ligue2;14;Hussein Dey;Saida;49.63925639437694;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue2;Algeria_Ligue2
 2026-12-11;2026-12-11;Eswatini_SwaziMTNPremierLeague;11;Ezulwini;Mbabane Highlanders;49.466140060104905;BASSA;FINAL;1;0;1;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague
 2026-12-11;2026-12-11;Libia_PremierLeague;4;Al Hilal Benghazi;Al Sadaqa;49.33095512995143;BASSA;FINAL;3;0;3;OK;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Libia_PremierLeague;Libia_PremierLeague
-2026-12-11;2026-12-15;Botswana_PremierLeague;14;Centre Chiefs;Police XI;49.32570119190439;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Botswana_PremierLeague;Botswana_PremierLeague
+2026-12-15;2026-12-15;Botswana_PremierLeague;;Centre Chiefs;Police XI;49.32570119190439;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Botswana_PremierLeague;Botswana_PremierLeague
 2026-12-11;2026-12-11;Algeria_Ligue2;14;El Bayadh;Arba;48.64802413972444;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue2;Algeria_Ligue2
 2026-12-11;2026-12-11;Algeria_Ligue2;13;Khroub;Azazga;48.44185654753483;BASSA;FINAL;1;0;1;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue2;Algeria_Ligue2
 2026-12-11;2026-12-11;Romania_Liga3Seria6;17;Unirea Bascov;CS U Craiova 2;48.36521966746441;BASSA;FINAL;4;2;6;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Romania_Liga3Seria6;Romania_Liga3Seria6
@@ -4500,7 +4500,7 @@
 2026-12-12;2026-12-12;France_Ligue2;15;Pau FC;St. Etienne;54.94251421647475;BASSA;FINAL;3;3;6;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;France_Ligue2;France_Ligue2
 2026-12-12;2026-12-12;England_LeagueOne;22;Bradford City;Wimbledon;54.892552769477355;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;England_LeagueOne;England_LeagueOne
 2026-12-12;2026-12-12;Turkey_1Lig;18;Sivasspor;Karagumruk;54.86381755693295;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Turkey_1Lig;Turkey_1Lig
-2026-12-12;2026-12-15;Botswana_PremierLeague;15;Prisons XI Gaborone;Jwaneng Galaxy;54.80036069955687;BASSA;FINAL;0;2;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Botswana_PremierLeague;Botswana_PremierLeague
+2026-12-15;2026-12-15;Botswana_PremierLeague;;Prisons XI Gaborone;Jwaneng Galaxy;54.80036069955687;BASSA;FINAL;0;2;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Botswana_PremierLeague;Botswana_PremierLeague
 2026-12-12;2026-12-12;Bulgaria_ThirdLeagueNorthEast;19;Riltzi;Aksakovo;54.793653545759426;BASSA;FINAL;1;3;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Bulgaria_ThirdLeagueNorthEast;Bulgaria_ThirdLeagueNorthEast
 2026-12-12;2026-12-12;Senegal_Ligue1;10;ASC HLM;Pikine;54.728452346595205;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Senegal_Ligue1;Senegal_Ligue1
 2026-12-12;2026-12-12;Andorra_PrimeraDivisio;12;Sporting Escaldes;Atletic Escaldes;54.72418958451269;BASSA;FINAL;2;1;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Andorra_PrimeraDivisio;Andorra_PrimeraDivisio
@@ -4700,7 +4700,7 @@
 2026-12-12;2026-12-12;Nigeria_NNL;6;Crown;Rovers FC;;NESSUN-SEGNALE;FINAL;1;0;1;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
 2026-12-12;2026-12-13;Nigeria_NNL;6;Daurama;Jigawa Golden Stars;;NESSUN-SEGNALE;FINAL;2;0;2;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
 2026-12-12;2026-12-12;Nigeria_NNL;6;Edel;Remo Stars;;NESSUN-SEGNALE;FINAL;2;0;2;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
-2026-12-12;2026-12-15;Nigeria_NNL;6;Eko United;Godswill Akpabio;;NESSUN-SEGNALE;FINAL;0;1;1;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
+2026-12-15;2026-12-15;Nigeria_NNL;;Eko United;Godswill Akpabio;;NESSUN-SEGNALE;FINAL;0;1;1;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
 2026-12-12;2026-12-12;Nigeria_NNL;6;Heartland;Stormers;;NESSUN-SEGNALE;FINAL;1;0;1;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
 2026-12-12;2026-12-12;Nigeria_NNL;5;Mighty Jets;Kada Warriors;;NESSUN-SEGNALE;FINAL;2;1;3;OK;OK;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
 2026-12-12;2026-12-12;Nigeria_NNL;5;Wikki Tourist;Sokoto;;NESSUN-SEGNALE;FINAL;2;0;2;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
@@ -5284,7 +5284,6 @@
 2026-12-15;2026-12-15;SaudiArabia_Division2;13;Al Kawkab;Al Shoalah;59.393711422576445;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;SaudiArabia_Division2;SaudiArabia_Division2
 2026-12-15;2026-12-15;England_SouthernLeaguePremierSouth;32;Hanwell Town;Uxbridge;59.22873288690932;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth
 2026-12-15;2026-12-15;SaudiArabia_Division2;12;Jubbah;Al Rawdah;58.87962515954401;BASSA;FINAL;0;2;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;SaudiArabia_Division2;SaudiArabia_Division2
-2026-12-15;2026-12-15;England_NPLPremierDivision;;Gainsborough;Alfreton;58.115137244072066;BASSA;FINAL;2;0;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;England_NPLPremierDivision;England_NPLPremierDivision
 2026-12-15;2026-12-15;Eswatini_SwaziMTNPremierLeague;12;PPK Professionals;Royal Leopards;57.50782360312908;BASSA;FINAL;1;1;2;KO;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague
 2026-12-15;2026-12-15;Israele_LigaAlefSouth;15;H. Marmorek;SC Dimona;57.284479866411345;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Israele_LigaAlefSouth;Israele_LigaAlefSouth
 2026-12-15;2026-12-15;Israele_LigaAlefNorth;14;Araba;Tzeirey Tamra;57.08471975714121;BASSA;FINAL;0;0;0;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Israele_LigaAlefNorth;Israele_LigaAlefNorth
@@ -5328,16 +5327,11 @@
 2026-12-15;2026-12-15;Kenya_PremierLeague;14;KCB;Police FC;47.16568970854498;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Kenya_PremierLeague;Kenya_PremierLeague
 2026-12-15;2026-12-15;Eswatini_SwaziMTNPremierLeague;12;Nsingizini Hotspurs;Tabankulu;46.875361952689175;BASSA;FINAL;2;0;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague
 2026-12-15;2026-12-15;Tunisia_Ligue2;13;Gafsa;Kalaa;46.65657183183976;BASSA;FINAL;1;1;2;KO;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Tunisia_Ligue2;Tunisia_Ligue2
-2026-12-15;2026-12-15;Albania_KategoriaePare;;Flamurtari;Besa;46.273994033536056;BASSA;FINAL;2;3;5;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Albania_KategoriaePare;Albania_KategoriaePare
 2026-12-15;2026-12-15;Ruanda_PremierLeague;17;Rayon Sport;Al-Merreikh;45.48577269318388;BASSA;FINAL;1;0;1;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Ruanda_PremierLeague;Ruanda_PremierLeague
 2026-12-15;2026-12-15;Uganda_PremierLeague;17;UPDF;Kigezi HomeBoyz;45.41857851657945;BASSA;FINAL;3;1;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Uganda_PremierLeague;Uganda_PremierLeague
 2026-12-15;2026-12-15;CongoDr_Ligue1;;Butras;AS New Soger;45.15980476301502;BASSA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;CongoDr_Ligue1;CongoDr_Ligue1
-2026-12-15;2026-12-15;Algeria_Ligue1;;USM Alger;Chlef;43.91292132217038;BASSA;FINAL;2;2;4;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Algeria_Ligue1;Algeria_Ligue1
 2026-12-15;2026-12-15;Tunisia_Ligue2;13;Kairouanaise;Redeyef;42.91594379883627;BASSA;FINAL;2;0;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Tunisia_Ligue2;Tunisia_Ligue2
 2026-12-15;2026-12-15;Israele_LigaAlefNorth;;M. Kiryat Ata-Bialik;Tzeirey Um El Fahem;;NESSUN-SEGNALE;POSTPONED;;;;;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Israele_LigaAlefNorth;Israele_LigaAlefNorth
-2026-12-15;2026-12-15;Nigeria_NNL;;Eko United;Godswill Akpabio;;NESSUN-SEGNALE;FINAL;0;1;1;KO;KO;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Nigeria_NNL;Nigeria_NNL
-2026-12-15;2026-12-15;Botswana_PremierLeague;;Prisons XI Gaborone;Jwaneng Galaxy;54.80036069955687;BASSA;FINAL;0;2;2;KO;KO;VG3 BTTS;;;;;;;;;;;3.0.0;Botswana_PremierLeague;Botswana_PremierLeague
-2026-12-15;2026-12-15;Botswana_PremierLeague;;Centre Chiefs;Police XI;49.32570119190439;BASSA;FINAL;1;2;3;OK;OK;VG3 BTTS;;;;;;;;;;;3.0.0;Botswana_PremierLeague;Botswana_PremierLeague
 2026-12-15;2026-12-15;Australia_ALeague;6;Adelaide United;Brisbane Roar;;NESSUN-SEGNALE;FINAL;0;1;1;KO;KO;Lega australiana esclusa;;;;;;;;;;;3.0.0;Australia_ALeague;Australia_ALeague
 2026-12-16;2026-12-16;Germany_Oberliga_Niederrhein;;Dusseldorf 2;Baumberg;66.17197139594352;ALTA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Germany_Oberliga_Niederrhein;Germany_Oberliga_Niederrhein
 2026-12-16;2026-12-16;India_ISL;;Odisha FC;SC Delhi;65.11701201583942;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;India_ISL;India_ISL
@@ -5350,7 +5344,7 @@
 2026-12-16;2026-12-16;Mauritania_Ligue1;;Chemal;Tevragh-Zeina;59.28342569857693;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Mauritania_Ligue1;Mauritania_Ligue1
 2026-12-16;2026-12-16;SaudiArabia_Division1;;Al Adalah;Hajer;59.12923510712134;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;SaudiArabia_Division1;SaudiArabia_Division1
 2026-12-16;2026-12-16;SaudiArabia_Division1;;Al Anwar;Al Jabalain;58.222931984730174;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;SaudiArabia_Division1;SaudiArabia_Division1
-2026-12-16;2026-12-16;Poland_Ekstraklasa;;Jagiellonia;Pogon Szczecin;58.00430409423838;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Poland_Ekstraklasa;Poland_Ekstraklasa
+2026-12-16;2026-12-16;Poland_Ekstraklasa;;Jagiellonia;Pogon Szczecin;58.00430409423838;BASSA;POSTPONED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Poland_Ekstraklasa;Poland_Ekstraklasa
 2026-12-16;2026-12-16;Azerbaijan_FirstLeague;;Sabail;Baku Sporting;57.94538739622651;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Azerbaijan_FirstLeague;Azerbaijan_FirstLeague
 2026-12-16;2026-12-16;SaudiArabia_Division1;;Al Okhdood;Al Jeel;57.89866805326912;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;SaudiArabia_Division1;SaudiArabia_Division1
 2026-12-16;2026-12-16;Zambia_SuperLeague;;Mutondo Stars;Green Buffaloes;57.595517865831226;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Zambia_SuperLeague;Zambia_SuperLeague
@@ -5404,3 +5398,4 @@
 2026-12-16;2026-12-16;Eswatini_SwaziMTNPremierLeague;;Rangers FC;Green Mamba;44.246695834560725;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague
 2026-12-16;2026-12-16;Eswatini_SwaziMTNPremierLeague;;Mbabane Swallows;Amawele;43.20774148647358;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Eswatini_SwaziMTNPremierLeague;Eswatini_SwaziMTNPremierLeague
 2026-12-16;2026-12-16;Iran_AzadeganLeague;;Mes Rafsanjan;Saipa;42.61370896610905;BASSA;SCHEDULED;;;;;;VG3 BTTS;;;;;;;;;;;3.0.0;Iran_AzadeganLeague;Iran_AzadeganLeague
+2026-12-16;2026-12-16;Camerun_EliteOne;;APEJES Academy;Colombe;;NESSUN-SEGNALE;SCHEDULED;;;;;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0;Camerun_EliteOne;Camerun_EliteOne
