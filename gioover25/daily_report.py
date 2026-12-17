@@ -84,27 +84,38 @@ def _parse_date(value) -> date | None:
         return None
 
 
-def _weekly_stats(engine: str, report_date: date) -> dict:
-    start = report_date - timedelta(days=7)
-    ok = ko = 0
+def _alta_stats(engine: str, start: date | None, end: date, *, market: str = "Over25") -> dict:
+    """Stessi criteri della classifica risultati: ALTA esatta, gare uniche e OK/KO."""
+    from .team_names import normalize_team_name
+
+    unique = {}
     for row in _history(engine):
-        d = _parse_date(row.get("MatchDate"))
-        if d is None or not (start <= d < report_date):
+        day = _parse_date(row.get("MatchDate"))
+        if day is None or day >= end or (start is not None and day < start):
             continue
-        # Confrontiamo gli engine sulla stessa popolazione che puo'
-        # comparire nel report: pronostici Over con score > 70.
-        if _num(row.get("Score")) <= 70:
+        if str(row.get("Band", "") or "").strip().upper() != "ALTA":
             continue
-        outcome = str(row.get("Over25", "") or "").strip().upper()
-        if outcome == "OK":
-            ok += 1
-        elif outcome == "KO":
-            ko += 1
+        league = str(row.get("LeagueId", "")).strip()
+        key = (league, str(row.get("MatchDate", "")).strip(),
+               normalize_team_name(league, row.get("Home", "")),
+               normalize_team_name(league, row.get("Away", "")))
+        if key in unique:
+            old = unique[key]
+            if (old.get(market), old.get("HG"), old.get("AG")) != (
+                row.get(market), row.get("HG"), row.get("AG")
+            ):
+                raise ValueError(f"Storico {engine}: duplicato discordante {key}; classifica bloccata")
+            continue
+        unique[key] = row
+    outcomes = [str(row.get(market, "") or "").strip().upper() for row in unique.values()]
+    ok, ko = outcomes.count("OK"), outcomes.count("KO")
     total = ok + ko
-    return {
-        "engine": engine, "ok": ok, "ko": ko, "total": total,
-        "pct": (ok / total * 100.0) if total else 0.0,
-    }
+    return {"engine": engine, "ok": ok, "ko": ko, "total": total,
+            "pct": ok / total * 100.0 if total else 0.0}
+
+
+def _weekly_stats(engine: str, report_date: date) -> dict:
+    return _alta_stats(engine, report_date - timedelta(days=7), report_date)
 
 
 def _rank_engines(candidates: list[str], report_date: date) -> list[dict]:
@@ -114,8 +125,7 @@ def _rank_engines(candidates: list[str], report_date: date) -> list[dict]:
     pool = eligible if eligible else stats
     return sorted(
         pool,
-        key=lambda s: (s["pct"], s["total"], s["ok"]),
-        reverse=True,
+        key=lambda s: (-s["pct"], -s["total"], s["engine"]),
     )
 
 
@@ -302,6 +312,15 @@ def _performance(engine: str, report_date: date, *, market="Over25", min_score=N
     return f"{weekly} | {overall}"
 
 
+def _alta_performance(engine: str, report_date: date) -> str:
+    weekly = _weekly_stats(engine, report_date)
+    overall = _alta_stats(engine, None, report_date)
+    def fmt(label, stats):
+        return (f"{label}: {stats['ok']}/{stats['total']} ({stats['pct']:.1f}%)"
+                if stats["total"] else f"{label}: n.d.")
+    return f"ALTA Over 2.5 | {fmt('7 gg', weekly)} | {fmt('storico', overall)}"
+
+
 def _gs1_performance(report_date: date) -> str:
     rows = _read_csv(Path("data/storico/gs1_over/storico_gs1_over.csv"))
     def calc(start=None):
@@ -408,10 +427,20 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         else None
     )
 
-    # Freeze the exact engine choices used in the morning report.
-    # Never overwrite a previously saved selection for the same MatchDate.
+    # A regenerated report must match the choices frozen in its results report.
+    # A correction to an existing day's choice requires explicitly replacing its manifest.
+    selection_path = Path("data/storico/report_selections") / f"{report_date.isoformat()}.csv"
+    frozen = ({row.get("Role"): row.get("Engine") for row in _read_csv(selection_path)}
+              if first_day == last_day and selection_path.exists() else {})
+    if frozen.get("cautious"):
+        cautious = _weekly_stats(frozen["cautious"], report_date)
+    if frozen.get("permissive"):
+        permissive = _weekly_stats(frozen["permissive"], report_date)
+        second_engine = frozen.get("permissive_second", "")
+        permissive_second = _weekly_stats(second_engine, report_date) if second_engine else None
+
+    # Never silently replace the choices originally shown for the same date.
     if first_day == last_day:
-        selection_path = Path("data/storico/report_selections") / f"{report_date.isoformat()}.csv"
         if not selection_path.exists():
             selection_path.parent.mkdir(parents=True, exist_ok=True)
             with selection_path.open("w", newline="", encoding="utf-8-sig") as fh:
@@ -444,7 +473,9 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         story.extend(block[2:] if len(block) >= 2 else [])
 
     c_rows = _over_rows(results_by_engine.get(cautious["engine"], []))
-    if cautious["engine"] != cautious_best["engine"]:
+    if frozen.get("cautious"):
+        cautious_text = f"Selezione prudente della famiglia V20 registrata per questa giornata: {cautious['engine']}."
+    elif cautious["engine"] != cautious_best["engine"]:
         cautious_text = (
             f"Il migliore della settimana e' {cautious_best['engine']}, ma oggi non produce "
             f"selezioni ALTA. Per la selezione odierna usiamo quindi {cautious['engine']}, "
@@ -463,12 +494,19 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         )
     section("ALGORITMO CAUTO", _table(c_rows, styles),
             _description(cautious_text,
-                         _performance(cautious["engine"], report_date, min_score=70), styles))
+                         _alta_performance(cautious["engine"], report_date), styles))
 
     p_rows = _over_rows(results_by_engine.get(permissive["engine"], []))
+    permissive_text = (
+        f"Selezione registrata per questa giornata: {permissive['engine']}. "
+        "Il rendimento ALTA indicato e' aggiornato agli esiti attualmente disponibili."
+        if frozen.get("permissive") else
+        f"Selezione fuori dalla famiglia V20: {permissive['engine']}, scelto sulle ALTA "
+        "Over 2.5 degli ultimi 7 giorni tra gli engine ammessi; almeno 5 esiti quando disponibili."
+    )
     section("ALGORITMO PERMISSIVO", _table(p_rows, styles),
-            _description(f"Selezione piu' ampia fuori dalla famiglia V20. Oggi usa {permissive['engine']}, scelto sul rendimento recente tra gli engine ammessi.",
-                         _performance(permissive["engine"], report_date, min_score=70), styles))
+            _description(permissive_text,
+                         _alta_performance(permissive["engine"], report_date), styles))
     if permissive_second is not None:
         second_rows = _over_rows(
             results_by_engine.get(permissive_second["engine"], [])
@@ -486,7 +524,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
             "PERMISSIVO - SECONDA SCELTA",
             _table(second_rows, styles),
             _description(f"{permissive_second['engine']} affianca V31 per aumentare il numero di opportunita'; sono escluse le partite gia' indicate da V31.",
-                         _performance(permissive_second["engine"], report_date, min_score=70), styles),
+                         _alta_performance(permissive_second["engine"], report_date), styles),
         )
 
     special_descriptions = {
