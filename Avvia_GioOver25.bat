@@ -18,8 +18,10 @@ cd /d "%PROJECT%" || (
     exit /b 1
 )
 
+(
 where py >nul 2>&1
 if not errorlevel 1 (
+    py -3 git_startup.py --gui
     py -3 -m gioover25_gui
 ) else (
     where python >nul 2>&1
@@ -28,6 +30,7 @@ if not errorlevel 1 (
         pause
         exit /b 1
     )
+    python git_startup.py --gui
     python -m gioover25_gui
 )
 
@@ -36,4 +39,5 @@ if errorlevel 1 (
     echo La GUI si e' chiusa con un errore. Controlla il messaggio qui sopra.
     pause
 )
-endlocal
+exit /b
+)

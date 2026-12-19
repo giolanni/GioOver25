@@ -9,14 +9,10 @@
         "-NoProfile",
         "-NonInteractive",
         "-Command",
-        "$p = Start-Process git -ArgumentList 'pull','--ff-only' -NoNewWindow -PassThru -ErrorAction Stop; if (-not $p.WaitForExit(30000)) { taskkill /PID $p.Id /T /F; Write-Host 'TIMEOUT - Git pull interrotto dopo 30 secondi' -ForegroundColor Red; exit 124 }; if ($p.ExitCode -eq 0) { Write-Host 'Git pull completato correttamente' -ForegroundColor Green } else { Write-Host 'Errore durante il Git pull' -ForegroundColor Red }; exit $p.ExitCode"
+        "if (Get-Command py.exe -ErrorAction SilentlyContinue) { py.exe -3 git_startup.py } else { python.exe git_startup.py }; exit $LASTEXITCODE"
       ],
       "options": {
-        "cwd": "${workspaceFolder}",
-        "env": {
-          "GIT_TERMINAL_PROMPT": "0",
-          "GCM_INTERACTIVE": "false"
-        }
+        "cwd": "${workspaceFolder}"
       },
       "runOptions": {
         "runOn": "folderOpen"
