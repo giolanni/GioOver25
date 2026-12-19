@@ -67,7 +67,8 @@ def results(target: date) -> None:
     run("getresults.py", "--date", target.isoformat())
     path = Path("data/input_risultati/risultati.csv")
     if not checked_rows(ROOT / path, target):
-        print(f"[RISULTATI] Nessun risultato importabile per {target}; append_results non eseguito.")
+        print(f"[RISULTATI] Nessun risultato importabile per {target}; aggiorno il report e le schedine GS1.")
+        run("-m", "gioover25.results_report", "--date", target.isoformat())
         return
     run("-m", "gioover25.append_results", str(path))
 

@@ -44,14 +44,15 @@ jobs:
             python -c "import csv,os; d=os.environ['TARGET_DATE']; rows=list(csv.DictReader(open('data/input_risultati/risultati.csv',encoding='utf-8-sig'),delimiter=';')); assert rows and all(r.get('MatchDate')==d for r in rows), f'Risultati non riferiti esclusivamente a {d}'"
             python -m gioover25.append_results data/input_risultati/risultati.csv
           else
-            echo "Nessun risultato importabile per $TARGET_DATE: Append Results non necessario."
+            echo "Nessun risultato importabile: aggiorno comunque il report e le schedine GS1."
+            python -m gioover25.results_report --date "$TARGET_DATE"
           fi
       - name: Pubblica aggiornamenti
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          paths=(data/input_risultati data/storico/risultati data/storico/ranking data/classifiche data/output_report)
+          paths=(data/input_risultati data/storico/risultati data/storico/ranking data/storico/gs1_over data/classifiche data/output_report)
           for path in "${paths[@]}"; do [[ -e "$path" ]] && git add -- "$path"; done
           if git diff --cached --quiet; then
             echo "Nessuna modifica da pubblicare."

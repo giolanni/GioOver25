@@ -40,7 +40,12 @@ def acquire_results(*day_args: str) -> None:
     if has_result_rows():
         run("-m", "gioover25.append_results", str(RESULTS_FILE.relative_to(ROOT)))
     else:
-        print("[PIPELINE] Nessun risultato importabile: append_results saltato.")
+        print("[PIPELINE] Nessun risultato importabile: aggiorno comunque il report e le schedine GS1.")
+        today = datetime.now(ZoneInfo("Europe/Rome")).date()
+        selected = (day_args[day_args.index("--date")+1] if "--date" in day_args
+                    else (today - timedelta(days=1)).isoformat() if "--yesterday" in day_args
+                    else today.isoformat())
+        run("-m", "gioover25.results_report", "--date", selected)
 
 
 def acquire_and_rank() -> None:

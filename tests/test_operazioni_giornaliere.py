@@ -50,7 +50,7 @@ def test_input_vuoto_errato_o_download_fallito(tmp_path, monkeypatch):
     monkeypatch.setattr(op, 'run', lambda *args: calls.append(args))
     write_rows(tmp_path / 'data/input_risultati/risultati.csv', [])
     op.results(DAY)
-    assert len(calls) == 1
+    assert calls == [('getresults.py', '--date', '2026-12-15'), ('-m', 'gioover25.results_report', '--date', '2026-12-15')]
     calls.clear()
     write_rows(tmp_path / 'data/input_partite/partite.csv', ['2026-12-14'])
     with pytest.raises(RuntimeError):

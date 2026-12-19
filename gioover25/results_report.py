@@ -2,7 +2,8 @@
 from __future__ import annotations
 
 import csv
-from datetime import date,timedelta
+from datetime import date, datetime, time, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from reportlab.lib import colors
@@ -15,7 +16,10 @@ from .engine_descriptions import description as engine_description
 from .team_names import normalize_team_name
 
 TICKETS=Path("data/storico/gs1_over/schedine_gs1.csv")
-FIELDS=["MatchDate","Rank","LeagueId","Home","Away","Band","MinOverRateFull","DeltaGA","Status","HG","AG","Outcome"]
+FIELDS=["MatchDate","Rank","LeagueId","Home","Away","Band","MinOverRateFull","DeltaGA","Status","HG","AG","Outcome","KickoffOriginario"]
+VOID_FILE=Path("data/storico/gs1_over/liquidazioni_void.csv")
+VOID_FIELDS=["MatchDate","LeagueId","Home","Away","DeadlineUTC","SettledAtUTC","TimeSource"]
+ROME=ZoneInfo("Europe/Rome")
 STAKE=5.0
 ODDS=2.0
 INITIAL=100.0
@@ -35,6 +39,7 @@ def freeze_tickets():
     official=dr._read_csv(Path("data/storico/gs1_over/storico_gs1_over.csv"))
     near=dr._read_csv(Path("data/storico/gs1_over/storico_gs1_over_near.csv"))
     by_date={}
+    kickoff_index=kickoff_times.index()
     for row in official+near:
         by_date.setdefault(row["MatchDate"],[]).append(row)
     added=0
@@ -48,7 +53,8 @@ def freeze_tickets():
         picks=sorted(unique.values(),key=lambda r:(priority.get(r.get("Band"),9),-_num(r.get("MinOverRateFull")),-_num(r.get("DeltaGA")),matchkey(r)))[:3]
         if len(picks)!=3:continue
         for i,row in enumerate(picks,1):
-            existing.append({**{k:row.get(k,"") for k in FIELDS},"Rank":str(i)})
+            existing.append({**{k:row.get(k,"") for k in FIELDS},"Rank":str(i),
+                             "KickoffOriginario":kickoff_times.kickoff(row,kickoff_index) or ""})
             added+=1
     if added:
         TICKETS.parent.mkdir(parents=True,exist_ok=True)
@@ -57,26 +63,105 @@ def freeze_tickets():
             writer.writeheader();writer.writerows(existing)
     return added
 
-def ticket_summary():
+def _void_deadline(row):
+    """72 ore dall'inizio previsto; senza orario, dal termine del giorno di gara."""
+    day=dr._parse_date(row.get("MatchDate"))
+    if day is None:
+        return None, "DATA_MANCANTE"
+    raw=str(row.get("KickoffOriginario","") or "").strip()
+    try:
+        kick=time.fromisoformat(raw) if raw else None
+    except ValueError:
+        kick=None
+    if kick is not None and kick.tzinfo is None:
+        origin=datetime.combine(day,kick,tzinfo=ROME)
+        source="ORARIO_ORIGINARIO"
+    else:
+        origin=datetime.combine(day+timedelta(days=1),time.min,tzinfo=ROME)
+        source="FINE_GIORNATA"
+    return origin.astimezone(timezone.utc)+timedelta(hours=72),source
+
+
+def ticket_summary(*, now=None):
+    """Liquida le quote annullate una volta scaduto il termine, conservando la decisione."""
+    now=now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        raise ValueError("now deve includere il fuso orario")
+    now=now.astimezone(timezone.utc)
     tickets=dr._read_csv(TICKETS)
     official=dr._read_csv(Path("data/storico/gs1_over/storico_gs1_over.csv"))
     near=dr._read_csv(Path("data/storico/gs1_over/storico_gs1_over_near.csv"))
-    lookup={matchkey(r):r for r in official+near}
+    lookup={}
+    for row in official+near:
+        key=matchkey(row)
+        prev=lookup.get(key)
+        if prev is None:
+            lookup[key]=row
+            continue
+        old_outcome=str(prev.get("Outcome","") or "").strip().upper()
+        new_outcome=str(row.get("Outcome","") or "").strip().upper()
+        if old_outcome in ("OK","KO") and new_outcome in ("OK","KO") and old_outcome!=new_outcome:
+            raise ValueError(f"GS1: esiti discordanti per {key}; liquidazione bloccata")
+        if new_outcome in ("OK","KO") and old_outcome not in ("OK","KO"):
+            lookup[key]=row
+
+    ledger=dr._read_csv(VOID_FILE)
+    void_keys={matchkey(row) for row in ledger}
     days={}
+    added=[]
     for r in tickets:
-        actual=lookup.get(matchkey(r),{})
-        days.setdefault(r["MatchDate"],[]).append({**r,"Outcome":actual.get("Outcome",""),"HG":actual.get("HG",""),"AG":actual.get("AG","")})
-    wins=losses=pending=0
+        key=matchkey(r)
+        actual=lookup.get(key,{})
+        outcome=str(actual.get("Outcome","") or "").strip().upper()
+        if key in void_keys:
+            outcome="VOID"
+        elif outcome not in ("OK","KO"):
+            deadline,source=_void_deadline(r)
+            if deadline is not None and now>=deadline:
+                entry={field:r.get(field,"") for field in ("MatchDate","LeagueId","Home","Away")}
+                entry.update(DeadlineUTC=deadline.isoformat(),SettledAtUTC=now.isoformat(),TimeSource=source)
+                added.append(entry)
+                void_keys.add(key)
+                outcome="VOID"
+            else:
+                outcome=""
+        days.setdefault(r["MatchDate"],[]).append({
+            **r,"Outcome":outcome,"Status":actual.get("Status",r.get("Status","")),
+            "HG":actual.get("HG",""),"AG":actual.get("AG",""),
+        })
+
+    if added:
+        import os
+        VOID_FILE.parent.mkdir(parents=True,exist_ok=True)
+        temporary=VOID_FILE.with_suffix(".tmp")
+        with temporary.open("w",newline="",encoding="utf-8-sig") as fh:
+            writer=csv.DictWriter(fh,fieldnames=VOID_FIELDS,delimiter=";",extrasaction="ignore")
+            writer.writeheader()
+            writer.writerows(ledger+added)
+        os.replace(temporary,VOID_FILE)
+
+    wins=losses=pending=refunded=0
+    profit=0.0
     outcomes={}
+    # Quota totale 2.0 stimata ripartendo equamente le quote sulle 3 partite.
+    per_leg=ODDS**(1.0/3.0)
     for day,rows in sorted(days.items()):
-        if len(rows)!=3:continue
+        if len(rows)!=3:
+            continue
         statuses=[r["Outcome"] for r in rows]
-        if "KO" in statuses:status="PERSA";losses+=1
-        elif all(x=="OK" for x in statuses):status="VINTA";wins+=1
-        else:status="IN ATTESA";pending+=1
+        if "KO" in statuses:
+            status="PERSA";losses+=1;profit-=STAKE
+        elif any(x not in ("OK","VOID") for x in statuses):
+            status="IN ATTESA";pending+=1
+        elif all(x=="VOID" for x in statuses):
+            status="RIMBORSATA";refunded+=1
+        else:
+            status="VINTA";wins+=1
+            payout=STAKE*(per_leg**statuses.count("OK"))
+            profit+=payout-STAKE
         outcomes[day]=(status,sorted(rows,key=lambda r:int(r["Rank"])))
-    profit=STAKE*(wins-losses)
-    return outcomes,{"wins":wins,"losses":losses,"pending":pending,"profit":profit,"balance":INITIAL+profit}
+    return outcomes,{"wins":wins,"losses":losses,"pending":pending,"refunded":refunded,
+                     "profit":profit,"balance":INITIAL+profit}
 
 def leaderboard(day,market,weekly=False):
     start=day-timedelta(days=6) if weekly else day
@@ -186,8 +271,9 @@ def _gs1_order(rows):
         matchkey(r)))
 
 
-def _results_table(rows,market,styles,gs1=False,ticket_keys=None,preserve_media=False):
+def _results_table(rows,market,styles,gs1=False,ticket_keys=None,preserve_media=False,ticket_void_keys=None):
     ticket_keys=ticket_keys or set()
+    ticket_void_keys=ticket_void_keys or set()
     headers=["Ora","Lega","Partita","Score","Fascia","Ris.","Esito"]
     times=kickoff_times.index()
     data=[headers]
@@ -199,7 +285,9 @@ def _results_table(rows,market,styles,gs1=False,ticket_keys=None,preserve_media=
                      dr._p(dr._match(r),styles["cell_bold"]),
                      dr._p((f"{_num(r.get('MinOverRateFull')):.3f} / {_num(r.get('DeltaGA')):+.3f}" if gs1 else str(r.get("Score","") or "N/D")),styles["cell"]),
                      dr._p(("OSSERVAZIONE" if gs1 and str(r.get("Band","")).startswith(("PROX-","NEAR")) else dr._display_band(r, preserve_media=preserve_media)),styles["cell"]),
-                     score,outcome if outcome in ("OK","KO") else "ATTESA"])
+                     score,((f"ANN/{outcome}" if outcome in ("OK","KO") else "ANNULL.")
+                            if gs1 and matchkey(r) in ticket_void_keys
+                            else outcome if outcome in ("OK","KO") else "ATTESA")])
     if len(data)==1:return dr._p("NESSUN PRONOSTICO",styles["empty"])
     table=Table(data,colWidths=[13*mm,28*mm,57*mm,29*mm,23*mm,12*mm,13*mm],repeatRows=1)
     commands=[("BACKGROUND",(0,0),(-1,0),dr.INK),("TEXTCOLOR",(0,0),(-1,0),colors.white),
@@ -210,7 +298,9 @@ def _results_table(rows,market,styles,gs1=False,ticket_keys=None,preserve_media=
             commands.extend([("LINEBELOW",(0,i),(-1,i),1.8,colors.HexColor("#B7791F")),
                              ("LINEBEFORE",(0,i),(0,i),3,colors.HexColor("#B7791F"))])
         outcome=str(r.get("Outcome" if gs1 else market,"") or "").strip().upper()
-        shade=colors.HexColor("#B7EBC9") if outcome=="OK" else colors.HexColor("#FFC5C5") if outcome=="KO" else colors.HexColor("#F2F4F7")
+        shade=(colors.HexColor("#FFF0C2") if gs1 and matchkey(r) in ticket_void_keys else
+               colors.HexColor("#B7EBC9") if outcome=="OK" else
+               colors.HexColor("#FFC5C5") if outcome=="KO" else colors.HexColor("#F2F4F7"))
         commands.append(("BACKGROUND",(0,i),(-1,i),shade))
     table.setStyle(TableStyle(commands))
     return table
@@ -255,12 +345,12 @@ def _results_summary(rows, market, styles, gs1=False, include_media=False):
     return [dr._p(label, styles["meta_stats"]) for label in labels]
 
 
-def _results_with_summary(rows, market, styles, gs1=False, ticket_keys=None, include_media=False):
+def _results_with_summary(rows, market, styles, gs1=False, ticket_keys=None, include_media=False, ticket_void_keys=None):
     if not rows:
         return dr._p("NESSUN PRONOSTICO", styles["empty"])
     return [*_results_summary(rows, market, styles, gs1=gs1, include_media=include_media),
             Spacer(1, 1.5*mm),
-            _results_table(rows, market, styles, gs1=gs1, ticket_keys=ticket_keys, preserve_media=include_media)]
+            _results_table(rows, market, styles, gs1=gs1, ticket_keys=ticket_keys, preserve_media=include_media, ticket_void_keys=ticket_void_keys)]
 
 def _ranking_table(rows,styles):
     if not rows:return dr._p("Nessun esito ALTA definitivo.",styles["empty"])
@@ -333,19 +423,28 @@ def generate_results_report(day:date):
     for label,file in [("GS1 - OVER 2.5",Path("data/storico/gs1_over/storico_gs1_over.csv")),
                        ("GS1 - NEAR",Path("data/storico/gs1_over/storico_gs1_over_near.csv"))]:
         gs1_rows=_gs1_order([r for r in dr._read_csv(file) if r.get("MatchDate")==day.isoformat()])
-        section(label,_results_with_summary(gs1_rows,"Outcome",styles,gs1=True,ticket_keys=ticket_keys))
+        void_keys={matchkey(r) for r in rows if r.get("Outcome")=="VOID"}
+        section(label,_results_with_summary(gs1_rows,"Outcome",styles,gs1=True,
+                                            ticket_keys=ticket_keys,ticket_void_keys=void_keys))
     if rows:
         story.append(dr._p("Le tre selezioni della schedina sono evidenziate con una linea color oro.",styles["meta"]))
+    void_matches=[f"{r.get('Home','')} - {r.get('Away','')}" for r in rows if r.get("Outcome")=="VOID"]
+    void_text=(f" Partite annullate (quota 1): {', '.join(void_matches)}." if void_matches else "")
     section("GS1 - SCHEDINA",dr._p(
-        f"Esito: {state}. "
+        f"Esito: {state}.{void_text} "
+        "ANN/OK o ANN/KO indica un evento annullato nella schedina con esito sportivo disponibile. "
+        "Il riepilogo delle selezioni resta basato sugli esiti sportivi. "
         f"{'Tre selezioni congelate prima dei risultati.' if rows else 'Nessuna schedina completa registrata.'} "
-        "Le partite sono già elencate nella sezione GS1 - OVER 2.5 o GS1 - NEAR; "
-        "qui viene mostrato soltanto il consuntivo della schedina.",styles["meta"]))
+        "Le partite sono già elencate nella sezione GS1 - OVER 2.5 o GS1 - NEAR.",
+        styles["meta"]))
     section("GS1 - BILANCIO VIRTUALE",dr._p(
-        f"Vinte {summary['wins']} | Perse {summary['losses']} | In attesa {summary['pending']} | "
-        f"Puntata EUR {STAKE:.2f} | Quota schedina {ODDS:.2f} | "
+        f"Vinte {summary['wins']} | Perse {summary['losses']} | Rimborsate {summary['refunded']} | "
+        f"In attesa {summary['pending']} | Puntata EUR {STAKE:.2f} | Quota iniziale {ODDS:.2f} | "
         f"Utile EUR {summary['profit']:+.2f} | Saldo EUR {summary['balance']:.2f}. "
-        "Quote ipotetiche, non quote bookmaker.",styles["meta"]))
+        "Se una partita non risulta conclusa entro 72 ore, quota 1; senza orario originario "
+        "il termine decorre dalla fine del giorno previsto. Quote virtuali stimate: "
+        "la quota iniziale e' ripartita in parti uguali tra le tre selezioni.",
+        styles["meta"]))
     story.extend([_engine_legend("Over25",styles),Spacer(1,2*mm)])
     section("CLASSIFICA OVER 2.5 - GIORNATA",_ranking_table(leaderboard(day,"Over25"),styles))
     section("CLASSIFICA OVER 2.5 - 7 GIORNI",_ranking_table(leaderboard(day,"Over25",weekly=True),styles))
