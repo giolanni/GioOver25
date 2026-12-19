@@ -4,10 +4,28 @@
     {
       "label": "Git pull all’apertura",
       "type": "process",
-      "command": "git",
-      "args": ["pull", "--ff-only"],
-      "options": { "cwd": "${workspaceFolder}" },
-      "runOptions": { "runOn": "folderOpen" },
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-NonInteractive",
+        "-Command",
+        "$p = Start-Process git -ArgumentList 'pull','--ff-only' -NoNewWindow -PassThru -ErrorAction Stop; if (-not $p.WaitForExit(30000)) { taskkill /PID $p.Id /T /F; Write-Host 'TIMEOUT - Git pull interrotto dopo 30 secondi' -ForegroundColor Red; exit 124 }; if ($p.ExitCode -eq 0) { Write-Host 'Git pull completato correttamente' -ForegroundColor Green } else { Write-Host 'Errore durante il Git pull' -ForegroundColor Red }; exit $p.ExitCode"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "GIT_TERMINAL_PROMPT": "0",
+          "GCM_INTERACTIVE": "false"
+        }
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
       "problemMatcher": []
     }
   ]
