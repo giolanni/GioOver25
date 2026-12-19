@@ -532,6 +532,24 @@ class Dashboard(tk.Tk):
         except (ValueError, TypeError):
             return float("-inf")
 
+    @classmethod
+    def ordered_ranking_rows(cls, rows, engine):
+        """V27: fascia ALTA prima di MEDIA, score decrescente nella fascia."""
+        if str(engine).strip().lower() != "v27":
+            return sorted(rows, key=cls.ranking_score, reverse=True)
+
+        def key(row):
+            band = str(row.get("Band", "") or "").strip().upper()
+            if band == "ALTA" or band.startswith("IMM-ALTA-"):
+                priority = 2
+            elif band == "MEDIA" or band.startswith("IMM-MEDIA-"):
+                priority = 1
+            else:
+                priority = 0
+            return priority, cls.ranking_score(row)
+
+        return sorted(rows, key=key, reverse=True)
+
     def show_live(self):
         self.history_controls.pack_forget()
         self.view = "live"
@@ -553,8 +571,10 @@ class Dashboard(tk.Tk):
         engine = self.engine.get()
         today = date.today().isoformat()
         history = HISTORY / engine / ("storico_ranking_" + engine + ".csv")
-        rows = sorted((r for r in csv_rows(history) if r.get("MatchDate", "").strip() == today),
-                      key=self.ranking_score, reverse=True)
+        rows = self.ordered_ranking_rows(
+            (r for r in csv_rows(history) if r.get("MatchDate", "").strip() == today),
+            engine,
+        )
         counts = {"OK": 0, "KO": 0, "PENDING": 0, "UNKNOWN": 0}
         finals = {"OK": 0, "KO": 0}
         alta_counts = {"OK": 0, "KO": 0, "PENDING": 0, "UNKNOWN": 0}
@@ -670,7 +690,7 @@ class Dashboard(tk.Tk):
         for row in history_rows + output_rows:
             key = (row.get("LeagueId"), row.get("MatchDate"), row.get("Home"), row.get("Away"))
             combined[key] = row
-        rows = sorted(combined.values(), key=self.ranking_score, reverse=True)
+        rows = self.ordered_ranking_rows(combined.values(), engine)
         kickoff_index = kickoff_times.index()
         visible = 0
         for row in rows:
