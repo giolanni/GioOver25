@@ -32,11 +32,9 @@ SaudiArabia_Division2;2026-12-19;Hottain;Afief
 SaudiArabia_Division2;2026-12-19;Wej SC;Al Taraji
 Argentina_PrimeraNacional;2026-12-19;Deportivo Madryn;Colon
 Aruba_DivisiondiHonor;2026-12-19;Dakota;Deportivo Nacional
+Australia_ALeague;2026-12-19;Wellington Phoenix;Auckland FC
 Australia_ALeague;2026-12-19;Brisbane Roar;WS Wanderers
-Australia_ALeague;2026-12-19;Melbourne City;Melbourne Victory
 Azerbaijan_PremierLeague;2026-12-19;Araz;Shamakhi
-Bangladesh_BFL;2026-12-19;Abahani Limited;Mohammedan
-Bangladesh_BFL;2026-12-19;City Club;Dhaka Wanderers
 Belgium_JupilerProLeague;2026-12-19;Beveren;KV Mechelen
 Belgium_JupilerProLeague;2026-12-19;Cercle Brugge;Waregem
 Belgium_JupilerProLeague;2026-12-19;Charleroi;Genk
@@ -129,6 +127,12 @@ Ghana_DivisionOneLeague;2026-12-19;Sankara Nationals;Northern City
 Ghana_DivisionOneLeague;2026-12-19;Steadfast;Kalibi SC
 Ghana_DivisionOneLeague;2026-12-19;VC Warriors;KAC Soccer
 Ghana_DivisionOneLeague;2026-12-19;Wa Power;Berekum City
+Japan_J1League;2026-12-19;Chiba;C-Osaka
+Japan_J1League;2026-12-19;Kyoto;Okayama
+Japan_J1League;2026-12-19;Mito;Tokyo
+Japan_J1League;2026-12-19;Nagoya;Hiroshima
+Japan_J1League;2026-12-19;Avispa Fukuoka;Shimizu
+Japan_J1League;2026-12-19;V-Varen Nagasaki;Urawa
 Japan_J1League;2026-12-19;Kashima;Verdy
 Japan_J1League;2026-12-19;Kobe;Yokohama M.
 Japan_J1League;2026-12-19;G-Osaka;Machida
@@ -136,7 +140,6 @@ Japan_J1League;2026-12-19;Kawasaki;Kashiwa
 Gibilterra_NationalLeague;2026-12-19;Europa FC;St Josephs
 Gibilterra_NationalLeague;2026-12-19;Lions Gibraltar;Europa Point
 HongKong_PremierLeague;2026-12-19;Eastern AA;Lee Man Warriors
-Indonesia_Championship_East;2026-12-19;De Red;Persela
 Indonesia_Championship_West;2026-12-19;Persiku Kudus;Persikad Depok
 Indonesia_Championship_West;2026-12-19;Persiraja Aceh;PSMS Medan
 England_PremierLeague;2026-12-19;Brentford;Newcastle
@@ -290,9 +293,6 @@ Malawi_SuperLeague;2026-12-19;Kamuzu Barracks;Masters FC
 Malawi_SuperLeague;2026-12-19;MAFCO;Mighty Wanderers
 Mali_PremiereDivision;2026-12-19;Djoliba;AS Kayes
 Mali_PremiereDivision;2026-12-19;Onze Createurs;Bougouba
-Myanmar_MLeague;2026-12-19;Ayeyawady;Sagaing Utd
-Myanmar_MLeague;2026-12-19;Myawady;Dagon
-Myanmar_MLeague;2026-12-19;Thitsar Arman;Yangon City
 Niger_SuperLigue;2026-12-19;Espoir;Niima
 Niger_SuperLigue;2026-12-19;Liberte;Nigelec
 Niger_SuperLigue;2026-12-19;Sahel;US Gendarmerie
@@ -411,7 +411,6 @@ Hungary_NBI;2026-12-19;Nyiregyhaza;Vasas
 Hungary_NBI;2026-12-19;Debrecen;Paks
 Hungary_NBI;2026-12-19;Ujpest;Ferencvaros
 USA_MLS;2026-12-19;Vancouver Whitecaps;New England Revolution
-Vietnam_VLeague2;2026-12-19;Long An;Becamex HCMC
 Vietnam_VLeague2;2026-12-19;Khanh Hoa;Van Hien
 Vietnam_VLeague2;2026-12-19;Hung Yen;Ho Chi Minh City
 Vietnam_VLeague2;2026-12-19;Thep Can Tho;Hue
