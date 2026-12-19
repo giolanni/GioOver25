@@ -397,7 +397,7 @@ def generate_results_report(day:date):
     permissive=frozen.get("permissive") or (permissive_ranked[0]["engine"] if permissive_ranked else "")
     second=frozen.get("permissive_second") or (
         permissive_ranked[1]["engine"] if permissive=="v31" and len(permissive_ranked)>1 else "")
-    def engine_section(title,engine,market="Over25",minimum=None,exclude=None):
+    def engine_section(title,engine,market="Over25",minimum=None,exclude=None,*,show_engine=True):
         if not engine:return
         rows=[r for r in dr._history(engine) if r.get("MatchDate")==day.isoformat()
               and r.get("PredictionDate","")<=day.isoformat()
@@ -406,7 +406,7 @@ def generate_results_report(day:date):
             rows=[r for r in rows if matchkey(r) not in exclude]
         if engine=="v27":
             rows=sorted(rows,key=dr._v27_sort_key)
-        section(f"{title} - {engine}",_results_with_summary(rows,market,styles,include_media=engine=="v27"))
+        section(f"{title} - {engine}" if show_engine else title,_results_with_summary(rows,market,styles,include_media=engine=="v27"))
         if rows:
             story.extend([dr._p(engine_description(engine),styles["meta"]),Spacer(1,2*mm)])
     engine_section("ALGORITMO CAUTO",cautious,minimum=70)
@@ -456,7 +456,8 @@ def generate_results_report(day:date):
         engine_section(variant.upper()+" - FASCIA AGGIUNTIVA",variant,"BTTS")
     for engine in dr.SPECIAL_ENGINES:
         if engine.startswith("vg"):
-            engine_section(engine.upper(),engine,"BTTS")
+            label=dr.SPECIAL_ENGINE_LABELS.get(engine)
+            engine_section(label or engine.upper(),engine,"BTTS",show_engine=label is None)
     story.extend([_engine_legend("BTTS",styles),Spacer(1,2*mm)])
     section("CLASSIFICA BTTS - GIORNATA",_ranking_table(leaderboard(day,"BTTS"),styles))
     section("CLASSIFICA BTTS - 7 GIORNI",_ranking_table(leaderboard(day,"BTTS",weekly=True),styles))

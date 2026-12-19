@@ -175,6 +175,11 @@ def _resolve_serie_d_group(reg, country, league):
 
 def resolve_match(reg,country,league,home,away):
  c=COUNTRY_MAP.get(country.upper(),country.title())
+ # Gli spareggi boliviani di promozione/retrocessione sono fuori campionato.
+ if norm(c)=="bolivia" and "divisionprofesional" in norm(league):
+  stages=("spareggio","playoff","relegation","promotion","retrocessione","promozione","descenso","ascenso")
+  if any(stage in norm(league) for stage in stages):
+   return None
  # Serie D: solo il girone dichiarato dal provider e' attendibile.
  # Non consentire al mapping squadre/fuzzy di aggirare questa regola.
  if norm(c)=="italy" and norm(league).startswith("seried"):

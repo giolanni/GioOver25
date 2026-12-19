@@ -28,7 +28,8 @@ V20_FAMILY = [
     "v20", "v20def", "v20select", "v20defselect",
 ]
 PERMISSIVE_EXCLUDED = {"v27", "v28", "v30", "veg90"}
-SPECIAL_ENGINES = ("v27", "v28", "v30", "veg90", "vg2.2", "vg2.6")
+SPECIAL_ENGINES = ("v27", "v28", "v30", "veg90", "vg2.2", "vg2.6", "vg3strict")
+SPECIAL_ENGINE_LABELS = {"vg3strict": "VG3 strict"}
 
 INK = colors.HexColor("#182230")
 MUTED = colors.HexColor("#667085")
@@ -553,6 +554,10 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
             "Filtro GOL ancora piu' restrittivo: segnale VG1 ALTA e MinGF nelle "
             "ultime 5 superiore a 2.6. E' pensato per produrre poche selezioni molto mirate."
         ),
+        "vg3strict": (
+            "Selezione GOL condivisa dalle prime due ALTA di VG3 e dalle prime due "
+            "del modello BTTS sui driver V25, con MinVenue almeno 7.5."
+        ),
     }
     for engine in SPECIAL_ENGINES:
         rows = results_by_engine.get(engine, [])
@@ -561,10 +566,10 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         market = "BTTS" if engine.startswith("vg") else "Over25"
         meta = _description(
             special_descriptions[engine],
-            _performance(engine, report_date, market=market, selected_only=engine in {"v27", "vg2.2", "vg2.6"}),
+            _performance(engine, report_date, market=market, selected_only=engine in {"v27", "vg2.2", "vg2.6", "vg3strict"}),
             styles,
         )
-        section(engine.upper(), _table(rows, styles, show_score=True, preserve_media=engine == "v27"), meta)
+        section(SPECIAL_ENGINE_LABELS.get(engine, engine.upper()), _table(rows, styles, show_score=True, preserve_media=engine == "v27"), meta)
 
     # Le sezioni BTTS vengono dopo tutti gli engine Over (V27, V28, V30, VEG90).
     goal_rows = _vg1_rows(results_by_engine.get("vg1", []))
