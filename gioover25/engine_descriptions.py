@@ -36,7 +36,7 @@ DESCRIPTIONS = {
     "vg2.6": "Variante BTTS VG1 con MinGFL5 >= 2.6.",
     "vg3": "BTTS su forma, sede e lega. ALTA da 66.",
     "vg3strict": "BTTS solo se VG3 e il modello sui driver V25 concordano nelle TOP2 del giorno.",
-    "veg90": "Selezione sperimentale Over 2.5 basata su expected goals.",
+    "veg90": "ALTA Over 2.5 invariata; quattro configurazioni MEDIA sperimentali, con appartenenze multiple e monitoraggio indipendente.",
 }
 
 def description(engine: str) -> str:
