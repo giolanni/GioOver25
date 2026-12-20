@@ -2,7 +2,7 @@ import csv
 import os
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -75,6 +75,61 @@ class TestSettlement(unittest.TestCase):
         self.save(['KO','OK',''])
         result,summary=report.ticket_summary(now=self.now('2026-01-10T18:00:00'))
         self.assertEqual(result['2026-01-10'][0],'PERSA');self.assertEqual(summary['profit'],-5)
+    def test_two_picks_are_frozen_and_not_replaced(self):
+        future=[{**r,'MatchDate':'2999-01-10'} for r in self.rows[:2]]
+        self.write(Path('tickets.csv'),[],report.FIELDS)
+        self.write(self.official,future,report.FIELDS)
+        with patch.object(report.kickoff_times,'index',return_value={}), patch.object(report.kickoff_times,'kickoff',return_value='15:00'):
+            self.assertEqual(report.freeze_tickets(),2)
+            self.write(self.official,future+[{**self.rows[2],'MatchDate':'2999-01-10'}],report.FIELDS)
+            self.assertEqual(report.freeze_tickets(),0)
+        self.assertEqual(len(report.dr._read_csv(Path('tickets.csv'))),2)
+
+    def test_two_pick_win_and_fractional_void(self):
+        self.write(Path('tickets.csv'),self.rows[:2],report.FIELDS)
+        self.save(['OK','OK'])
+        ticket,summary=report.ticket_summary(now=self.now('2026-01-10T18:00:00'))
+        self.assertEqual(ticket['2026-01-10'][0],'VINTA')
+        self.assertAlmostEqual(summary['profit'],5*(2**(2/3))-5)
+        self.save(['OK',''])
+        ticket,summary=report.ticket_summary(now=self.now('2026-01-13T14:00:00'))
+        self.assertEqual(ticket['2026-01-10'][0],'VINTA')
+        self.assertEqual(ticket['2026-01-10'][1][1]['Outcome'],'VOID')
+        self.assertAlmostEqual(summary['profit'],5*(2**(1/3))-5)
+
+    def test_two_pick_lost_pending_and_refunded(self):
+        self.write(Path('tickets.csv'),self.rows[:2],report.FIELDS)
+        self.save(['KO','OK'])
+        ticket,summary=report.ticket_summary(now=self.now('2026-01-10T18:00:00'))
+        self.assertEqual(ticket['2026-01-10'][0],'PERSA')
+        self.assertEqual(summary['profit'],-5)
+        self.save(['OK',''])
+        ticket,_=report.ticket_summary(now=self.now('2026-01-10T18:00:00'))
+        self.assertEqual(ticket['2026-01-10'][0],'IN ATTESA')
+        self.save(['',''])
+        ticket,summary=report.ticket_summary(now=self.now('2026-01-13T14:00:00'))
+        self.assertEqual(ticket['2026-01-10'][0],'RIMBORSATA')
+        self.assertEqual(summary['profit'],0)
+
+    def test_retrospective_two_pick_view_is_separate_from_balance(self):
+        self.write(Path('tickets.csv'),[],report.FIELDS)
+        rows=[{**self.rows[i], 'PredictionDate':'2026-01-10', 'Outcome':out}
+              for i,out in enumerate(['OK','KO'])]
+        self.write(self.official,rows,self.fields+['PredictionDate','Band','MinOverRateFull','DeltaGA'])
+        ticket=report.reconstruct_two_pick_ticket(date(2026,1,10))
+        self.assertEqual(ticket[0],'PERSA')
+        self.assertEqual(len(ticket[1]),2)
+        self.assertEqual(report.ticket_summary(now=self.now('2026-01-14T14:00:00'))[1]['losses'],0)
+        self.assertEqual(report.dr._read_csv(Path('tickets.csv')),[])
+        rows[0]['PredictionDate']='2026-01-11'
+        self.write(self.official,rows,self.fields+['PredictionDate'])
+        self.assertIsNone(report.reconstruct_two_pick_ticket(date(2026,1,10)))
+
+    def test_no_ticket_with_just_one_pick(self):
+        self.write(Path('tickets.csv'),self.rows[:1],report.FIELDS)
+        self.save(['OK'])
+        self.assertNotIn('2026-01-10',report.ticket_summary(now=self.now('2026-01-10T18:00:00'))[0])
+
     def test_freeze_saves_scheduled_kickoff(self):
         future=[{**r,'MatchDate':'2999-01-10'} for r in self.rows]
         self.write(Path('tickets.csv'),[],report.FIELDS)

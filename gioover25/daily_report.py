@@ -80,6 +80,30 @@ def _history(engine: str) -> list[dict]:
     return _read_csv(HISTORY_DIR / engine / f"storico_ranking_{engine}.csv")
 
 
+REPORT_PREDICTIONS_DIR = Path("data/storico/report_predictions")
+REPORT_PREDICTION_FIELDS = ("Engine", "Kind", "MatchDate", "PredictionDate", "LeagueId", "Home", "Away", "Score", "Band", "Reason")
+
+
+def _save_report_predictions(days, engine_rows):
+    """Record exactly the special-engine rows printed in the completed PDF."""
+    REPORT_PREDICTIONS_DIR.mkdir(parents=True, exist_ok=True)
+    for day in sorted(days):
+        rows = []
+        for engine, predictions in engine_rows.items():
+            selected = [r for r in predictions if _parse_date(r.get("MatchDate")) == day]
+            if not selected:
+                rows.append({"Engine": engine, "Kind": "EMPTY", "MatchDate": day.isoformat()})
+            for row in selected:
+                rows.append({**{k: row.get(k, "") for k in REPORT_PREDICTION_FIELDS},
+                             "Engine": engine, "Kind": "PICK"})
+        path = REPORT_PREDICTIONS_DIR / f"{day.isoformat()}.csv"
+        tmp = path.with_suffix(".tmp")
+        with tmp.open("w", encoding="utf-8-sig", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=REPORT_PREDICTION_FIELDS, delimiter=";", extrasaction="ignore")
+            writer.writeheader(); writer.writerows(rows)
+        tmp.replace(path)
+
+
 def _parse_date(value) -> date | None:
     try:
         return date.fromisoformat(str(value or "").strip())
@@ -571,6 +595,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
             "del modello BTTS sui driver V25, con MinVenue almeno 7.5."
         ),
     }
+    report_predictions = {}
     for engine in SPECIAL_ENGINES:
         rows = results_by_engine.get(engine, [])
         if engine == "v27":
@@ -583,6 +608,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         )
         if engine == "veg90":
             rows = veg90_monitor.unique_rows(rows)
+            report_predictions[engine] = rows
             performance = veg90_monitor.windows(_history(engine), report_date)
             section(engine.upper(), _table(rows, styles, engine=engine, records=band_records, show_score=True, preserve_media=True), meta)
             for label in (*veg90_monitor.BANDS, "COMPLESSIVO"):
@@ -593,6 +619,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
                 story.append(_p(f"{label} - Over 2.5 | {line}", styles["meta_stats"]))
             story.append(Spacer(1, 2*mm))
         else:
+            report_predictions[engine] = rows
             section(SPECIAL_ENGINE_LABELS.get(engine, engine.upper()), _table(rows, styles, engine=engine, records=band_records, show_score=True, preserve_media=engine == "v27"), meta)
 
     # Le sezioni BTTS vengono dopo tutti gli engine Over (V27, V28, V30, VEG90).
@@ -607,7 +634,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         _description(
             "GS1 e' un selettore Over 2.5 indipendente dagli engine di ranking, progettato per "
             "mettere a disposizione un gruppo ristretto di partite affidabili con cui costruire, "
-            "quando il programma giornaliero lo consente, una schedina da 3 Over 2.5. Combina la "
+            "una schedina da 2 o 3 Over 2.5, secondo le selezioni disponibili. Combina la "
             "frequenza Over storica minima delle due squadre con il peggioramento recente dei gol "
             "subiti (DeltaGA). Le ALTA costituiscono il nucleo piu' forte; MEDIA e Near ampliano "
             "il bacino quando servono alternative per completare il ticket.",
@@ -621,7 +648,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         _p(
             "Zona di osservazione vicina alle soglie GS1: MinOverFull >=0.70 e DeltaGA >=0.22. "
             "Non e' una selezione ufficiale GS1: e' il bacino di supporto per individuare possibili "
-            "alternative quando ALTA e MEDIA non bastano a costruire il ticket da 3 partite.",
+            "alternative per completare la schedina di 2 o 3 partite.",
             styles["meta"],
         ),
     )
@@ -645,6 +672,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         canvas.restoreState()
 
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
+    _save_report_predictions(match_dates, report_predictions)
     organize_reports()
     final_output = output if output.exists() else OUTPUT_DIR / "OLD" / output.name
     print(f"[REPORT] PDF giornaliero generato: {final_output}")

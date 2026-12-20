@@ -52,7 +52,7 @@ def freeze_tickets():
         for row in rows:unique.setdefault(matchkey(row),row)
         priority={"ALTA":0,"MEDIA":1,"PROX-ALTA":2,"PROX-MEDIA-DELTA":3,"PROX-MEDIA-OVER":4,"NEAR":3}
         picks=sorted(unique.values(),key=lambda r:(priority.get(r.get("Band"),9),-_num(r.get("MinOverRateFull")),-_num(r.get("DeltaGA")),matchkey(r)))[:3]
-        if len(picks)!=3:continue
+        if len(picks)<2:continue
         for i,row in enumerate(picks,1):
             existing.append({**{k:row.get(k,"") for k in FIELDS},"Rank":str(i),
                              "KickoffOriginario":kickoff_times.kickoff(row,kickoff_index) or ""})
@@ -110,7 +110,12 @@ def ticket_summary(*, now=None):
     void_keys={matchkey(row) for row in ledger}
     days={}
     added=[]
+    ticket_sizes={}
+    for row in tickets:
+        ticket_sizes[row.get("MatchDate","")]=ticket_sizes.get(row.get("MatchDate",""),0)+1
     for r in tickets:
+        if ticket_sizes.get(r.get("MatchDate","")) not in (2,3):
+            continue
         key=matchkey(r)
         actual=lookup.get(key,{})
         outcome=str(actual.get("Outcome","") or "").strip().upper()
@@ -147,7 +152,7 @@ def ticket_summary(*, now=None):
     # Quota totale 2.0 stimata ripartendo equamente le quote sulle 3 partite.
     per_leg=ODDS**(1.0/3.0)
     for day,rows in sorted(days.items()):
-        if len(rows)!=3:
+        if len(rows) not in (2,3):
             continue
         statuses=[r["Outcome"] for r in rows]
         if "KO" in statuses:
@@ -163,6 +168,100 @@ def ticket_summary(*, now=None):
         outcomes[day]=(status,sorted(rows,key=lambda r:int(r["Rank"])))
     return outcomes,{"wins":wins,"losses":losses,"pending":pending,"refunded":refunded,
                      "profit":profit,"balance":INITIAL+profit}
+
+def reconstruct_two_pick_ticket(day):
+    """Show a retrospective view only when the archived candidate set has two rows.
+
+    This is not a frozen ticket: timestamps and 72-hour settlement are unknown,
+    so it must never be written to the ticket history or the virtual balance.
+    """
+    if day >= date.today():
+        return None
+    iso=day.isoformat()
+    if any(r.get("MatchDate")==iso for r in dr._read_csv(TICKETS)):
+        return None
+    official=dr._read_csv(Path("data/storico/gs1_over/storico_gs1_over.csv"))
+    near=dr._read_csv(Path("data/storico/gs1_over/storico_gs1_over_near.csv"))
+    unique={}
+    for row in official+near:
+        if row.get("MatchDate")!=iso:
+            continue
+        key=matchkey(row)
+        previous=unique.get(key)
+        outcome=str(row.get("Outcome","") or "").strip().upper()
+        if previous is not None:
+            old=str(previous.get("Outcome","") or "").strip().upper()
+            if old in ("OK","KO") and outcome in ("OK","KO") and old!=outcome:
+                raise ValueError(f"GS1: esiti discordanti per {key}; ricostruzione bloccata")
+            if old in ("OK","KO"):
+                continue
+        unique[key]=row
+    rows=list(unique.values())
+    if len(rows)!=2 or any(dr._parse_date(r.get("PredictionDate")) is None or
+                           dr._parse_date(r.get("PredictionDate"))>day for r in rows):
+        return None
+    rows=_gs1_order(rows)
+    results=[str(r.get("Outcome","") or "").strip().upper() for r in rows]
+    state="PERSA" if "KO" in results else "VINTA" if all(x=="OK" for x in results) else "IN ATTESA"
+    return state,rows
+
+
+def _selected_forecast_row(engine, row):
+    """Historical fallback mirrors the engine's selection-only output policy."""
+    from .engines.factory import get_engine
+    module=get_engine(engine)
+    if engine=="vg3strict":
+        allowed=("ALTA",)
+    elif getattr(module,"SELECTION_ONLY",False):
+        allowed=getattr(module,"SELECTION_BANDS",("ALTA",))
+    else:
+        return True
+    band=str(row.get("Band","") or "").strip().upper()
+    if band.startswith("IMM-"):
+        base, _, suffix=band[4:].rpartition("-")
+        if suffix.isdigit():
+            band=base
+    return band in allowed
+
+
+def _report_engine_rows(engine, day, minimum=None):
+    history=[r for r in dr._history(engine) if r.get("MatchDate")==day.isoformat()]
+    path=dr.REPORT_PREDICTIONS_DIR / f"{day.isoformat()}.csv"
+    snapshot=dr._read_csv(path) if path.exists() else []
+    entries=[r for r in snapshot if r.get("Engine")==engine]
+    if path.exists() and engine in dr.SPECIAL_ENGINES:
+        if not entries:
+            print(f"[REPORT WARN] Manifest pronostici incompleto per {engine}: {path}")
+            return []
+        by_key={}
+        for row in history:
+            key=matchkey(row)
+            previous=by_key.get(key)
+            if previous is not None:
+                combined=dict(previous)
+                for field in ("HG","AG","Goals","Over25","BTTS"):
+                    old=str(previous.get(field,"") or "").strip().upper()
+                    new=str(row.get(field,"") or "").strip().upper()
+                    if old and new and old!=new:
+                        raise ValueError(f"Storico {engine}: risultati discordanti per {key}")
+                    if new:
+                        combined[field]=row[field]
+                by_key[key]=combined
+            else:
+                by_key[key]=row
+        output=[]
+        for forecast in entries:
+            if forecast.get("Kind")!="PICK":
+                continue
+            actual=by_key.get(matchkey(forecast),{})
+            # Keep band and score as shown in the forecast; only outcomes are updated.
+            output.append({**forecast, **{k:actual.get(k,"") for k in
+                           ("MatchStatus","HG","AG","Goals","Over25","BTTS")}})
+        return output
+    return [r for r in history if r.get("PredictionDate","")<=day.isoformat()
+            and (minimum is None or _num(r.get("Score"))>minimum)
+            and _selected_forecast_row(engine,r)]
+
 
 def leaderboard(day,market,weekly=False):
     start=day-timedelta(days=6) if weekly else day
@@ -400,9 +499,7 @@ def generate_results_report(day:date):
         permissive_ranked[1]["engine"] if permissive=="v31" and len(permissive_ranked)>1 else "")
     def engine_section(title,engine,market="Over25",minimum=None,exclude=None,*,show_engine=True):
         if not engine:return
-        rows=[r for r in dr._history(engine) if r.get("MatchDate")==day.isoformat()
-              and r.get("PredictionDate","")<=day.isoformat()
-              and (minimum is None or _num(r.get("Score"))>minimum)]
+        rows=_report_engine_rows(engine,day,minimum)
         if exclude:
             rows=[r for r in rows if matchkey(r) not in exclude]
         if engine=="v27":
@@ -436,6 +533,9 @@ def generate_results_report(day:date):
             engine_section(engine.upper(),engine,"Over25")
     tickets,summary=ticket_summary()
     state,rows=tickets.get(day.isoformat(),("NON FORMATA",[]))
+    reconstructed=reconstruct_two_pick_ticket(day) if not rows else None
+    if reconstructed:
+        state,rows=reconstructed
     ticket_keys={matchkey(r) for r in rows}
     for label,file in [("GS1 - OVER 2.5",Path("data/storico/gs1_over/storico_gs1_over.csv")),
                        ("GS1 - NEAR",Path("data/storico/gs1_over/storico_gs1_over_near.csv"))]:
@@ -444,23 +544,30 @@ def generate_results_report(day:date):
         section(label,_results_with_summary(gs1_rows,"Outcome",styles,gs1=True,
                                             ticket_keys=ticket_keys,ticket_void_keys=void_keys))
     if rows:
-        story.append(dr._p("Le tre selezioni della schedina sono evidenziate con una linea color oro.",styles["meta"]))
+        story.append(dr._p(f"Le {len(rows)} selezioni della schedina sono evidenziate con una linea color oro.",styles["meta"]))
     void_matches=[f"{r.get('Home','')} - {r.get('Away','')}" for r in rows if r.get("Outcome")=="VOID"]
     void_text=(f" Partite annullate (quota 1): {', '.join(void_matches)}." if void_matches else "")
+    if reconstructed:
+        ticket_text=(f"Ricostruzione a posteriori di 2 selezioni archiviate; esito sportivo attuale: {state}. "
+                     "Non e' una schedina congelata: non sono verificabili l'orario della giocata o "
+                     "eventuali recuperi dopo 72 ore. Ricostruzione esclusa dal bilancio virtuale. ")
+    elif rows:
+        ticket_text=f"Esito: {state}.{void_text} {len(rows)} selezioni congelate prima dei risultati. "
+    else:
+        ticket_text="Esito: NON FORMATA. Nessuna schedina di almeno 2 selezioni registrata. "
     section("GS1 - SCHEDINA",dr._p(
-        f"Esito: {state}.{void_text} "
-        "ANN/OK o ANN/KO indica un evento annullato nella schedina con esito sportivo disponibile. "
+        ticket_text + "ANN/OK o ANN/KO indica un evento annullato nella schedina con esito sportivo disponibile. "
         "Il riepilogo delle selezioni resta basato sugli esiti sportivi. "
-        f"{'Tre selezioni congelate prima dei risultati.' if rows else 'Nessuna schedina completa registrata.'} "
         "Le partite sono già elencate nella sezione GS1 - OVER 2.5 o GS1 - NEAR.",
         styles["meta"]))
     section("GS1 - BILANCIO VIRTUALE",dr._p(
         f"Vinte {summary['wins']} | Perse {summary['losses']} | Rimborsate {summary['refunded']} | "
-        f"In attesa {summary['pending']} | Puntata EUR {STAKE:.2f} | Quota iniziale {ODDS:.2f} | "
+        f"In attesa {summary['pending']} | Puntata EUR {STAKE:.2f} | Quota stimata per selezione {ODDS**(1/3):.3f} | "
         f"Utile EUR {summary['profit']:+.2f} | Saldo EUR {summary['balance']:.2f}. "
         "Se una partita non risulta conclusa entro 72 ore, quota 1; senza orario originario "
         "il termine decorre dalla fine del giorno previsto. Quote virtuali stimate: "
-        "la quota iniziale e' ripartita in parti uguali tra le tre selezioni.",
+        "quota totale indicativa 2,00 con 3 selezioni o circa 1,59 con 2; "
+        "gli eventi annullati hanno quota 1.",
         styles["meta"]))
     story.extend([_engine_legend("Over25",styles),Spacer(1,2*mm)])
     section("CLASSIFICA OVER 2.5 - GIORNATA",_ranking_table(leaderboard(day,"Over25"),styles))

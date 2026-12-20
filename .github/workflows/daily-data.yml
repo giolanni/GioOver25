@@ -67,6 +67,7 @@ jobs:
             data/output_report
             data/storico/gs1_over
             data/storico/report_selections
+            data/storico/report_predictions
             data/storico/ranking
             data/storico/risultati
             data/analysis/score_bands/empirical_bands.csv
@@ -115,4 +116,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
 
