@@ -12,6 +12,7 @@ from reportlab.lib.units import mm
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,PageBreak
 from . import daily_report as dr
 from . import kickoff_times
+from . import veg90_monitor
 from .engine_descriptions import description as engine_description
 from .team_names import normalize_team_name
 
@@ -406,7 +407,23 @@ def generate_results_report(day:date):
             rows=[r for r in rows if matchkey(r) not in exclude]
         if engine=="v27":
             rows=sorted(rows,key=dr._v27_sort_key)
-        section(f"{title} - {engine}" if show_engine else title,_results_with_summary(rows,market,styles,include_media=engine=="v27"))
+        if engine == "veg90":
+            rows = veg90_monitor.unique_rows(rows)
+            stats = veg90_monitor.band_stats(rows)
+            summary = []
+            for label in (*veg90_monitor.BANDS, "COMPLESSIVO"):
+                group = stats[label]
+                parts = []
+                for key in ("Over25", "Over15", "BTTS"):
+                    item = group[key]
+                    parts.append(f"{key}: OK {item['ok']} KO {item['ko']} "
+                                 f"{veg90_monitor.format_market(item)}")
+                summary.append(dr._p(f"{label} | " + " | ".join(parts)
+                                     + f" | Attesa {group['pending']}", styles["meta_stats"]))
+            section(title, [*summary, Spacer(1, 1.5*mm),
+                            _results_table(rows, market, styles, preserve_media=True)])
+        else:
+            section(f"{title} - {engine}" if show_engine else title,_results_with_summary(rows,market,styles,include_media=engine=="v27"))
         if rows:
             story.extend([dr._p(engine_description(engine),styles["meta"]),Spacer(1,2*mm)])
     engine_section("ALGORITMO CAUTO",cautious,minimum=70)
