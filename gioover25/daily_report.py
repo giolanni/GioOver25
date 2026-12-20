@@ -18,6 +18,7 @@ from reportlab.platypus import (
 from .report_retention import organize_reports
 from .engines.factory import get_available_engines
 from . import kickoff_times
+from . import veg90_monitor
 
 OUTPUT_DIR = Path("data/output_report")
 HISTORY_DIR = Path("data/storico/ranking")
@@ -543,8 +544,8 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
             "forte tendenza Over recente e crescita dei gol fatti rispetto allo storico."
         ),
         "veg90": (
-            "Selettore sperimentale Over 2.5 ad alta affidabilita: mostra le selezioni "
-            "prodotte da VEG90, senza modificare i criteri degli altri engine."
+            "ALTA invariata; quattro MEDIE sperimentali. Una partita puo appartenere "
+            "a piu MEDIE: le statistiche per fascia non sono sommabili."
         ),
         "vg2.2": (
             "Filtro GOL selettivo derivato da VG1: mantiene segnali VG1 ALTA con "
@@ -566,10 +567,22 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         market = "BTTS" if engine.startswith("vg") else "Over25"
         meta = _description(
             special_descriptions[engine],
-            _performance(engine, report_date, market=market, selected_only=engine in {"v27", "vg2.2", "vg2.6", "vg3strict"}),
+            _performance(engine, report_date, market=market, selected_only=engine in {"v27", "veg90", "vg2.2", "vg2.6", "vg3strict"}),
             styles,
         )
-        section(SPECIAL_ENGINE_LABELS.get(engine, engine.upper()), _table(rows, styles, show_score=True, preserve_media=engine == "v27"), meta)
+        if engine == "veg90":
+            rows = veg90_monitor.unique_rows(rows)
+            performance = veg90_monitor.windows(_history(engine), report_date)
+            section(engine.upper(), _table(rows, styles, show_score=True, preserve_media=True), meta)
+            for label in (*veg90_monitor.BANDS, "COMPLESSIVO"):
+                line = " | ".join(
+                    f"{period}: {veg90_monitor.format_market(groups[label]['Over25'])}"
+                    for period, groups in performance.items()
+                )
+                story.append(_p(f"{label} - Over 2.5 | {line}", styles["meta_stats"]))
+            story.append(Spacer(1, 2*mm))
+        else:
+            section(SPECIAL_ENGINE_LABELS.get(engine, engine.upper()), _table(rows, styles, show_score=True, preserve_media=engine == "v27"), meta)
 
     # Le sezioni BTTS vengono dopo tutti gli engine Over (V27, V28, V30, VEG90).
     goal_rows = _vg1_rows(results_by_engine.get("vg1", []))
