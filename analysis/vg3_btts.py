@@ -22,6 +22,21 @@ def rows(path):
         yield from csv.DictReader(handle, delimiter=";")
 
 
+def archive_rows(path, folder, audit, invalid_results_leagues):
+    """Skip non-match CSVs with a visible diagnostic, keeping iteration streaming."""
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle, delimiter=";")
+        required = {"MatchDate", "Home", "Away", "HG", "AG"}
+        missing = required - set(reader.fieldnames or ())
+        if missing:
+            audit["invalid_schema_files"] += 1
+            if folder == "risultati":
+                invalid_results_leagues.add(path.stem)
+            print(f"[VG3 WARN] Storico escluso: {path} (colonne mancanti: {', '.join(sorted(missing))}).")
+            return
+        yield from reader
+
+
 def key(row, league):
     return date.fromisoformat(row["MatchDate"].strip()), league.strip(), row["Home"].strip(), row["Away"].strip()
 
@@ -32,17 +47,21 @@ def archive():
     banned = set()
     audit = Counter()
     sources = {}
+    invalid_results_leagues = set()
     for folder in ("risultati", "ranking", "gs1_over"):
         paths = sorted((ROOT / folder).rglob("*.csv"))
         audit[folder + "_files"] = len(paths)
         source_keys = set()
         for path in paths:
-            for row in rows(path):
+            # Liquidations are ticket bookkeeping, not a match-results archive.
+            if folder == "gs1_over" and path.name == "liquidazioni_void.csv":
+                continue
+            for row in archive_rows(path, folder, audit, invalid_results_leagues):
                 audit[folder + "_rows"] += 1
                 league = row.get("LeagueId", path.stem)
                 try:
                     k = key(row, league)
-                except (ValueError, AttributeError):
+                except (KeyError, ValueError, AttributeError):
                     audit["invalid_key_rows"] += 1
                     continue
                 if league.startswith("Australia_") or k[0].year < 2025 or not all(k[1:]):
@@ -64,6 +83,8 @@ def archive():
     audit["awarded"] = len(banned)
     finals = {k: next(iter(v)) for k, v in scores.items() if len(v) == 1 and k not in banned}
     audit["finals"] = len(finals)
+    # Expose affected leagues so the daily engine can suppress unreliable signals.
+    audit["invalid_results_leagues"] = invalid_results_leagues
     return finals, {k: next(iter(v)) for k, v in vg1.items() if len(v) == 1}, audit
 
 
@@ -165,12 +186,13 @@ def train(finals, vg1):
         print("VG1 archived ALTA", start, end, sum(actual), len(actual))
 
 
-def rank(finals, path, output):
+def rank(finals, path, output, invalid_leagues=None):
+    invalid_leagues = invalid_leagues or set()
     model = json.loads(MODEL.read_text())
     targets = {key(row, row["LeagueId"]) for row in rows(path)}
     result = []
     for k, x in replay(finals, targets):
-        p = probability(x, model) if x is not None and not k[1].startswith("Australia_") else None
+        p = probability(x, model) if x is not None and not k[1].startswith("Australia_") and k[1] not in invalid_leagues else None
         band = "NESSUN-SEGNALE" if p is None else "ALTA" if p >= model["alta"] else "BASSA"
         result.append((k, p, band))
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -194,4 +216,4 @@ if __name__ == "__main__":
     if args.train:
         train(finals, vg1)
     else:
-        rank(finals, args.rank, args.output)
+        rank(finals, args.rank, args.output, audit.get("invalid_results_leagues"))
