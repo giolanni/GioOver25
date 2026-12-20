@@ -1272,6 +1272,15 @@ def append_results(
     from .results_report import update_reports
     update_reports(input_file)
 
+    # Report sperimentale VEG90: un solo storico, statistiche disaggregate.
+    from .veg90_monitor import write_snapshot
+    veg90_dir = Path("data/storico/ranking/veg90")
+    try:
+        write_snapshot(veg90_dir / "storico_ranking_veg90.csv",
+                       veg90_dir / "statistiche_veg90.csv", date.today())
+    except (OSError, ValueError) as exc:
+        print(f"[VEG90][WARN] Statistiche non aggiornate: {exc}")
+
     rebuild_league_over_map()
 
     archive_file = archive_input_results(
