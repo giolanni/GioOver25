@@ -69,6 +69,7 @@ jobs:
             data/storico/report_selections
             data/storico/ranking
             data/storico/risultati
+            data/analysis/score_bands/empirical_bands.csv
             data/classifiche
           )
           for path in "${paths[@]}"; do
@@ -114,3 +115,4 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+

@@ -1313,6 +1313,8 @@ def _run_post_update_tasks(full_analysis: bool = False, verbose: bool = False) -
             ),
         ]
 
+    commands.append(("calibrazione fasce empiriche", [sys.executable, "-m", "analysis.metrics.empirical_bands"]))
+
     commands.append(
         (
             "classifica leghe fascia alta per engine",
@@ -1404,3 +1406,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

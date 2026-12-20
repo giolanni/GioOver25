@@ -19,6 +19,7 @@ from .report_retention import organize_reports
 from .engines.factory import get_available_engines
 from . import kickoff_times
 from . import veg90_monitor
+from analysis.metrics import empirical_bands
 
 OUTPUT_DIR = Path("data/output_report")
 HISTORY_DIR = Path("data/storico/ranking")
@@ -230,7 +231,7 @@ def _p(text, style):
     return Paragraph(safe, style)
 
 
-def _table(rows: list[dict], styles, *, show_score=True, gs1=False, vg1=False, preserve_media=False):
+def _table(rows: list[dict], styles, *, engine="", records=None, show_score=True, gs1=False, vg1=False, preserve_media=False):
     if not rows:
         return _p("NESSUN PRONOSTICO OGGI", styles["empty"])
 
@@ -266,6 +267,14 @@ def _table(rows: list[dict], styles, *, show_score=True, gs1=False, vg1=False, p
         ] for r in rows]
         widths = [13*mm, 37*mm, 98*mm, 27*mm]
 
+    records = records or {}
+    metrics = [empirical_bands.lookup(engine, r, records,
+               _parse_date(r.get("PredictionDate")) or _parse_date(r.get("MatchDate"))) for r in rows]
+    headers.append("Verifica")
+    for cells, metric in zip(data, metrics):
+        cells.append(f"{float(metric['HitRate']):.0f}% ({metric['TestOK']}/{metric['TestTotal']}){'*' if metric.get('BestTrain') == 'YES' else ''}" if metric else "-")
+    # The report area is 190 mm wide; reserve space for the empirical result.
+    widths = [w * (159 / 175) for w in widths] + [26*mm]
     table = Table([headers] + data, colWidths=widths, repeatRows=1, hAlign="LEFT")
     commands = [
         ("BACKGROUND", (0,0), (-1,0), INK),
@@ -281,10 +290,10 @@ def _table(rows: list[dict], styles, *, show_score=True, gs1=False, vg1=False, p
         ("LEFTPADDING", (0,0), (-1,-1), 4),
         ("RIGHTPADDING", (0,0), (-1,-1), 4),
     ]
-    if vg1:
-        for idx, row in enumerate(rows, start=1):
-            score = _num(row.get("Score"))
-            bg = VG_LOW if score < 68 else VG_MID if score < 72 else VG_HIGH
+    for idx, metric in enumerate(metrics, start=1):
+        if metric:
+            rate = float(metric["HitRate"])
+            bg = colors.HexColor("#B5E4C5" if rate >= 80 else "#D0EDDA" if rate >= 70 else "#E6F4EA" if rate >= 60 else "#F2F4F7")
             commands.append(("BACKGROUND", (0,idx), (-1,idx), bg))
     table.setStyle(TableStyle(commands))
     return table
@@ -398,6 +407,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
     organize_reports()
     output = OUTPUT_DIR / f"GioOver_{date_label}.pdf"
     styles = _styles()
+    band_records = empirical_bands.load_records()
 
     cautious_ranked = _rank_engines(V20_FAMILY, report_date)
     if cautious_ranked:
@@ -461,6 +471,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
     story = [
         _p("GioOver - Pronostici giornalieri", styles["title"]),
         _p(display_date, styles["subtitle"]),
+        _p("Fasce: snapshot " + (next(iter(band_records.values())).get("AsOf", "sconosciuto") if band_records else "non disponibile"), styles["meta"]),
         Spacer(1, 4*mm),
     ]
 
@@ -494,7 +505,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
             "famiglia V20 disponibile oggi produce selezioni ALTA; viene mantenuto il migliore "
             "settimanale come riferimento."
         )
-    section("ALGORITMO CAUTO", _table(c_rows, styles),
+    section("ALGORITMO CAUTO", _table(c_rows, styles, engine=cautious["engine"], records=band_records),
             _description(cautious_text,
                          _alta_performance(cautious["engine"], report_date), styles))
 
@@ -506,7 +517,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         f"Selezione fuori dalla famiglia V20: {permissive['engine']}, scelto sulle ALTA "
         "Over 2.5 degli ultimi 7 giorni tra gli engine ammessi; almeno 5 esiti quando disponibili."
     )
-    section("ALGORITMO PERMISSIVO", _table(p_rows, styles),
+    section("ALGORITMO PERMISSIVO", _table(p_rows, styles, engine=permissive["engine"], records=band_records),
             _description(permissive_text,
                          _alta_performance(permissive["engine"], report_date), styles))
     if permissive_second is not None:
@@ -524,7 +535,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         ]
         section(
             "PERMISSIVO - SECONDA SCELTA",
-            _table(second_rows, styles),
+            _table(second_rows, styles, engine=permissive_second["engine"], records=band_records),
             _description(f"{permissive_second['engine']} affianca V31 per aumentare il numero di opportunita'; sono escluse le partite gia' indicate da V31.",
                          _alta_performance(permissive_second["engine"], report_date), styles),
         )
@@ -573,7 +584,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
         if engine == "veg90":
             rows = veg90_monitor.unique_rows(rows)
             performance = veg90_monitor.windows(_history(engine), report_date)
-            section(engine.upper(), _table(rows, styles, show_score=True, preserve_media=True), meta)
+            section(engine.upper(), _table(rows, styles, engine=engine, records=band_records, show_score=True, preserve_media=True), meta)
             for label in (*veg90_monitor.BANDS, "COMPLESSIVO"):
                 line = " | ".join(
                     f"{period}: {veg90_monitor.format_market(groups[label]['Over25'])}"
@@ -582,17 +593,17 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
                 story.append(_p(f"{label} - Over 2.5 | {line}", styles["meta_stats"]))
             story.append(Spacer(1, 2*mm))
         else:
-            section(SPECIAL_ENGINE_LABELS.get(engine, engine.upper()), _table(rows, styles, show_score=True, preserve_media=engine == "v27"), meta)
+            section(SPECIAL_ENGINE_LABELS.get(engine, engine.upper()), _table(rows, styles, engine=engine, records=band_records, show_score=True, preserve_media=engine == "v27"), meta)
 
     # Le sezioni BTTS vengono dopo tutti gli engine Over (V27, V28, V30, VEG90).
     goal_rows = _vg1_rows(results_by_engine.get("vg1", []))
-    section("GOL - VG1", _table(goal_rows, styles, vg1=True),
-            _description("Engine dedicato al mercato GOL/BTTS. Score >65: giallo 65-67.9, arancio 68-71.9, verde >=72.",
+    section("GOL - VG1", _table(goal_rows, styles, engine="vg1", records=band_records, vg1=True),
+            _description("Engine dedicato al mercato GOL/BTTS.",
                          _performance("vg1", report_date, market="BTTS", min_score=65), styles))
 
     section(
         "GS1 - OVER 2.5",
-        _table(gs1_rows, styles, gs1=True),
+        _table(gs1_rows, styles, engine="gs1_over", records=band_records, gs1=True),
         _description(
             "GS1 e' un selettore Over 2.5 indipendente dagli engine di ranking, progettato per "
             "mettere a disposizione un gruppo ristretto di partite affidabili con cui costruire, "
@@ -606,7 +617,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
     )
     section(
         "GS1 OVER - NEAR",
-        _table(gs1_near_rows or [], styles, gs1=True),
+        _table(gs1_near_rows or [], styles, engine="gs1_over", records=band_records, gs1=True),
         _p(
             "Zona di osservazione vicina alle soglie GS1: MinOverFull >=0.70 e DeltaGA >=0.22. "
             "Non e' una selezione ufficiale GS1: e' il bacino di supporto per individuare possibili "
@@ -618,6 +629,7 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
     story += [
         Spacer(1, 3*mm),
         _p("LEGENDA", styles["section"]),
+        _p("Verifica: OK e totale nel periodo cronologico di verifica retrospettiva della fascia; verde piu intenso indica rendimento storico piu alto. L'asterisco indica la fascia candidata migliore nel periodo precedente, confermata dai requisiti minimi di verifica. Il trattino indica dati insufficienti o non confrontabili. Non e una probabilita garantita.", styles["legend"]),
         _p("ALTA = confidenza elevata. MEDIA-ALTA = fascia MEDIA con score >70. "
            "IMM = almeno una squadra ha meno di 5 partite pregresse; il numero finale e' il totale "
            "delle gare pregresse delle due squadre. GOL = entrambe le squadre segnano. "
@@ -637,3 +649,4 @@ def generate_daily_report(*, results_by_engine: dict[str, list[dict]], gs1_rows:
     final_output = output if output.exists() else OUTPUT_DIR / "OLD" / output.name
     print(f"[REPORT] PDF giornaliero generato: {final_output}")
     return final_output
+
