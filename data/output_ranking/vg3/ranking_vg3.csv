@@ -1,7 +1,7 @@
 ﻿MatchDate;LeagueId;Home;Away;Score;Band;ExpectedGoals;Round;PredictionDate;HomeSourceLeagueId;AwaySourceLeagueId;CompetitionGroup;Reason;RankingGapScore;HomeAttackScore;AwayAttackScore;HomeDefenseWeaknessScore;AwayDefenseWeaknessScore;HomeLast10OverScore;AwayLast10OverScore;HomeVenueOverScore;AwayVenueOverScore;BTTSProfileScore;AlgorithmVersion
 2026-12-21;Camerun_EliteOne;Aigle Moungo;Dynamo Douala;67.84943312514639;ALTA;;;2026-12-21;Camerun_EliteOne;Camerun_EliteOne;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;England_SouthernLeaguePremierCentral;Redditch;Worcester;66.74371621579944;ALTA;;;2026-12-21;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;AntiguaBarbuda_ABFAPremierLeague;Potters;Garden Stars;64.88400968295566;BASSA;;;2026-12-21;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-21;AntiguaBarbuda_ABFAPremierLeague;Potters;Garden Stars;64.53742070121284;BASSA;;;2026-12-21;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Aruba_DivisiondiHonor;Bubali;River Plate;64.48999302400358;BASSA;;;2026-12-21;Aruba_DivisiondiHonor;Aruba_DivisiondiHonor;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Vietnam_VLeague1;Hai Phong;Ho Chi Minh;61.39034429142419;BASSA;;;2026-12-21;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;SaudiArabia_ProfessionalLeague;Al-Ittihad FC;Al Shabab;60.630669955385926;BASSA;;;2026-12-21;SaudiArabia_ProfessionalLeague;SaudiArabia_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
@@ -14,6 +14,7 @@
 2026-12-21;England_PremierLeague;Chelsea;Aston Villa;58.272017483293105;BASSA;;;2026-12-21;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Vietnam_VLeague1;Hanoi FC;Nam Dinh;57.89605013652531;BASSA;;;2026-12-21;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Oman_ProfessionalLeague;Ibri;Al Nahda;57.77088531013403;BASSA;;;2026-12-21;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-21;Giamaica_PremierLeague;Waterhouse;Portmore;57.189754597675034;BASSA;;;2026-12-21;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Spain_LaLiga2;Celta Vigo B;Eldense;56.85122931753811;BASSA;;;2026-12-21;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Cipro_CyprusLeague;Krasava;Omonia Aradippou;56.665604090996744;BASSA;;;2026-12-21;Cipro_CyprusLeague;Cipro_CyprusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Oman_ProfessionalLeague;Al Shabab;Saham;56.64074999145593;BASSA;;;2026-12-21;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
@@ -39,8 +40,8 @@
 2026-12-21;Israele_LeumitLeague;Maccabi Jaffa;Ashdod;52.69052643720491;BASSA;;;2026-12-21;Israele_LeumitLeague;Israele_LeumitLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Tunisia_Ligue2;Bouchamma;Moknine;52.15513900191818;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Nigeria_NPFL;Ranchers Bees;Kun Khalifa;51.632121118734055;BASSA;;;2026-12-21;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Giamaica_PremierLeague;Chapelton;Montego Bay;51.5898568430878;BASSA;;;2026-12-21;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Oman_ProfessionalLeague;Fanja SC;Sur Club;51.47230615855973;BASSA;;;2026-12-21;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-21;Giamaica_PremierLeague;Chapelton;Montego Bay;51.43864965426129;BASSA;;;2026-12-21;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Tunisia_Ligue2;AS Agareb;Soliman;51.23521472378463;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Etiopia_PremierLeague;Negele Arsi Ketema;Welwalo Adigrat;51.17335693764511;BASSA;;;2026-12-21;Etiopia_PremierLeague;Etiopia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
 2026-12-21;Turkey_SuperLig;Trabzonspor;Kocaelispor;51.15653408053438;BASSA;;;2026-12-21;Turkey_SuperLig;Turkey_SuperLig;;VG3 BTTS;;;;;;;;;;;3.0.0
