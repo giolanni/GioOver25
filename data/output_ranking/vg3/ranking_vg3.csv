@@ -1,69 +1,50 @@
 ﻿MatchDate;LeagueId;Home;Away;Score;Band;ExpectedGoals;Round;PredictionDate;HomeSourceLeagueId;AwaySourceLeagueId;CompetitionGroup;Reason;RankingGapScore;HomeAttackScore;AwayAttackScore;HomeDefenseWeaknessScore;AwayDefenseWeaknessScore;HomeLast10OverScore;AwayLast10OverScore;HomeVenueOverScore;AwayVenueOverScore;BTTSProfileScore;AlgorithmVersion
-2026-12-21;Camerun_EliteOne;Aigle Moungo;Dynamo Douala;67.84943312514639;ALTA;;;2026-12-21;Camerun_EliteOne;Camerun_EliteOne;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;England_SouthernLeaguePremierCentral;Redditch;Worcester;66.74371621579944;ALTA;;;2026-12-21;England_SouthernLeaguePremierCentral;England_SouthernLeaguePremierCentral;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;AntiguaBarbuda_ABFAPremierLeague;Potters;Garden Stars;64.53742070121284;BASSA;;;2026-12-21;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Aruba_DivisiondiHonor;Bubali;River Plate;64.48999302400358;BASSA;;;2026-12-21;Aruba_DivisiondiHonor;Aruba_DivisiondiHonor;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Vietnam_VLeague1;Hai Phong;Ho Chi Minh;61.39034429142419;BASSA;;;2026-12-21;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;SaudiArabia_ProfessionalLeague;Al-Ittihad FC;Al Shabab;60.630669955385926;BASSA;;;2026-12-21;SaudiArabia_ProfessionalLeague;SaudiArabia_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Qatar_QSL;Lusail;Al Gharafa;60.63018525453001;BASSA;;;2026-12-21;Qatar_QSL;Qatar_QSL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Turkey_1Lig;Manisa FK;Sariyer;59.27234581407864;BASSA;;;2026-12-21;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Israele_LigathaAl;M. Haifa;M. Tel Aviv;59.228513581325274;BASSA;;;2026-12-21;Israele_LigathaAl;Israele_LigathaAl;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Israele_LeumitLeague;Hapoel Kfar Shalem;Bnei Yehuda;58.98011103231138;BASSA;;;2026-12-21;Israele_LeumitLeague;Israele_LeumitLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Myanmar_MLeague;Chinland;Shan Utd;58.817648711057245;BASSA;;;2026-12-21;Myanmar_MLeague;Myanmar_MLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Spain_LaLiga;Ath. Bilbao;Betis;58.69552511689198;BASSA;;;2026-12-21;Spain_LaLiga;Spain_LaLiga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;England_PremierLeague;Chelsea;Aston Villa;58.272017483293105;BASSA;;;2026-12-21;England_PremierLeague;England_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Vietnam_VLeague1;Hanoi FC;Nam Dinh;57.89605013652531;BASSA;;;2026-12-21;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Oman_ProfessionalLeague;Ibri;Al Nahda;57.77088531013403;BASSA;;;2026-12-21;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Giamaica_PremierLeague;Waterhouse;Portmore;57.189754597675034;BASSA;;;2026-12-21;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Spain_LaLiga2;Celta Vigo B;Eldense;56.85122931753811;BASSA;;;2026-12-21;Spain_LaLiga2;Spain_LaLiga2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Cipro_CyprusLeague;Krasava;Omonia Aradippou;56.665604090996744;BASSA;;;2026-12-21;Cipro_CyprusLeague;Cipro_CyprusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Oman_ProfessionalLeague;Al Shabab;Saham;56.64074999145593;BASSA;;;2026-12-21;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;SaudiArabia_Division1;Al Jeel;Al Bukiryah;56.62452790526585;BASSA;;;2026-12-21;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Turkey_1Lig;Mardin 1969;Pendikspor;56.515347114483404;BASSA;;;2026-12-21;Turkey_1Lig;Turkey_1Lig;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;SaudiArabia_Division1;Al Ula;Al Taee;56.11446806355595;BASSA;;;2026-12-21;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Portugal_LigaPortugal;Famalicao;FC Porto;56.09821303650906;BASSA;;;2026-12-21;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Mauritania_Ligue1;Tevragh-Zeina;Kaedi;56.076616157329;BASSA;;;2026-12-21;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;SaudiArabia_Division1;Al Orubah;Al Wehda;55.48494452396936;BASSA;;;2026-12-21;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Vietnam_VLeague1;Bac Ninh;Thanh Hoa;55.45843791156657;BASSA;;;2026-12-21;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Kenya_PremierLeague;Police FC;Gor Mahia;55.41783295507665;BASSA;;;2026-12-21;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;India_ISL;Mumbai City;Inter Kashi;55.33280393876856;BASSA;;;2026-12-21;India_ISL;India_ISL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Mauritania_Ligue1;Pompiers;Nouadhibou;55.2607829680769;BASSA;;;2026-12-21;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Vietnam_VLeague1;Da Nang;Cong An Ha Noi;55.05545368756292;BASSA;;;2026-12-21;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Indonesia_SuperLeague;Isenmulang Kalteng;PSM Makassar;54.851773968632564;BASSA;;;2026-12-21;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Kenya_PremierLeague;Tusker;3K FC;54.61915431058063;BASSA;;;2026-12-21;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;US Tataouine;ES Beni-Khalled;54.54471381255338;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Israele_LeumitLeague;Ironi Modiin;H. Kfar Saba;54.25875852387665;BASSA;;;2026-12-21;Israele_LeumitLeague;Israele_LeumitLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Romania_Superliga;Univ. Craiova;Otelul;54.10511849779019;BASSA;;;2026-12-21;Romania_Superliga;Romania_Superliga;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;SaudiArabia_ProfessionalLeague;Al Riyadh;Al Hilal;54.01086034535372;BASSA;;;2026-12-21;SaudiArabia_ProfessionalLeague;SaudiArabia_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Portugal_LigaPortugal;Rio Ave;Benfica;53.95760200825227;BASSA;;;2026-12-21;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Cipro_CyprusLeague;Ol. Nicosia;Pafos;53.91586440241585;BASSA;;;2026-12-21;Cipro_CyprusLeague;Cipro_CyprusLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Israele_LeumitLeague;Maccabi Jaffa;Ashdod;52.69052643720491;BASSA;;;2026-12-21;Israele_LeumitLeague;Israele_LeumitLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;Bouchamma;Moknine;52.15513900191818;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Nigeria_NPFL;Ranchers Bees;Kun Khalifa;51.632121118734055;BASSA;;;2026-12-21;Nigeria_NPFL;Nigeria_NPFL;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Oman_ProfessionalLeague;Fanja SC;Sur Club;51.47230615855973;BASSA;;;2026-12-21;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Giamaica_PremierLeague;Chapelton;Montego Bay;51.43864965426129;BASSA;;;2026-12-21;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;AS Agareb;Soliman;51.23521472378463;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Etiopia_PremierLeague;Negele Arsi Ketema;Welwalo Adigrat;51.17335693764511;BASSA;;;2026-12-21;Etiopia_PremierLeague;Etiopia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Turkey_SuperLig;Trabzonspor;Kocaelispor;51.15653408053438;BASSA;;;2026-12-21;Turkey_SuperLig;Turkey_SuperLig;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Kenya_PremierLeague;Mara Sugar;Muranga;50.7789999407253;BASSA;;;2026-12-21;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Kenya_PremierLeague;Ulinzi Stars;APS Bomet;50.71747601975636;BASSA;;;2026-12-21;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Oman_ProfessionalLeague;Sohar;Al Nasr;50.130635091341524;BASSA;;;2026-12-21;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Azerbaijan_PremierLeague;Imisli FK;Sabah FC;49.70396020617206;BASSA;;;2026-12-21;Azerbaijan_PremierLeague;Azerbaijan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Azerbaijan_PremierLeague;Safa Baku;Qarabag;49.655264767032065;BASSA;;;2026-12-21;Azerbaijan_PremierLeague;Azerbaijan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Mauritania_Ligue1;Police;SNIM;49.284113715049855;BASSA;;;2026-12-21;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Ghana_DivisionOneLeague;Dormaa;Mighty Royals;49.04428678811168;BASSA;;;2026-12-21;Ghana_DivisionOneLeague;Ghana_DivisionOneLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Kenya_PremierLeague;Migori;Bandari;48.7072065572261;BASSA;;;2026-12-21;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;CongoDr_Ligue1;Sanga Balende;Simba;48.541692277653;BASSA;;;2026-12-21;CongoDr_Ligue1;CongoDr_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Ghana_DivisionOneLeague;Ebony FC;Pac Academy;48.23173113193553;BASSA;;;2026-12-21;Ghana_DivisionOneLeague;Ghana_DivisionOneLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;Megrine;Chebba;48.16498693930673;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Etiopia_PremierLeague;Ethiopia Nigd Bank;Hadiya Hossana;47.77088356864823;BASSA;;;2026-12-21;Etiopia_PremierLeague;Etiopia_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Kenya_PremierLeague;Shabana;KCB;47.5655610328385;BASSA;;;2026-12-21;Kenya_PremierLeague;Kenya_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;EM Mahdia;Stade Soussien;47.18674182006308;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;CongoDr_Ligue1;Saint-Luc;Don Bosco;45.974274171325895;BASSA;;;2026-12-21;CongoDr_Ligue1;CongoDr_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;BS Bouhajla;AS Gabes;45.72059940448177;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;OC Kerkennah;Sporting Ben Arous;44.35574960200507;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Tunisia_Ligue2;Msaken;Sfax Railways;43.884415798231956;BASSA;;;2026-12-21;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
-2026-12-21;Australia_ALeague;Macarthur FC;Central Coast Mariners;;NESSUN-SEGNALE;;;2026-12-21;Australia_ALeague;Australia_ALeague;;Lega australiana esclusa;;;;;;;;;;;3.0.0
-2026-12-21;Norway_Eliteserien;HamKam;Kongsvinger;;NESSUN-SEGNALE;;;2026-12-21;Norway_Eliteserien;Norway_Eliteserien;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-12-21;Qatar_QSL;Al Mesaimeer;Al Arabi;;NESSUN-SEGNALE;;;2026-12-21;Qatar_QSL;Qatar_QSL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
-2026-12-21;Qatar_QSL;Umm-Salal;Shamal;;NESSUN-SEGNALE;;;2026-12-21;Qatar_QSL;Qatar_QSL;;Meno di 5 gare per squadra nei 180 giorni precedenti;;;;;;;;;;;3.0.0
+2026-12-22;England_ProfessionalDevelopmentLeague;Bolton U21;Wigan U21;70.11732862672403;ALTA;;;2026-12-22;England_ProfessionalDevelopmentLeague;England_ProfessionalDevelopmentLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;England_ProfessionalDevelopmentLeague;Sheffield Wed U21;Peterborough U21;68.56252254528768;ALTA;;;2026-12-22;England_ProfessionalDevelopmentLeague;England_ProfessionalDevelopmentLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;England_ProfessionalDevelopmentLeague;Hull U21;Huddersfield U21;66.7948707324747;ALTA;;;2026-12-22;England_ProfessionalDevelopmentLeague;England_ProfessionalDevelopmentLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Indonesia_SuperLeague;Java United;PSS Sleman;65.21492480971978;BASSA;;;2026-12-22;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;England_SouthernLeaguePremierSouth;Taunton;Frome;63.44367485403468;BASSA;;;2026-12-22;England_SouthernLeaguePremierSouth;England_SouthernLeaguePremierSouth;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Indonesia_SuperLeague;PSIM Yogyakarta;Garudayaksa;62.90706567826301;BASSA;;;2026-12-22;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;India_ISL;Goa;Mohun Bagan;62.531162217986115;BASSA;;;2026-12-22;India_ISL;India_ISL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Vietnam_VLeague1;Gia Lai;Hong Linh Ha Tinh;62.262787397227825;BASSA;;;2026-12-22;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;AntiguaBarbuda_ABFAPremierLeague;Aston Villa;Freemansville;61.75575525455799;BASSA;;;2026-12-22;AntiguaBarbuda_ABFAPremierLeague;AntiguaBarbuda_ABFAPremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Aruba_DivisiondiHonor;Estrella;Racing Club Aruba;61.668840732265416;BASSA;;;2026-12-22;Aruba_DivisiondiHonor;Aruba_DivisiondiHonor;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Indonesia_SuperLeague;Persebaya;Persik Kediri;61.45622000526155;BASSA;;;2026-12-22;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Portugal_LigaPortugal2;FC Porto B;Sporting B;60.93442218047637;BASSA;;;2026-12-22;Portugal_LigaPortugal2;Portugal_LigaPortugal2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Indonesia_SuperLeague;Dewa United;Bali United;60.571870970277594;BASSA;;;2026-12-22;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Portugal_LigaPortugal;Braga;Academico Viseu;59.574732775095505;BASSA;;;2026-12-22;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Vietnam_VLeague1;Phu Dong Ninh Binh;Viettel;59.36427635739891;BASSA;;;2026-12-22;Vietnam_VLeague1;Vietnam_VLeague1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Mauritania_Ligue1;Armee;Douane;59.15884858039247;BASSA;;;2026-12-22;Mauritania_Ligue1;Mauritania_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Azerbaijan_PremierLeague;Sumqayit;Kapaz;58.6154552807537;BASSA;;;2026-12-22;Azerbaijan_PremierLeague;Azerbaijan_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;India_ISL;Bengaluru FC;Punjab;58.46290665853896;BASSA;;;2026-12-22;India_ISL;India_ISL;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Indonesia_SuperLeague;Persijap Jepara;Persija Jakarta;58.02718415589403;BASSA;;;2026-12-22;Indonesia_SuperLeague;Indonesia_SuperLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Portugal_LigaPortugal;Sporting;Estoril;57.09316099394801;BASSA;;;2026-12-22;Portugal_LigaPortugal;Portugal_LigaPortugal;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Camerun_EliteTwo;Fortuna Mfou;Elecsport;56.04473527998501;BASSA;;;2026-12-22;Camerun_EliteTwo;Camerun_EliteTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Wales_CymruPremier;Caernarfon;Haverfordwest;55.9059058674651;BASSA;;;2026-12-22;Wales_CymruPremier;Wales_CymruPremier;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Oman_ProfessionalLeague;Dhofar;Bahla;55.65544493390719;BASSA;;;2026-12-22;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Oman_ProfessionalLeague;Al Msnaa;Al Seeb;55.592745662657286;BASSA;;;2026-12-22;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;SaudiArabia_Division1;Al-Raed;Al Jandal;55.52051049387919;BASSA;;;2026-12-22;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Uganda_PremierLeague;Police;URA SC;55.36923022366999;BASSA;;;2026-12-22;Uganda_PremierLeague;Uganda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;SaudiArabia_Division1;Al Zulfi;Al Okhdood;55.049979115931755;BASSA;;;2026-12-22;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Oman_ProfessionalLeague;Al Samail;Oman Club;54.7065953096732;BASSA;;;2026-12-22;Oman_ProfessionalLeague;Oman_ProfessionalLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Tunisia_LigueProfessionnelle1;Esperance Tunis;Zarzis;54.30213148324974;BASSA;;;2026-12-22;Tunisia_LigueProfessionnelle1;Tunisia_LigueProfessionnelle1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Siria_PremierLeague;Damascus Al Ahli;Hottin;54.26399149417315;BASSA;;;2026-12-22;Siria_PremierLeague;Siria_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;England_LeagueOne;Mansfield;Leyton Orient;54.22108864552004;BASSA;;;2026-12-22;England_LeagueOne;England_LeagueOne;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Giamaica_PremierLeague;Arnett Gardens;Racing United;54.14720969879598;BASSA;;;2026-12-22;Giamaica_PremierLeague;Giamaica_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;CongoDr_Ligue1;Malole;St Eloi Lupopo;53.907940639146645;BASSA;;;2026-12-22;CongoDr_Ligue1;CongoDr_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Camerun_EliteTwo;Tonnerre;Atlantic;53.766235950737155;BASSA;;;2026-12-22;Camerun_EliteTwo;Camerun_EliteTwo;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;SaudiArabia_Division1;Jeddah;Al Anwar;53.7233895184712;BASSA;;;2026-12-22;SaudiArabia_Division1;SaudiArabia_Division1;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Tunisia_Ligue2;Kalaa;Olympique Kef;52.87984648095924;BASSA;;;2026-12-22;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Tunisia_Ligue2;Korba;Kasserine;52.25319125991131;BASSA;;;2026-12-22;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Tunisia_Ligue2;Jendouba Sport;CO Medenine;50.867529222165196;BASSA;;;2026-12-22;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Iran_AzadeganLeague;Mes Kerman;Pars Janoobi Jam;49.36215704376304;BASSA;;;2026-12-22;Iran_AzadeganLeague;Iran_AzadeganLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Iran_AzadeganLeague;Saipa;Fard;48.67960659654359;BASSA;;;2026-12-22;Iran_AzadeganLeague;Iran_AzadeganLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Uganda_PremierLeague;Maroons;Express;47.53469548397574;BASSA;;;2026-12-22;Uganda_PremierLeague;Uganda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Siria_PremierLeague;Al Nawaeir;Qamishli;47.47321355973212;BASSA;;;2026-12-22;Siria_PremierLeague;Siria_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Tunisia_Ligue2;Stade Gabesien;Kairouanaise;47.30948676437396;BASSA;;;2026-12-22;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Tunisia_Ligue2;Redeyef;Ariana;47.1929742655494;BASSA;;;2026-12-22;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Siria_PremierLeague;Al Ittihad Aleppo;Tishreen;46.28088403873829;BASSA;;;2026-12-22;Siria_PremierLeague;Siria_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Uganda_PremierLeague;Mbarara City;BUL;46.24101367406866;BASSA;;;2026-12-22;Uganda_PremierLeague;Uganda_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Siria_PremierLeague;Tishreen;Al Wahda;45.92242132262873;BASSA;;;2026-12-22;Siria_PremierLeague;Siria_PremierLeague;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Tunisia_Ligue2;Ksour Essef;Gafsa;44.19255446737978;BASSA;;;2026-12-22;Tunisia_Ligue2;Tunisia_Ligue2;;VG3 BTTS;;;;;;;;;;;3.0.0
+2026-12-22;Algeria_Ligue1;Belouizdad;JS Kabylie;43.552202659639704;BASSA;;;2026-12-22;Algeria_Ligue1;Algeria_Ligue1;;VG3 BTTS;;;;;;;;;;;3.0.0

@@ -1,0 +1,10 @@
+﻿Engine;Kind;MatchDate;PredictionDate;LeagueId;Home;Away;Score;Band;Reason
+v27;PICK;2026-12-22;2026-12-22;England_ProfessionalDevelopmentLeague;Bolton U21;Wigan U21;91.83;ALTA;"PRO: attacco casa positivo | attacco trasferta positivo | difesa trasferta vulnerabile | difesa casa vulnerabile | trend over recente casa | trend over recente trasferta | profilo over interno positivo | profilo over esterno positivo | alta tendenza BTTS || CONTRO: v22 monitora possibile sopravvalutazione weak_ga || V27_OVER25_ATTACK_AWAYGA: HomeAttack=13.000 (>=12.428); AwayGA5=2.200 (>=2.20)"
+v27;PICK;2026-12-22;2026-12-22;Portugal_LigaPortugal;Sporting;Estoril;67.08;ALTA;"PRO: attacco casa positivo | difesa trasferta vulnerabile | trend over recente trasferta | profilo over interno positivo | profilo over esterno positivo || CONTRO: ospite poco prolifico: rischio 1-0 / 2-0 | v22 monitora possibile sopravvalutazione weak_ga | trend over casa non forte | BTTS basso: possibile partita a senso unico || V27_OVER25_ATTACK_AWAYGA: HomeAttack=13.000 (>=12.428); AwayGA5=2.200 (>=2.20)"
+v28;EMPTY;2026-12-22;;;;;;;
+v30;PICK;2026-12-22;2026-12-22;England_ProfessionalDevelopmentLeague;Hull U21;Huddersfield U21;90.0;ALTA;V30 STRONG: maturity=8 (home=10, away=8), MinOverL5=0.80, AvgGFL5=3.00, AvgGFFull=2.52, DeltaGFL5=+0.48
+veg90;PICK;2026-12-22;2026-12-22;England_ProfessionalDevelopmentLeague;Sheffield Wed U21;Peterborough U21;90.0;ALTA;"VEG90 SELECTED: EG=5.4, MinGA_L5=2.0, MinOver_L5=0.80; Band=ALTA; ALTA thresholds EG>=5.0, MinGA>=1.2, MinOver>=0.8"
+vg2.2;EMPTY;2026-12-22;;;;;;;
+vg2.6;EMPTY;2026-12-22;;;;;;;
+vg3strict;PICK;2026-12-22;2026-12-22;England_ProfessionalDevelopmentLeague;Bolton U21;Wigan U21;70.11732862672403;ALTA;VG3 #1 | BTTS su V25 #1 (70.10) | MinVenue=10.00
+vg3strict;PICK;2026-12-22;2026-12-22;England_ProfessionalDevelopmentLeague;Sheffield Wed U21;Peterborough U21;68.56252254528768;ALTA;VG3 #2 | BTTS su V25 #2 (70.00) | MinVenue=8.33
