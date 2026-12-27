@@ -1,0 +1,10 @@
+﻿Engine;Kind;MatchDate;PredictionDate;LeagueId;Home;Away;Score;Band;Reason
+v27;PICK;2026-12-27;2026-12-27;Camerun_EliteOne;Dynamo Douala;Canon Yaounde;65.49;MEDIA;"PRO: attacco casa positivo | trend over recente casa | profilo over interno positivo | alta tendenza BTTS || CONTRO: ospite poco prolifico: rischio 1-0 / 2-0 | trend over trasferta non forte | profilo over esterno debole || V27_MEDIA: HomeAttack=12.410 (>=11.000); AwayGA5=2.200 (>=1.70)"
+v27;PICK;2026-12-27;2026-12-27;Bahrain_PremierLeague;Al Khalidiyah;Sitra;60.71;MEDIA;"PRO: attacco casa positivo | trend over recente casa | profilo over interno positivo || CONTRO: ospite poco prolifico: rischio 1-0 / 2-0 | trend over trasferta non forte | profilo over esterno debole | BTTS basso: possibile partita a senso unico || V27_MEDIA: HomeAttack=13.000 (>=11.000); AwayGA5=1.800 (>=1.70)"
+v27;PICK;2026-12-27;2026-12-27;Scotland_Premiership;Hearts;Hibernian;84.58;MEDIA;"PRO: attacco casa positivo | difesa trasferta vulnerabile | difesa casa vulnerabile | trend over recente casa | trend over recente trasferta | profilo over interno positivo | profilo over esterno positivo | alta tendenza BTTS || CONTRO: ospite poco prolifico: rischio 1-0 / 2-0 | v22 monitora possibile sopravvalutazione weak_ga || V27_MEDIA: HomeAttack=13.000 (>=11.000); AwayGA5=1.800 (>=1.70)"
+v28;EMPTY;2026-12-27;;;;;;;
+v30;EMPTY;2026-12-27;;;;;;;
+veg90;EMPTY;2026-12-27;;;;;;;
+vg2.2;EMPTY;2026-12-27;;;;;;;
+vg2.6;EMPTY;2026-12-27;;;;;;;
+vg3strict;EMPTY;2026-12-27;;;;;;;
