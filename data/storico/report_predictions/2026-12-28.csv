@@ -1,0 +1,11 @@
+﻿Engine;Kind;MatchDate;PredictionDate;LeagueId;Home;Away;Score;Band;Reason
+v27;PICK;2026-12-28;2026-12-28;England_IsthmianLeaguePremierDivision;Cray Wanderers;Whyteleafe;76.62;MEDIA;"PRO: attacco casa positivo | attacco trasferta positivo | difesa trasferta vulnerabile | difesa casa vulnerabile | trend over recente casa | trend over recente trasferta | profilo over interno positivo | profilo over esterno positivo | alta tendenza BTTS || CONTRO: v22 monitora possibile sopravvalutazione weak_ga || V27_MEDIA: HomeAttack=11.820 (>=11.000); AwayGA5=2.400 (>=1.70)"
+v27;PICK;2026-12-28;2026-12-28;England_SouthernLeaguePremierSouth;Uxbridge;Chertsey;72.47;MEDIA;"PRO: attacco casa positivo | attacco trasferta positivo | difesa trasferta vulnerabile | trend over recente casa | trend over recente trasferta | profilo over interno positivo | profilo over esterno positivo | alta tendenza BTTS || CONTRO: v22 monitora possibile sopravvalutazione weak_ga || V27_MEDIA: HomeAttack=11.540 (>=11.000); AwayGA5=2.400 (>=1.70)"
+v27;PICK;2026-12-28;2026-12-28;England_IsthmianLeaguePremierDivision;Ramsgate;Chatham;73.33;MEDIA;"PRO: attacco casa positivo | attacco trasferta positivo | difesa trasferta vulnerabile | trend over recente casa | profilo over interno positivo | profilo over esterno positivo || CONTRO: v22 monitora possibile sopravvalutazione weak_ga | trend over trasferta non forte | BTTS basso: possibile partita a senso unico || V27_MEDIA: HomeAttack=13.000 (>=11.000); AwayGA5=2.000 (>=1.70)"
+v27;PICK;2026-12-28;2026-12-28;Giamaica_PremierLeague;Montego Bay;Racing United;69.04;MEDIA;"PRO: attacco casa positivo | attacco trasferta positivo | trend over recente casa || CONTRO: trend over trasferta non forte | profilo over interno debole | profilo over esterno debole | BTTS basso: possibile partita a senso unico || V27_MEDIA: HomeAttack=13.000 (>=11.000); AwayGA5=1.800 (>=1.70)"
+v28;EMPTY;2026-12-28;;;;;;;
+v30;EMPTY;2026-12-28;;;;;;;
+veg90;EMPTY;2026-12-28;;;;;;;
+vg2.2;EMPTY;2026-12-28;;;;;;;
+vg2.6;EMPTY;2026-12-28;;;;;;;
+vg3strict;EMPTY;2026-12-28;;;;;;;
