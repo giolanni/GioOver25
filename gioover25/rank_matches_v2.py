@@ -560,6 +560,20 @@ def infer_next_round(matches: list) -> int:
     return max(match.round for match in matches) + 1
 
 
+def infer_fixture_round(league_id: str, matches: list, match_date: date) -> int:
+    """For QSL Cup, keep a multi-day round open for fixtures yet to play."""
+    if league_id != "Qatar_QSL_CUP":
+        return infer_next_round(matches)
+    previous = [(d, m.round) for m in matches if (d := _match_date(m)) and d < match_date]
+    if not previous:
+        return 1
+    latest_date = max(d for d, _ in previous)
+    latest_round = max(r for d, r in previous if d == latest_date)
+    if 0 < (match_date - latest_date).days <= 3:
+        return latest_round
+    return max(r for _, r in previous) + 1
+
+
 def score_value(score, field: str):
     return getattr(score, field, "")
 
@@ -949,7 +963,7 @@ def _rank_rows(
         ]
 
         target_matches = histories.get(league_id, [])
-        round_number = infer_next_round(target_matches)
+        round_number = infer_fixture_round(league_id, target_matches, match_date_value)
         statistics_before_round = infer_next_round(statistics_matches)
 
         match_stats = build_match_statistics(

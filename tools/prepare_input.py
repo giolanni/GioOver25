@@ -116,12 +116,24 @@ def _has_competition_qualifier_gap(source, target):
  """True se il nome sorgente aggiunge qualificatori strutturali assenti nel target."""
  src=re.findall(r"[a-z]+|\d+",unicodedata.normalize("NFKD",source).encode("ascii","ignore").decode().casefold())
  dst=re.findall(r"[a-z]+|\d+",unicodedata.normalize("NFKD",target).encode("ascii","ignore").decode().casefold())
- structural={"group","gruppo","division","league","liga","national","fnl"}
+ structural={"group","gruppo","division","league","liga","national","fnl","cup","coppa"}
  extra_numbers={x for x in src if x.isdigit()}-{x for x in dst if x.isdigit()}
  extra_structural={x for x in src if x in structural}-{x for x in dst if x in structural}
  return bool(extra_numbers or extra_structural)
 
+def _qatar_qsl_cup_source(country, league):
+ """The provider's QSL Cup is distinct from the domestic QSL league."""
+ c=COUNTRY_MAP.get(country.upper(),country.title())
+ n=norm(league)
+ return norm(c)=="qatar" and (n.startswith("qslcup") or n in {"starscup","qatarstarscup","qatarqslcup","coppaqsl"})
+
+
+def _qatar_qsl_cup_id(reg):
+ return next((r.league_id for r in reg if r.league_id=="Qatar_QSL_CUP"),None)
+
+
 def resolve(reg,country,league):
+ if _qatar_qsl_cup_source(country,league):return _qatar_qsl_cup_id(reg)
  c=COUNTRY_MAP.get(country.upper(),country.title());cand=[r for r in reg if norm(r.country)==norm(c)]
  # Barriera di genere: una competizione esplicitamente femminile non deve mai
  # ricadere per fuzzy matching su una lega maschile (es. Serie A Women -> Serie A).
@@ -174,6 +186,8 @@ def _resolve_serie_d_group(reg, country, league):
  return lid if any(r.league_id==lid for r in reg) else None
 
 def resolve_match(reg,country,league,home,away):
+ # Resolve this cup before team mappings: the same teams play in the league.
+ if _qatar_qsl_cup_source(country,league):return _qatar_qsl_cup_id(reg)
  c=COUNTRY_MAP.get(country.upper(),country.title())
  # Gli spareggi boliviani di promozione/retrocessione sono fuori campionato.
  if norm(c)=="bolivia" and "divisionprofesional" in norm(league):
