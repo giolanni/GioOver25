@@ -1,0 +1,8 @@
+﻿Engine;Kind;MatchDate;PredictionDate;LeagueId;Home;Away;Score;Band;Reason
+v27;PICK;2026-12-30;2026-12-30;Scotland_Premiership;Rangers;Dundee FC;74.58;MEDIA;"PRO: attacco casa positivo | difesa trasferta vulnerabile | trend over recente casa | trend over recente trasferta | profilo over interno positivo | profilo over esterno positivo | alta tendenza BTTS || CONTRO: ospite poco prolifico: rischio 1-0 / 2-0 | v22 monitora possibile sopravvalutazione weak_ga || V27_MEDIA: HomeAttack=12.750 (>=11.000); AwayGA5=2.000 (>=1.70)"
+v28;EMPTY;2026-12-30;;;;;;;
+v30;EMPTY;2026-12-30;;;;;;;
+veg90;PICK;2026-12-30;2026-12-30;Giamaica_PremierLeague;Humble Lions;Treasure Beach;90.0;ALTA;"VEG90 SELECTED: EG=5.34, MinGA_L5=4.2, MinOver_L5=0.80; Band=ALTA; ALTA thresholds EG>=5.0, MinGA>=1.2, MinOver>=0.8"
+vg2.2;EMPTY;2026-12-30;;;;;;;
+vg2.6;EMPTY;2026-12-30;;;;;;;
+vg3strict;EMPTY;2026-12-30;;;;;;;
