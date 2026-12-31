@@ -1,60 +1,43 @@
 ﻿LeagueId;MatchDate;Home;Away
-Algeria_Ligue1;2026-12-30;Belouizdad;Constantine
-Algeria_Ligue2;2026-12-30;Saida;Kolea
-Algeria_Ligue2;2026-12-30;WA Mostaganem;Harrach
-SaudiArabia_Division1;2026-12-30;Al Saqer;Hajer
-SaudiArabia_Division1;2026-12-30;Damac;Al Jabalain
-SaudiArabia_Division1;2026-12-30;Al Adalah;Al Zulfi
-Australia_ALeague;2026-12-30;Brisbane Roar;Perth Glory
-Cambogia_CPL;2026-12-30;Svay Rieng;Phnom Penh Crown
-Camerun_EliteOne;2026-12-30;Bamenda;Victoria United
-Camerun_EliteOne;2026-12-30;Stade Renard;Aigle Moungo
-Camerun_EliteOne;2026-12-30;Unisport Bafang;Colombe
-CongoDr_Ligue1;2026-12-30;AC Rangers;Celeste
-CongoDr_Ligue1;2026-12-30;Aigles du Congo;MK Etancheite
-EmiratiArabi_UAELeague;2026-12-30;Al-Ahli Dubai;Ittihad Kalba
-EmiratiArabi_UAELeague;2026-12-30;Al-Wahda;Hatta
-EmiratiArabi_UAELeague;2026-12-30;Al-Jazira;Bani Yas
-Giamaica_PremierLeague;2026-12-30;Dunbeholden;Montego Bay
-Giamaica_PremierLeague;2026-12-30;Humble Lions;Treasure Beach
-Giordania_PremierLeague;2026-12-30;Al Buqaa;Shabab Al Ordon
-Giordania_PremierLeague;2026-12-30;Al Faisaly Amman;Al Salt
-England_PremierLeague;2026-12-30;Coventry;Brentford
-England_PremierLeague;2026-12-30;Crystal Palace;Bournemouth
-England_PremierLeague;2026-12-30;Fulham;Arsenal
-England_PremierLeague;2026-12-30;Manchester Utd;Sunderland
-England_PremierLeague;2026-12-30;Newcastle;Nottingham
-England_PremierLeague;2026-12-30;Aston Villa;Liverpool
-England_PremierLeague;2026-12-30;Ipswich;Chelsea
-Iraq_StarsLeague;2026-12-30;Al Minaa;Al Shorta
-Iraq_StarsLeague;2026-12-30;Al Naft;Al Zawraa
-Iraq_StarsLeague;2026-12-30;Al Quwa Al Jawiya;Al Golan
-Iraq_StarsLeague;2026-12-30;Newroz;Erbil
-NorthernIreland_NIFLPremiership;2026-12-30;C. Rangers;Glentoran
-Israele_LigathaAl;2026-12-30;H. Haifa;Netanya
-Israele_LigathaAl;2026-12-30;Hap. Ramat Gan;H. Tel Aviv
-Israele_LigathaAl;2026-12-30;M. Tel Aviv;H. Beer Sheva
-Mauritania_Ligue1;2026-12-30;Chemal;Armee
-Mauritania_Ligue1;2026-12-30;Police;Nouadhibou
-Oman_ProfessionalLeague;2026-12-30;Oman Club;Ibri
-Oman_ProfessionalLeague;2026-12-30;Al Nahda;Fanja SC
-Oman_ProfessionalLeague;2026-12-30;Al Seeb;Al Shabab
-Portugal_LigaPortugal;2026-12-30;Estoril;Alverca
-Portugal_LigaPortugal2;2026-12-30;Benfica B;Sporting B
-Portugal_LigaPortugal2;2026-12-30;Feirense;Tondela
-Portugal_LigaPortugal2;2026-12-30;Lusitania FC;Leiria
-Ruanda_PremierLeague;2026-12-30;Al-Hilal Omdurman;Amagaju
-Scotland_Premiership;2026-12-30;Aberdeen;Motherwell
-Scotland_Premiership;2026-12-30;Dundee Utd;Celtic
-Scotland_Premiership;2026-12-30;Hibernian;St. Mirren
-Scotland_Premiership;2026-12-30;Kilmarnock;Falkirk
-Scotland_Premiership;2026-12-30;Rangers;Dundee FC
-Scotland_Premiership;2026-12-30;St. Johnstone;Hearts
-Tanzania_LigiKuuBara;2026-12-30;Fountain Gate;Geita Gold
-Tanzania_LigiKuuBara;2026-12-30;Young Africans;Azam
-Uganda_PremierLeague;2026-12-30;Entebbe UPPC;Villa
-Zambia_SuperLeague;2026-12-30;Chirundu Utd;Mufulira
-Zambia_SuperLeague;2026-12-30;Green Buffaloes;Kabwe
-Zambia_SuperLeague;2026-12-30;Green Eagles;Nkwazi
-Zambia_SuperLeague;2026-12-30;Makeni All Stars;Trident
-Zambia_SuperLeague;2026-12-30;Mufulira;Red Arrows
+SaudiArabia_ProfessionalLeague;2026-12-31;Al Ettifaq;Al Fayha
+SaudiArabia_ProfessionalLeague;2026-12-31;Al Kholood;Al Hazem
+SaudiArabia_ProfessionalLeague;2026-12-31;Al-Ittihad FC;Al-Taawon
+SaudiArabia_Division1;2026-12-31;Damac;Al Jabalain
+Australia_ALeague;2026-12-31;Central Coast Mariners;Melbourne City
+CongoDr_Ligue1;2026-12-31;Maniema;FC Renaissance
+Wales_CymruPremier;2026-12-31;Airbus;Connah's Q.
+Wales_CymruPremier;2026-12-31;Cardiff Metropolitan;Barry
+Wales_CymruPremier;2026-12-31;TNS;Holywell
+Wales_CymruPremier;2026-12-31;Ammanford;Trefelin
+Giamaica_PremierLeague;2026-12-31;Waterhouse;Chapelton
+Giamaica_PremierLeague;2026-12-31;Cavalier;Mount Pleasant
+Giamaica_PremierLeague;2026-12-31;Portmore;Arnett Gardens
+Giamaica_PremierLeague;2026-12-31;Racing United;Molynes
+Giamaica_PremierLeague;2026-12-31;Tivoli;Tru-Juice
+Giordania_PremierLeague;2026-12-31;Doqarah;Al Ramtha
+Iraq_StarsLeague;2026-12-31;Al Karkh;Zakho
+Iraq_StarsLeague;2026-12-31;Duhok;Al Kahraba
+Iraq_StarsLeague;2026-12-31;Al Gharraf;Al Karma
+Iraq_StarsLeague;2026-12-31;Naft Missan;Karbala
+NorthernIreland_NIFLChampionship;2026-12-31;Ards;Ballinamallard
+NorthernIreland_NIFLChampionship;2026-12-31;Strabane Athletic;Warrenpoint
+Israele_LigaAlefNorth;2026-12-31;Hapoel Tirat Karmel;H. Migdal HaEmek
+Israele_LigaAlefNorth;2026-12-31;Nahariya;Maccabi Nujeidat Ahmad
+Israele_LigaAlefSouth;2026-12-31;Jerusalem FC;Shimshon Tel Aviv
+Israele_LigaAlefSouth;2026-12-31;H. Herzliya;Kfar Saba 1928
+Israele_LigaAlefSouth;2026-12-31;SC Dimona;M. Ironi Ashdod
+Israele_LigaAlefSouth;2026-12-31;Ironi Beit Shemesh;H. Marmorek
+Libia_PremierLeague;2026-12-31;Al Sadaqa;Al Jadida
+Libia_PremierLeague;2026-12-31;Khaleej Sirte;Al Tahaddi
+Libia_PremierLeague;2026-12-31;Al Shomooa;Assabah
+Libia_PremierLeague;2026-12-31;Al Hilal Benghazi;Al Ahly Benghazi
+Mauritania_Ligue1;2026-12-31;Nzeidane;Kedia
+Mauritania_Ligue1;2026-12-31;Nouakchott Academy;Douane
+Mauritania_Ligue1;2026-12-31;Gendrim;SNIM
+Oman_ProfessionalLeague;2026-12-31;Sur Club;Dhofar
+Oman_ProfessionalLeague;2026-12-31;Sohar;Saham
+Ruanda_PremierLeague;2026-12-31;Bugesera;APR
+Siria_PremierLeague;2026-12-31;Damascus Al Ahli;Hottin
+Tanzania_LigiKuuBara;2026-12-31;Coastal Union;Mbeya City
+Tanzania_LigiKuuBara;2026-12-31;Polisi Tanzania;Simba
+Tanzania_LigiKuuBara;2026-12-31;JKT Tanzania;Mashujaa
