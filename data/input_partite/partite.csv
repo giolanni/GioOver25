@@ -1,43 +1,93 @@
 ﻿LeagueId;MatchDate;Home;Away
-SaudiArabia_ProfessionalLeague;2026-12-31;Al Ettifaq;Al Fayha
-SaudiArabia_ProfessionalLeague;2026-12-31;Al Kholood;Al Hazem
-SaudiArabia_ProfessionalLeague;2026-12-31;Al-Ittihad FC;Al-Taawon
-SaudiArabia_Division1;2026-12-31;Damac;Al Jabalain
-Australia_ALeague;2026-12-31;Central Coast Mariners;Melbourne City
-CongoDr_Ligue1;2026-12-31;Maniema;FC Renaissance
-Wales_CymruPremier;2026-12-31;Airbus;Connah's Q.
-Wales_CymruPremier;2026-12-31;Cardiff Metropolitan;Barry
-Wales_CymruPremier;2026-12-31;TNS;Holywell
-Wales_CymruPremier;2026-12-31;Ammanford;Trefelin
-Giamaica_PremierLeague;2026-12-31;Waterhouse;Chapelton
-Giamaica_PremierLeague;2026-12-31;Cavalier;Mount Pleasant
-Giamaica_PremierLeague;2026-12-31;Portmore;Arnett Gardens
-Giamaica_PremierLeague;2026-12-31;Racing United;Molynes
-Giamaica_PremierLeague;2026-12-31;Tivoli;Tru-Juice
-Giordania_PremierLeague;2026-12-31;Doqarah;Al Ramtha
-Iraq_StarsLeague;2026-12-31;Al Karkh;Zakho
-Iraq_StarsLeague;2026-12-31;Duhok;Al Kahraba
-Iraq_StarsLeague;2026-12-31;Al Gharraf;Al Karma
-Iraq_StarsLeague;2026-12-31;Naft Missan;Karbala
-NorthernIreland_NIFLChampionship;2026-12-31;Ards;Ballinamallard
-NorthernIreland_NIFLChampionship;2026-12-31;Strabane Athletic;Warrenpoint
-Israele_LigaAlefNorth;2026-12-31;Hapoel Tirat Karmel;H. Migdal HaEmek
-Israele_LigaAlefNorth;2026-12-31;Nahariya;Maccabi Nujeidat Ahmad
-Israele_LigaAlefSouth;2026-12-31;Jerusalem FC;Shimshon Tel Aviv
-Israele_LigaAlefSouth;2026-12-31;H. Herzliya;Kfar Saba 1928
-Israele_LigaAlefSouth;2026-12-31;SC Dimona;M. Ironi Ashdod
-Israele_LigaAlefSouth;2026-12-31;Ironi Beit Shemesh;H. Marmorek
-Libia_PremierLeague;2026-12-31;Al Sadaqa;Al Jadida
-Libia_PremierLeague;2026-12-31;Khaleej Sirte;Al Tahaddi
-Libia_PremierLeague;2026-12-31;Al Shomooa;Assabah
-Libia_PremierLeague;2026-12-31;Al Hilal Benghazi;Al Ahly Benghazi
-Mauritania_Ligue1;2026-12-31;Nzeidane;Kedia
-Mauritania_Ligue1;2026-12-31;Nouakchott Academy;Douane
-Mauritania_Ligue1;2026-12-31;Gendrim;SNIM
-Oman_ProfessionalLeague;2026-12-31;Sur Club;Dhofar
-Oman_ProfessionalLeague;2026-12-31;Sohar;Saham
-Ruanda_PremierLeague;2026-12-31;Bugesera;APR
-Siria_PremierLeague;2026-12-31;Damascus Al Ahli;Hottin
-Tanzania_LigiKuuBara;2026-12-31;Coastal Union;Mbeya City
-Tanzania_LigiKuuBara;2026-12-31;Polisi Tanzania;Simba
-Tanzania_LigiKuuBara;2026-12-31;JKT Tanzania;Mashujaa
+SaudiArabia_ProfessionalLeague;2027-01-01;Abha;Al Fateh
+SaudiArabia_ProfessionalLeague;2027-01-01;Neom SC;Al Ahli SC
+SaudiArabia_ProfessionalLeague;2027-01-01;Al Nassr FC;Al Hilal
+SaudiArabia_Division2;2027-01-01;Al Safa;Al Batin
+SaudiArabia_Division2;2027-01-01;Al Shoalah;Al Entesar
+SaudiArabia_Division2;2027-01-01;Al Qwarah;Mudhar Club
+SaudiArabia_Division2;2027-01-01;Al Gottah;Al Nairea
+SaudiArabia_Division2;2027-01-01;Al Rayan;Al Ain
+SaudiArabia_Division2;2027-01-01;Arar;Al Sahel
+SaudiArabia_Division2;2027-01-01;Afief;Al Taraji
+SaudiArabia_Division2;2027-01-01;Al Qalah;Baish
+SaudiArabia_Division2;2027-01-01;Wej SC;Hottain
+Australia_ALeague;2027-01-01;Auckland FC;Adelaide United
+Australia_ALeague;2027-01-01;WS Wanderers;Macarthur FC
+Bangladesh_BFL;2027-01-01;Arambagh;PWD Sports Club
+Bangladesh_BFL;2027-01-01;Bangladesh Police;Bashundara Kings
+Bangladesh_BFL;2027-01-01;Fakirerpool YMC;Chattogram
+Bangladesh_BFL;2027-01-01;Mohammedan;Brothers U.
+Etiopia_PremierLeague;2027-01-01;Mechal;Adama City
+Etiopia_PremierLeague;2027-01-01;Halaba Ketema;Hawassa
+Wales_CymruPremier;2027-01-01;Briton Ferry;Haverfordwest
+Wales_CymruPremier;2027-01-01;Flint;Llandudno
+Wales_CymruPremier;2027-01-01;Penybont;Cambrian United
+Wales_CymruPremier;2027-01-01;Colwyn Bay;Caernarfon
+Ghana_DivisionOneLeague;2027-01-01;7th Wave;ADVSA
+Ghana_DivisionOneLeague;2027-01-01;Ebiemo FC;Sefwi All Stars
+Ghana_DivisionOneLeague;2027-01-01;Nsuopun Fidelity;Pac Academy
+Ghana_DivisionOneLeague;2027-01-01;Steadfast;Northern City
+England_PremierLeague;2027-01-01;Leeds;Everton
+England_Championship;2027-01-01;Millwall;Wolves
+England_Championship;2027-01-01;Birmingham;Portsmouth
+England_Championship;2027-01-01;Bristol City;West Ham
+England_Championship;2027-01-01;Derby;Blackburn
+England_Championship;2027-01-01;Middlesbrough;Preston
+England_Championship;2027-01-01;Norwich;Lincoln
+England_Championship;2027-01-01;Southampton;Cardiff
+England_Championship;2027-01-01;Swansea;Charlton
+England_Championship;2027-01-01;Watford;QPR
+England_Championship;2027-01-01;West Brom;Stoke
+England_Championship;2027-01-01;Wrexham;Bolton
+England_Championship;2027-01-01;Burnley;Sheffield Utd
+England_LeagueOne;2027-01-01;Barnsley;Notts County
+England_LeagueOne;2027-01-01;Blackpool;Doncaster
+England_LeagueOne;2027-01-01;Bromley;Stevenage
+England_LeagueOne;2027-01-01;Leyton Orient;Oxford Utd
+England_LeagueOne;2027-01-01;Reading;Milton Keynes
+England_LeagueOne;2027-01-01;Sheffield Wed;Huddersfield
+England_LeagueOne;2027-01-01;Wigan;Bradford City
+England_LeagueOne;2027-01-01;Wimbledon;Peterborough
+England_LeagueOne;2027-01-01;Wycombe;Leicester
+England_LeagueTwo;2027-01-01;Accrington;Shrewsbury
+England_LeagueTwo;2027-01-01;Colchester;Rotherham
+England_LeagueTwo;2027-01-01;Crewe;Oldham
+England_LeagueTwo;2027-01-01;Grimsby;Tranmere
+England_LeagueTwo;2027-01-01;Newport;Barnet
+England_LeagueTwo;2027-01-01;Port Vale;Fleetwood
+England_LeagueTwo;2027-01-01;Rochdale;Chesterfield
+England_LeagueTwo;2027-01-01;Swindon;Crawley
+England_LeagueTwo;2027-01-01;Walsall;Cheltenham
+England_LeagueTwo;2027-01-01;York;Salford
+Iraq_StarsLeague;2027-01-01;Ghaz Al Shamal;Diala
+NorthernIreland_NIFLChampionship;2027-01-01;H&W Welders;Glenavon
+NorthernIreland_NIFLChampionship;2027-01-01;Newington;Armagh
+NorthernIreland_NIFLChampionship;2027-01-01;Newry City;Rathfriland
+NorthernIreland_NIFLChampionship;2027-01-01;Loughgall;Queens Univ.
+Israele_LeumitLeague;2027-01-01;Bnei Yehuda;H. Akko
+Israele_LeumitLeague;2027-01-01;H. Kfar Saba;M. Herzliya
+Israele_LeumitLeague;2027-01-01;H. Raanana;Hapoel Afula
+Israele_LeumitLeague;2027-01-01;Kiryat Gat;Ironi Modiin
+Israele_LeumitLeague;2027-01-01;M. Nazareth;Maccabi Jaffa
+Israele_LigaAlefNorth;2027-01-01;MS Tira;M. Kiryat Ata-Bialik
+Israele_LigaAlefNorth;2027-01-01;Nof Hagalil;Ironi Nesher
+Israele_LigaAlefNorth;2027-01-01;Hapoel Karmiel;Araba
+Israele_LigaAlefNorth;2027-01-01;Ironi Baka;Hapoel Bnei Musmus
+Israele_LigaAlefNorth;2027-01-01;Tzeirey Tamra;Maccabi Neve Shaanan Eldad
+Israele_LigaAlefSouth;2027-01-01;Hapoel Azor;Nordia Jerusalem
+Israele_LigaAlefSouth;2027-01-01;Hapoel Hadera;Holon Yermiyahu
+Libia_PremierLeague;2027-01-01;Al Batnan;Al Sharara
+Libia_PremierLeague;2027-01-01;Al Akhdar;Al Taawun
+Libia_PremierLeague;2027-01-01;Al Ittihad;Al Watan
+Libia_PremierLeague;2027-01-01;Al-Nasr;Darnes
+Libia_PremierLeague;2027-01-01;Al Malaab El Libby;Al Bashaer
+Mauritania_Ligue1;2027-01-01;Pompiers;Kaedi
+Mauritania_Ligue1;2027-01-01;Nouakchott King's;Tevragh-Zeina
+Myanmar_MLeague;2027-01-01;Sagaing Utd;Yangon Utd
+SierraLeone_PremierLeague;2027-01-01;Mighty Blackpool;Diamond Stars
+Siria_PremierLeague;2027-01-01;Al Nawaeir;Qamishli
+Siria_PremierLeague;2027-01-01;Foutoua;Al Taliya
+Siria_PremierLeague;2027-01-01;Homs Al Fidaa;Al Karamah
+Siria_PremierLeague;2027-01-01;Horriya;Al Jaish
+Siria_PremierLeague;2027-01-01;Tishreen;Al Wahda
+Tanzania_LigiKuuBara;2027-01-01;Coastal Union;Mbeya City
